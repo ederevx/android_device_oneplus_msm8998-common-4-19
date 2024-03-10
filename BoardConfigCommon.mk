@@ -42,6 +42,10 @@ TARGET_KERNEL_SOURCE := kernel/oneplus/msm8998
 TARGET_KERNEL_CONFIG := vendor/msm8998-perf_defconfig vendor/msm8998-oneplus.config
 TARGET_KERNEL_VERSION := 4.19
 
+# Boot image signing
+BOARD_CUSTOM_BOOTIMG := true
+BOARD_CUSTOM_BOOTIMG_MK := $(PLATFORM_PATH)/mkbootimg.mk
+
 # QCOM hardware
 BOARD_USES_QCOM_HARDWARE := true
 QCOM_SOONG_NAMESPACE := hardware/qcom-caf/sdm660
