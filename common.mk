@@ -125,6 +125,17 @@ PRODUCT_COPY_FILES += \
     frameworks/av/services/audiopolicy/config/bluetooth_audio_policy_configuration.xml:$(TARGET_COPY_OUT_VENDOR)/etc/bluetooth_audio_policy_configuration.xml \
     frameworks/av/services/audiopolicy/config/r_submix_audio_policy_configuration.xml:$(TARGET_COPY_OUT_VENDOR)/etc/r_submix_audio_policy_configuration.xml
 
+# Audio effects
+PRODUCT_PACKAGES += \
+    dirac_biquad_state \
+    libdirac_biquad
+
+# Offer the software-fallback switch only when the effect is selected.
+ifneq ($(filter libdirac_biquad,$(PRODUCT_PACKAGES)),)
+PRODUCT_PACKAGES += \
+    DiracBiquadResCommon
+endif
+
 # Bluetooth
 PRODUCT_PACKAGES += \
     android.hardware.bluetooth.audio-impl \

@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!--
+      common.mk installs this RRO with libdirac_biquad so the Dirac
+      settings app can offer software fallback for outputs the HAL/DSP
+      topology cannot reach. Without the effect, the app keeps its
+      default of false and hides the switch.
+    -->
+    <bool name="config_dirac_biquad_fallback_available">true</bool>
+</resources>
