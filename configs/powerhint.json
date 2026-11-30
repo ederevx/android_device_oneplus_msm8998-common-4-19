@@ -84,6 +84,17 @@
       "ResetOnInit": true
     },
     {
+      "Name": "GPUMinPwrLevel",
+      "Paths": [
+        "/sys/class/kgsl/kgsl-3d0/min_pwrlevel"
+      ],
+      "Values": [
+        "3",
+        "6"
+      ],
+      "ResetOnInit": true
+    },
+    {
       "Name": "GPUBusMinFreq",
       "Paths": [
         "/sys/class/devfreq/soc:qcom,gpubw/min_freq"
@@ -553,9 +564,9 @@
     },
     {
       "PowerHint": "EXPENSIVE_RENDERING",
-      "Node": "GPUMinFreq",
+      "Node": "GPUMinPwrLevel",
       "Duration": 0,
-      "Value": "515000000"
+      "Value": "3"
     },
     {
       "PowerHint": "EXPENSIVE_RENDERING",
