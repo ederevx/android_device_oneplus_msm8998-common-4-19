@@ -24,6 +24,7 @@
         "1555200",
         "1478400",
         "1171200",
+        "748800",
         "0"
       ],
       "ResetOnInit": true
@@ -381,7 +382,7 @@
       "PowerHint": "INTERACTION",
       "Node": "CPULittleClusterMinFreq",
       "Duration": 0,
-      "Value": "1171200"
+      "Value": "748800"
     },
     {
       "PowerHint": "INTERACTION",
@@ -417,7 +418,7 @@
       "PowerHint": "LAUNCH",
       "Node": "CPUBigClusterMinFreq",
       "Duration": 3000,
-      "Value": "2457600"
+      "Value": "1574400"
     },
     {
       "PowerHint": "LAUNCH",
