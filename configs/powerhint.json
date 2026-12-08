@@ -24,6 +24,7 @@
         "1555200",
         "1478400",
         "1171200",
+        "748800",
         "0"
       ],
       "ResetOnInit": true
@@ -236,6 +237,18 @@
         "ADPF_ENGINE"
       ],
       "Type": "Event"
+    },
+    {
+      "Name": "GPUMinPwrLevel",
+      "Paths": [
+        "/sys/class/kgsl/kgsl-3d0/min_pwrlevel"
+      ],
+      "Values": [
+        "3",
+        "6"
+      ],
+      "DefaultIndex": 1,
+      "ResetOnInit": true
     }
   ],
   "Actions": [
@@ -381,7 +394,7 @@
       "PowerHint": "INTERACTION",
       "Node": "CPULittleClusterMinFreq",
       "Duration": 0,
-      "Value": "1171200"
+      "Value": "748800"
     },
     {
       "PowerHint": "INTERACTION",
@@ -417,7 +430,7 @@
       "PowerHint": "LAUNCH",
       "Node": "CPUBigClusterMinFreq",
       "Duration": 3000,
-      "Value": "2457600"
+      "Value": "1574400"
     },
     {
       "PowerHint": "LAUNCH",
@@ -555,7 +568,7 @@
       "PowerHint": "EXPENSIVE_RENDERING",
       "Node": "GPUMinFreq",
       "Duration": 0,
-      "Value": "515000000"
+      "Value": "414000000"
     },
     {
       "PowerHint": "EXPENSIVE_RENDERING",
@@ -658,6 +671,12 @@
       "Node": "PMQoSCpuDmaLatency",
       "Duration": 1000,
       "Value": "2c"
+    },
+    {
+      "PowerHint": "DISPLAY_UPDATE_IMMINENT",
+      "Node": "GPUMinPwrLevel",
+      "Duration": 50,
+      "Value": "3"
     }
   ],
   "AdpfConfig": [
@@ -674,7 +693,7 @@
       "PID_Du": 0.0,
       "UclampMin_On": true,
       "UclampMin_Init": 162,
-      "UclampMin_High": 819,
+      "UclampMin_High": 480,
       "UclampMin_Low": 2,
       "UclampMin_LoadUp": 819,
       "UclampMin_LoadReset": 819,
@@ -742,7 +761,7 @@
       ],
       "HBoostUclampMinFloorRange": [
         230,
-        410
+        480
       ],
       "JankCheckTimeFactor": 1.0,
       "LowFrameRateThreshold": 25,
