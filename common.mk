@@ -202,7 +202,11 @@ PRODUCT_PACKAGES += \
 
 # GMS
 ifeq ($(WITH_GMS),true)
-GMS_MAKEFILE=gms_minimal.mk
+ifneq (,$(wildcard vendor/partner_gms))
+$(error partner_gms and MindTheGapps are both configured)
+endif
+GAPPS_PATH ?= vendor/gapps
+$(call inherit-product, $(GAPPS_PATH)/arm64/arm64-vendor.mk)
 endif
 
 # GPS / Location
