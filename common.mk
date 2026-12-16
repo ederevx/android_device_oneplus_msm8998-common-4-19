@@ -26,7 +26,6 @@ PRODUCT_PACKAGES += \
     ApertureResCommon \
     DialerResCommon \
     FrameworksResCommon \
-    KeyHandlerResCommon \
     LineagePlatformResCommon \
     LineageSettingsProviderResCommon \
     SettingsProviderResCommon \
