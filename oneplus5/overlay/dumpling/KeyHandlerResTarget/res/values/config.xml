@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+    SPDX-FileCopyrightText: The LineageOS Project
+    SPDX-License-Identifier: Apache-2.0
+-->
+<resources>
+    <!-- Middle switch position, measured from the top of the active display. -->
+    <item name="alert_slider_dialog_y" type="fraction">10.4%</item>
+
+    <!-- The physical switch is on the left side of the device. -->
+    <item name="alert_slider_dialog_left" type="bool">true</item>
+</resources>
