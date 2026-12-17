@@ -199,15 +199,6 @@ PRODUCT_PACKAGES += \
     android.hardware.gatekeeper@1.0-impl \
     android.hardware.gatekeeper@1.0-service
 
-# GMS
-ifeq ($(WITH_GMS),true)
-ifneq (,$(wildcard vendor/partner_gms))
-$(error partner_gms and MindTheGapps are both configured)
-endif
-GAPPS_PATH ?= vendor/gapps
-$(call inherit-product, $(GAPPS_PATH)/arm64/arm64-vendor.mk)
-endif
-
 # GPS / Location
 PRODUCT_COPY_FILES += \
     $(LOCAL_PATH)/configs/gps/apdr.conf:$(TARGET_COPY_OUT_VENDOR)/etc/apdr.conf \

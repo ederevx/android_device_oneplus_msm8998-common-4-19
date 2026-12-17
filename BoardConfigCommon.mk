@@ -81,11 +81,8 @@ TARGET_USES_ION := true
 BOARD_USES_METADATA_PARTITION := true
 
 # The 4 GiB super fits the shared config only in its tight variant; it must be
-# set before the include reads it. GApps builds size every image to its content
-# instead, so they take no reservation at all.
-ifneq ($(WITH_GMS),true)
+# set before the include reads it
 BOARD_PRODUCTIMAGE_MINIMAL_PARTITION_RESERVED_SIZE := true
-endif
 
 -include vendor/lineage/config/BoardConfigReservedSize.mk
 
@@ -94,15 +91,9 @@ BOARD_CACHEIMAGE_FILE_SYSTEM_TYPE := ext4
 BOARD_CACHEIMAGE_PARTITION_SIZE := 268435456
 BOARD_RECOVERYIMAGE_PARTITION_SIZE := 67108864
 BOARD_ODMIMAGE_FILE_SYSTEM_TYPE := erofs
-ifeq ($(WITH_GMS),true)
-BOARD_PRODUCTIMAGE_FILE_SYSTEM_TYPE := erofs
-BOARD_SYSTEM_EXTIMAGE_FILE_SYSTEM_TYPE := erofs
-BOARD_SYSTEMIMAGE_FILE_SYSTEM_TYPE := erofs
-else
 BOARD_PRODUCTIMAGE_FILE_SYSTEM_TYPE := ext4
 BOARD_SYSTEM_EXTIMAGE_FILE_SYSTEM_TYPE := ext4
 BOARD_SYSTEMIMAGE_FILE_SYSTEM_TYPE := ext4
-endif
 BOARD_VENDORIMAGE_FILE_SYSTEM_TYPE := erofs
 BOARD_FLASH_BLOCK_SIZE := 131072
 TARGET_COPY_OUT_ODM := odm
