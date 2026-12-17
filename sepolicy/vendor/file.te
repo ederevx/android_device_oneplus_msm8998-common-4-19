@@ -8,3 +8,6 @@ type sysfs_wifi, fs_type, sysfs_type;
 userdebug_or_eng(`
   type sysfs_controlled_edl_900e, fs_type, sysfs_type;
 ')
+
+type vendor_face_data_file, file_type, data_file_type;
+type vendor_face_resources_file, file_type, vendor_file_type;

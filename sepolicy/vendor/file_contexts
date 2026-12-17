@@ -9,6 +9,10 @@
 # DASH
 /vendor/bin/dashd                                               u:object_r:dashd_exec:s0
 
+# Face
+/data/vendor/face(/.*)?                                       u:object_r:vendor_face_data_file:s0
+/(vendor|system/vendor)/etc/faceunlock/resources\.zip      u:object_r:vendor_face_resources_file:s0
+
 # Devices
 /dev/dash                                                       u:object_r:dash_device:s0
 
@@ -16,6 +20,7 @@
 /data/system/users/0/fpdata(/.*)?                               u:object_r:fingerprintd_data_file:s0
 
 # HALs
+/(vendor|system/vendor)/bin/hw/android\.hardware\.biometrics\.face-service\.oneplus              u:object_r:hal_face_default_exec:s0
 /(vendor|system/vendor)/bin/hw/android\.hardware\.biometrics\.fingerprint@2\.1-service-custom    u:object_r:hal_fingerprint_default_exec:s0
 /(vendor|system/vendor)/bin/hw/android\.hardware\.health-service\.oneplus-msm8998                u:object_r:hal_health_default_exec:s0
 /(vendor|system/vendor)/bin/hw/android\.hardware\.power-service\.pixel-libperfmgr                u:object_r:hal_power_default_exec:s0
