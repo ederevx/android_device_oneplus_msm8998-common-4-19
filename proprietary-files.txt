@@ -430,6 +430,9 @@ vendor/etc/init/vendor.qti.esepowermanager@1.0-service.rc
 vendor/lib64/hw/vendor.qti.esepowermanager@1.0-impl.so
 vendor/lib64/vendor.qti.esepowermanager@1.0.so
 
+# Face unlock
+system/priv-app/OPFaceUnlock/OPFaceUnlock.apk:vendor/etc/faceunlock/resources.zip|e057cf52296bcee865da61d8ac44ab54421857ab|3e8aff3a527b3922355a94932f76b3d4288b310b
+
 # Fingerprint sensor
 etc/permissions/com.fingerprints.extension.xml:vendor/etc/permissions/com.fingerprints.extension.xml|581e694124ca2c241339e1bd686a63fcf61d00db|de711d8827e1d321b22b60fd75a204e8928f9c6d
 vendor/lib/fp_hal_extension.so
