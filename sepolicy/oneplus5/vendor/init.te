@@ -1,0 +1,6 @@
+allow init sysfs_oneplus_board_id:file r_file_perms;
+
+allow init vendor_configs_file:dir mounton;
+allow init vendor_firmware_file:dir mounton;
+allow init vendor_keylayout_file:dir mounton;
+allow init vendor_file:dir mounton;
