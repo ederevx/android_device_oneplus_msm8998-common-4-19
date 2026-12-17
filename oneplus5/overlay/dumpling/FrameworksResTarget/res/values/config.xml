@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+     Copyright (c) 2013, The Android Open Source Project
+     SPDX-License-Identifier: Apache-2.0
+-->
+<resources>
+
+    <!-- Whether a software navigation bar should be shown. NOTE: in the future this may be
+         autodetected from the Configuration. -->
+    <bool name="config_showNavigationBar">true</bool>
+
+    <!-- Enable system navigation keys. -->
+    <bool name="config_supportSystemNavigationKeys">true</bool>
+
+    <!-- Default radius of the software rounded corners, taken from the
+         OnePlus 5T's OxygenOS SystemUI rounded_corner_radius_top/bottom. -->
+    <dimen name="rounded_corner_radius">18px</dimen>
+
+</resources>
