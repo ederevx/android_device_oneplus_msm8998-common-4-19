@@ -1,0 +1,22 @@
+# Fingerprint
+/dev/fpc1020                                                    u:object_r:fingerprint_device:s0
+/dev/goodix_fp                                                  u:object_r:fingerprint_device:s0
+/sys/devices/platform/soc/soc:fpc_fpc1020/irq                   u:object_r:sysfs_fpc_irq:s0
+/sys/devices/platform/soc/soc:fpc_fpc1020/proximity_state       u:object_r:sysfs_proximity:s0
+/sys/devices/platform/soc/soc:fpc_fpc1020/report_home           u:object_r:sysfs_fpc_key:s0
+/sys/devices/platform/soc/soc:fpc_fpc1020/report_key            u:object_r:sysfs_fpc_key:s0
+/sys/devices/platform/soc/soc:fpc_fpc1020/screen_state          u:object_r:sysfs_fpc_screen:s0
+/sys/devices/platform/soc/soc:goodix_fp/proximity_state         u:object_r:sysfs_proximity:s0
+
+# Keydisabler
+/sys/module/fpc1020_tee/parameters/ignor_home_for_ESD           u:object_r:sysfs_fpc_key:s0
+
+# Staged variant files
+/vendor/oneplus/(cheeseburger|dumpling)/etc(/.*)?               u:object_r:vendor_configs_file:s0
+/vendor/oneplus/(cheeseburger|dumpling)/firmware(/.*)?          u:object_r:vendor_firmware_file:s0
+/vendor/oneplus/(cheeseburger|dumpling)/usr/keylayout(/.*)?     u:object_r:vendor_keylayout_file:s0
+/vendor/oneplus/(cheeseburger|dumpling)/lib(64)?/hw(/.*)?       u:object_r:vendor_hal_file:s0
+/vendor/oneplus/(cheeseburger|dumpling)/lib(64)?(/.*)?          u:object_r:vendor_file:s0
+
+# Touch
+/(vendor|system/vendor)/bin/hw/vendor\.lineage\.touch-service\.oneplus5    u:object_r:hal_touch_oneplus_msm8998_exec:s0
