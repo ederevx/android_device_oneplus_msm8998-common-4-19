@@ -41,25 +41,119 @@
 #include <android-base/properties.h>
 #include <android-base/strings.h>
 
+#include <string>
+
 #define _REALLY_INCLUDE_SYS__SYSTEM_PROPERTIES_H_
 #include <sys/_system_properties.h>
 
-#include "vendor_init.h"
+#include "../oneplus5/variant.h"
 #include "property_service.h"
+#include "util.h"
+#include "vendor_init.h"
 
 using android::base::Trim;
 using android::base::ReadFileToString;
 
-void property_override(char const prop[], char const value[], bool add = true)
+bool property_override(char const prop[], char const value[], bool add = true)
 {
     auto pi = (prop_info *) __system_property_find(prop);
 
     if (pi != nullptr) {
-        __system_property_update(pi, value, strlen(value));
-    } else if (add) {
-        __system_property_add(prop, strlen(prop), value, strlen(value));
+        return __system_property_update(pi, value, strlen(value)) == 0;
     }
+
+    return !add || __system_property_add(prop, strlen(prop), value, strlen(value)) == 0;
 }
+
+namespace {
+
+struct VariantProperties {
+    const char* device;
+    const char* model;
+    const char* project;
+    const char* display_name;
+    const char* description;
+    const char* fingerprint;
+    const char* modem;
+    const char* firmware;
+};
+
+bool ApplyVariantProperties(oneplus::Variant variant)
+{
+    static constexpr VariantProperties kCheeseburger = {
+            "OnePlus5",
+            "ONEPLUS A5000",
+            "16859",
+            "OnePlus 5",
+            "OnePlus5-user 10 QKQ1.191014.012 2010292059 release-keys",
+            "OnePlus/OnePlus5/OnePlus5:10/QKQ1.191014.012/2010292059:user/release-keys",
+            "2020-10-29 21:13:56",
+            "10.0.1",
+    };
+    static constexpr VariantProperties kDumpling = {
+            "OnePlus5T",
+            "ONEPLUS A5010",
+            "17801",
+            "OnePlus 5T",
+            "OnePlus5T-user 10 QKQ1.191014.012 2010292059 release-keys",
+            "OnePlus/OnePlus5T/OnePlus5T:10/QKQ1.191014.012/2010292059:user/release-keys",
+            "2020-10-29 21:14:55",
+            "10.0.1",
+    };
+
+    const VariantProperties* props = nullptr;
+    switch (variant) {
+        case oneplus::Variant::Cheeseburger:
+            props = &kCheeseburger;
+            break;
+        case oneplus::Variant::Dumpling:
+            props = &kDumpling;
+            break;
+        default:
+            return false;
+    }
+
+    if (!property_override("ro.product.device", props->device) ||
+        !property_override("ro.product.name", props->device) ||
+        !property_override("ro.product.model", props->model)) {
+        return false;
+    }
+
+    for (const char* partition : {"system", "system_ext", "product", "vendor", "odm"}) {
+        const std::string prefix = std::string("ro.product.") + partition + ".";
+
+        if (!property_override((prefix + "device").c_str(), props->device) ||
+            !property_override((prefix + "name").c_str(), props->device) ||
+            !property_override((prefix + "model").c_str(), props->model)) {
+            return false;
+        }
+    }
+
+    if (!property_override("ro.build.fingerprint", props->fingerprint)) {
+        return false;
+    }
+
+    for (const char* partition : {"vendor", "odm", "product", "system_ext"}) {
+        const std::string key = std::string("ro.") + partition + ".build.fingerprint";
+
+        if (!property_override(key.c_str(), props->fingerprint)) {
+            return false;
+        }
+    }
+
+    if (!property_override("ro.build.description", props->description) ||
+        !property_override("vendor.boot.project_name", props->project) ||
+        !property_override("bluetooth.device.default_name", props->display_name) ||
+        !property_override("vendor.usb.product_string", props->display_name) ||
+        !property_override("ro.build.expect.modem", props->modem) ||
+        !property_override("ro.build.expect.firmware", props->firmware)) {
+        return false;
+    }
+
+    return true;
+}
+
+}  // namespace
 
 void init_alarm_boot_properties()
 {
@@ -128,4 +222,24 @@ void init_alarm_boot_properties()
 void vendor_load_properties() {
     LOG(INFO) << "Loading vendor specific properties";
     init_alarm_boot_properties();
+
+    if (!android::base::GetBoolProperty("ro.vendor.oneplus.unified", false)) {
+        return;
+    }
+
+    if (android::init::IsRecoveryMode()) {
+        return;
+    }
+
+    const auto variant = oneplus::ReadVariant();
+    const char* name = oneplus::VariantName(variant);
+
+    if (name == nullptr) {
+        LOG(FATAL) << "Invalid or unsupported OnePlus board ID";
+    }
+
+    if (!ApplyVariantProperties(variant) ||
+        !property_override("ro.vendor.oneplus.variant", name)) {
+        LOG(FATAL) << "Failed to initialize OnePlus variant " << name;
+    }
 }
