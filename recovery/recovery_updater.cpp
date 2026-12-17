@@ -19,6 +19,7 @@
 
 #include <android-base/stringprintf.h>
 
+#include "../oneplus5/variant.h"
 #include "edify/expr.h"
 #include "otautil/error_code.h"
 #include "updater/install.h"
@@ -204,7 +205,25 @@ Value * FileExistsFn(const char *name, State *state, const std::vector<std::uniq
     return StringValue((stat(file_path[0].c_str(), &buffer) == 0) ? "1" : "0");
 }
 
+/* oneplus.device_variant() */
+Value * DeviceVariantFn(const char *name, State *state,
+        const std::vector<std::unique_ptr<Expr>>& argv) {
+    if (!argv.empty()) {
+        return ErrorAbort(state, kArgsParsingFailure, "%s() expects no arguments", name);
+    }
+
+    const auto variant = oneplus::ReadVariant();
+    const char *device = oneplus::VariantName(variant);
+
+    if (device == nullptr) {
+        return ErrorAbort(state, kVendorFailure, "%s() cannot identify OnePlus hardware", name);
+    }
+
+    return StringValue(device);
+}
+
 void Register_librecovery_updater_oneplus() {
     RegisterFunction("oneplus.verify_modem", VerifyModemFn);
     RegisterFunction("oneplus.file_exists", FileExistsFn);
+    RegisterFunction("oneplus.device_variant", DeviceVariantFn);
 }
