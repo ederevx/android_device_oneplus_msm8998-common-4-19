@@ -1,0 +1,88 @@
+on early-init && property:ro.vendor.oneplus.variant=cheeseburger
+    mount overlay overlay /vendor/firmware ro nodev nosuid lowerdir=/vendor/oneplus/cheeseburger/firmware:/vendor/firmware
+    mount overlay overlay /vendor/etc ro nodev nosuid lowerdir=/vendor/oneplus/cheeseburger/etc:/vendor/etc
+    mount overlay overlay /vendor/usr/keylayout ro nodev nosuid lowerdir=/vendor/oneplus/cheeseburger/usr/keylayout:/vendor/usr/keylayout
+    mount overlay overlay /vendor/lib ro nodev nosuid lowerdir=/vendor/oneplus/cheeseburger/lib:/vendor/lib
+    mount overlay overlay /vendor/lib64 ro nodev nosuid lowerdir=/vendor/oneplus/cheeseburger/lib64:/vendor/lib64
+
+on early-init && property:ro.vendor.oneplus.variant=dumpling
+    mount overlay overlay /vendor/firmware ro nodev nosuid lowerdir=/vendor/oneplus/dumpling/firmware:/vendor/firmware
+    mount overlay overlay /vendor/etc ro nodev nosuid lowerdir=/vendor/oneplus/dumpling/etc:/vendor/etc
+    mount overlay overlay /vendor/usr/keylayout ro nodev nosuid lowerdir=/vendor/oneplus/dumpling/usr/keylayout:/vendor/usr/keylayout
+    mount overlay overlay /vendor/lib ro nodev nosuid lowerdir=/vendor/oneplus/dumpling/lib:/vendor/lib
+    mount overlay overlay /vendor/lib64 ro nodev nosuid lowerdir=/vendor/oneplus/dumpling/lib64:/vendor/lib64
+
+on boot && property:ro.vendor.oneplus.variant=cheeseburger
+    # Fingerprint
+    chmod 0664 /sys/devices/platform/soc/soc:fpc_fpc1020/irq
+    chown system system /sys/devices/platform/soc/soc:fpc_fpc1020/irq
+    chmod 0660 /sys/devices/platform/soc/soc:fpc_fpc1020/report_home
+    chown system system /sys/devices/platform/soc/soc:fpc_fpc1020/report_home
+    chmod 0660 /sys/devices/platform/soc/soc:fpc_fpc1020/report_key
+    chown system system /sys/devices/platform/soc/soc:fpc_fpc1020/report_key
+    chmod 0660 /sys/devices/platform/soc/soc:fpc_fpc1020/update_info
+    chown system system /sys/devices/platform/soc/soc:fpc_fpc1020/update_info
+    chmod 0660 /sys/devices/platform/soc/soc:fpc_fpc1020/screen_state
+    chown system system /sys/devices/platform/soc/soc:fpc_fpc1020/screen_state
+    chmod 0660 /sys/devices/platform/soc/soc:fpc_fpc1020/hw_reset
+    chown system system /sys/devices/platform/soc/soc:fpc_fpc1020/hw_reset
+
+    # Proximity state
+    chown system system /sys/devices/platform/soc/soc:fpc_fpc1020/proximity_state
+    chmod 0660 /sys/devices/platform/soc/soc:fpc_fpc1020/proximity_state
+
+    # Touch panel
+    chown system system /proc/touchpanel/gesture_enable
+    chown system system /proc/touchpanel/gesture_switch
+    chown system system /proc/touchpanel/key_switch
+    chown system system /proc/touchpanel/key_disable
+    chown system system /proc/touchpanel/tpedge_limit_enable
+    chown system system /proc/touchpanel/tp_debug_log
+
+    # Hardware nav keys
+    chown system system /sys/bus/i2c/drivers/synaptics,s3320/tp_debug_log
+    chmod 0666 /sys/bus/i2c/drivers/synaptics,s3320/tp_debug_log
+
+    # KeyDisabler
+    chown system system /sys/module/fpc1020_tee/parameters/ignor_home_for_ESD
+    chmod 0666 /sys/module/fpc1020_tee/parameters/ignor_home_for_ESD
+
+    # KeySwapper
+    chown system system /proc/s1302/key_rep
+    chmod 0660 /proc/s1302/key_rep
+
+on boot && property:ro.vendor.oneplus.variant=dumpling
+    # Fingerprint
+    chmod 0666 /dev/goodix_fp
+
+    # Proximity state
+    chown system system /sys/devices/platform/soc/soc:goodix_fp/proximity_state
+    chmod 0660 /sys/devices/platform/soc/soc:goodix_fp/proximity_state
+
+    # Touch gestures
+    chmod 0660 /proc/touchpanel/double_swipe_enable
+    chmod 0660 /proc/touchpanel/up_arrow_enable
+    chmod 0660 /proc/touchpanel/right_arrow_enable
+    chmod 0660 /proc/touchpanel/down_arrow_enable
+    chmod 0660 /proc/touchpanel/left_arrow_enable
+    chmod 0660 /proc/touchpanel/up_swipe_enable
+    chmod 0660 /proc/touchpanel/right_swipe_enable
+    chmod 0660 /proc/touchpanel/down_swipe_enable
+    chmod 0660 /proc/touchpanel/left_swipe_enable
+    chmod 0660 /proc/touchpanel/letter_m_enable
+    chmod 0660 /proc/touchpanel/letter_o_enable
+    chmod 0660 /proc/touchpanel/letter_s_enable
+    chmod 0660 /proc/touchpanel/letter_w_enable
+    chown system system /proc/touchpanel/double_swipe_enable
+    chown system system /proc/touchpanel/up_arrow_enable
+    chown system system /proc/touchpanel/right_arrow_enable
+    chown system system /proc/touchpanel/down_arrow_enable
+    chown system system /proc/touchpanel/left_arrow_enable
+    chown system system /proc/touchpanel/up_swipe_enable
+    chown system system /proc/touchpanel/right_swipe_enable
+    chown system system /proc/touchpanel/down_swipe_enable
+    chown system system /proc/touchpanel/left_swipe_enable
+    chown system system /proc/touchpanel/letter_m_enable
+    chown system system /proc/touchpanel/letter_o_enable
+    chown system system /proc/touchpanel/letter_s_enable
+    chown system system /proc/touchpanel/letter_w_enable
