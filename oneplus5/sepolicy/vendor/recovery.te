@@ -1,0 +1,3 @@
+recovery_only(`
+    allow recovery sysfs_oneplus_board_id:file r_file_perms;
+')
