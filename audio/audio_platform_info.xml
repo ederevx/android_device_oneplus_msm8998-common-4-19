@@ -36,7 +36,10 @@
         <device name="SND_DEVICE_IN_CAPTURE_VI_FEEDBACK_MONO_1" acdb_id="151"/>
         <device name="SND_DEVICE_IN_CAPTURE_VI_FEEDBACK_MONO_2" acdb_id="152"/>
         <device name="SND_DEVICE_IN_UNPROCESSED_MIC" acdb_id="147"/>
-        <device name="SND_DEVICE_IN_UNPROCESSED_USB_HEADSET_MIC" acdb_id="133"/>
+        <!-- 16 and 44 are in the installed MTP ACDB sets on both devices; the
+             compiled 47 and the previous override 133 are not. -->
+        <device name="SND_DEVICE_IN_HEADSET_MIC_FLUENCE" acdb_id="16"/>
+        <device name="SND_DEVICE_IN_UNPROCESSED_USB_HEADSET_MIC" acdb_id="44"/>
 
         <!-- Improved speaker volume -->
         <device name="SND_DEVICE_OUT_VOICE_SPEAKER" acdb_id="15"/>
