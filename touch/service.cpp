@@ -26,24 +26,33 @@ int main() {
     const bool hardwareKeys =
             android::base::GetProperty("ro.vendor.oneplus.variant", "") == "cheeseburger";
 
-    std::shared_ptr<KeyDisabler> keyDisabler =
-            ndk::SharedRefBase::make<KeyDisabler>(hardwareKeys);
-    std::shared_ptr<KeySwapper> keySwapper =
-            ndk::SharedRefBase::make<KeySwapper>(hardwareKeys);
     std::shared_ptr<TouchscreenGesture> gestureService =
             ndk::SharedRefBase::make<TouchscreenGesture>();
-
-    const std::string keyDisabler_instance = std::string(KeyDisabler::descriptor) + "/default";
-    status = AServiceManager_addService(keyDisabler->asBinder().get(), keyDisabler_instance.c_str());
-    CHECK_EQ(status, STATUS_OK) << "Failed to add service " << keyDisabler_instance << " " << status;
-
-    const std::string keySwapper_instance = std::string(KeySwapper::descriptor) + "/default";
-    status = AServiceManager_addService(keySwapper->asBinder().get(), keySwapper_instance.c_str());
-    CHECK_EQ(status, STATUS_OK) << "Failed to add service " << keySwapper_instance << " " << status;
 
     const std::string gesture_instance = std::string(TouchscreenGesture::descriptor) + "/default";
     status = AServiceManager_addService(gestureService->asBinder().get(), gesture_instance.c_str());
     CHECK_EQ(status, STATUS_OK) << "Failed to add service " << gesture_instance << " " << status;
+
+    if (hardwareKeys) {
+        std::shared_ptr<KeyDisabler> keyDisabler =
+                ndk::SharedRefBase::make<KeyDisabler>(hardwareKeys);
+        std::shared_ptr<KeySwapper> keySwapper =
+                ndk::SharedRefBase::make<KeySwapper>(hardwareKeys);
+
+        const std::string keyDisabler_instance =
+                std::string(KeyDisabler::descriptor) + "/default";
+        status = AServiceManager_addService(keyDisabler->asBinder().get(),
+                                            keyDisabler_instance.c_str());
+        CHECK_EQ(status, STATUS_OK) << "Failed to add service " << keyDisabler_instance << " "
+                                    << status;
+
+        const std::string keySwapper_instance =
+                std::string(KeySwapper::descriptor) + "/default";
+        status = AServiceManager_addService(keySwapper->asBinder().get(),
+                                            keySwapper_instance.c_str());
+        CHECK_EQ(status, STATUS_OK) << "Failed to add service " << keySwapper_instance << " "
+                                    << status;
+    }
 
     LOG(INFO) << "Touch HAL service is ready.";
 
