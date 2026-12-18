@@ -1155,7 +1155,7 @@ install_symlink {
 }
 
 cc_prebuilt_library_shared {
-    name: "oneplus5_cheeseburger_libmmcamera2_iface_modules",
+    name: "libmmcamera2_iface_modules",
     defaults: ["oneplus5_variant_prebuilt_defaults"],
     stem: "libmmcamera2_iface_modules",
     compile_multilib: "32",
@@ -1169,7 +1169,7 @@ cc_prebuilt_library_shared {
             shared_libs: [
                 "liblog",
                 "libcutils",
-                "oneplus5_cheeseburger_libmmcamera2_mct",
+                "libmmcamera2_mct",
                 "libmmcamera2_isp_modules",
                 "libmmcamera_dbg",
                 "libc++",
@@ -1191,12 +1191,12 @@ install_symlink {
     installed_location: "oneplus/cheeseburger/lib/libmmcamera2_iface_modules.so",
     symlink_target: "/vendor/lib/oneplus/cheeseburger/libmmcamera2_iface_modules.so",
     required: [
-        "oneplus5_cheeseburger_libmmcamera2_iface_modules",
+        "libmmcamera2_iface_modules",
     ],
 }
 
 cc_prebuilt_library_shared {
-    name: "oneplus5_cheeseburger_libmmcamera2_imglib_modules",
+    name: "libmmcamera2_imglib_modules",
     defaults: ["oneplus5_variant_prebuilt_defaults"],
     stem: "libmmcamera2_imglib_modules",
     compile_multilib: "32",
@@ -1210,7 +1210,7 @@ cc_prebuilt_library_shared {
             shared_libs: [
                 "liblog",
                 "libcutils",
-                "oneplus5_cheeseburger_libmmcamera2_mct",
+                "libmmcamera2_mct",
                 "libmmcamera_imglib",
                 "libmmcamera_dbg",
                 "libc++",
@@ -1232,12 +1232,12 @@ install_symlink {
     installed_location: "oneplus/cheeseburger/lib/libmmcamera2_imglib_modules.so",
     symlink_target: "/vendor/lib/oneplus/cheeseburger/libmmcamera2_imglib_modules.so",
     required: [
-        "oneplus5_cheeseburger_libmmcamera2_imglib_modules",
+        "libmmcamera2_imglib_modules",
     ],
 }
 
 cc_prebuilt_library_shared {
-    name: "oneplus5_cheeseburger_libmmcamera2_mct",
+    name: "libmmcamera2_mct",
     defaults: ["oneplus5_variant_prebuilt_defaults"],
     stem: "libmmcamera2_mct",
     compile_multilib: "32",
@@ -1271,12 +1271,12 @@ install_symlink {
     installed_location: "oneplus/cheeseburger/lib/libmmcamera2_mct.so",
     symlink_target: "/vendor/lib/oneplus/cheeseburger/libmmcamera2_mct.so",
     required: [
-        "oneplus5_cheeseburger_libmmcamera2_mct",
+        "libmmcamera2_mct",
     ],
 }
 
 cc_prebuilt_library_shared {
-    name: "oneplus5_cheeseburger_libmmcamera2_sensor_modules",
+    name: "libmmcamera2_sensor_modules",
     defaults: ["oneplus5_variant_prebuilt_defaults"],
     stem: "libmmcamera2_sensor_modules",
     compile_multilib: "32",
@@ -1289,7 +1289,7 @@ cc_prebuilt_library_shared {
             ],
             shared_libs: [
                 "libcutils",
-                "oneplus5_cheeseburger_libmmcamera2_mct",
+                "libmmcamera2_mct",
                 "libz",
                 "libxml2",
                 "libmmcamera_dbg",
@@ -1315,12 +1315,12 @@ install_symlink {
     installed_location: "oneplus/cheeseburger/lib/libmmcamera2_sensor_modules.so",
     symlink_target: "/vendor/lib/oneplus/cheeseburger/libmmcamera2_sensor_modules.so",
     required: [
-        "oneplus5_cheeseburger_libmmcamera2_sensor_modules",
+        "libmmcamera2_sensor_modules",
     ],
 }
 
 cc_prebuilt_library_shared {
-    name: "oneplus5_cheeseburger_libmmcamera2_stats_modules",
+    name: "libmmcamera2_stats_modules",
     defaults: ["oneplus5_variant_prebuilt_defaults"],
     stem: "libmmcamera2_stats_modules",
     compile_multilib: "32",
@@ -1336,7 +1336,7 @@ cc_prebuilt_library_shared {
             ],
             shared_libs: [
                 "libcutils",
-                "oneplus5_cheeseburger_libmmcamera2_mct",
+                "libmmcamera2_mct",
                 "libmmcamera2_stats_lib",
                 "libmmcamera2_stats_algorithm",
                 "libxml2",
@@ -1366,7 +1366,7 @@ install_symlink {
     installed_location: "oneplus/cheeseburger/lib/libmmcamera2_stats_modules.so",
     symlink_target: "/vendor/lib/oneplus/cheeseburger/libmmcamera2_stats_modules.so",
     required: [
-        "oneplus5_cheeseburger_libmmcamera2_stats_modules",
+        "libmmcamera2_stats_modules",
     ],
 }
 
