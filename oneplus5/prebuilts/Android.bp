@@ -68,20 +68,6 @@ cc_prebuilt_library_shared {
     },
 }
 
-install_symlink {
-    name: "oneplus5_cheeseburger_camera.msm8998_stage",
-    vendor: true,
-    enabled: select(soong_config_variable("oneplus5", "unified"), {
-        true: true,
-        default: false,
-    }),
-    installed_location: "oneplus/cheeseburger/lib/hw/camera.msm8998.so",
-    symlink_target: "/vendor/lib/oneplus/cheeseburger/hw/camera.msm8998.so",
-    required: [
-        "oneplus5_cheeseburger_camera.msm8998",
-    ],
-}
-
 cc_prebuilt_library_shared {
     name: "oneplus5_cheeseburger_libSonyIMX350PdafLibrary",
     defaults: ["oneplus5_variant_prebuilt_defaults"],
@@ -102,20 +88,6 @@ cc_prebuilt_library_shared {
             ],
         },
     },
-}
-
-install_symlink {
-    name: "oneplus5_cheeseburger_libSonyIMX350PdafLibrary_stage",
-    vendor: true,
-    enabled: select(soong_config_variable("oneplus5", "unified"), {
-        true: true,
-        default: false,
-    }),
-    installed_location: "oneplus/cheeseburger/lib/libSonyIMX350PdafLibrary.so",
-    symlink_target: "/vendor/lib/oneplus/cheeseburger/libSonyIMX350PdafLibrary.so",
-    required: [
-        "oneplus5_cheeseburger_libSonyIMX350PdafLibrary",
-    ],
 }
 
 cc_prebuilt_library_shared {
@@ -141,20 +113,6 @@ cc_prebuilt_library_shared {
     },
 }
 
-install_symlink {
-    name: "oneplus5_cheeseburger_libactuator_lc898217xc_imx350_stage",
-    vendor: true,
-    enabled: select(soong_config_variable("oneplus5", "unified"), {
-        true: true,
-        default: false,
-    }),
-    installed_location: "oneplus/cheeseburger/lib/libactuator_lc898217xc_imx350.so",
-    symlink_target: "/vendor/lib/oneplus/cheeseburger/libactuator_lc898217xc_imx350.so",
-    required: [
-        "oneplus5_cheeseburger_libactuator_lc898217xc_imx350",
-    ],
-}
-
 cc_prebuilt_library_shared {
     name: "oneplus5_cheeseburger_libchromatix_imx350_3a_1536x866_30fps_video",
     defaults: ["oneplus5_variant_prebuilt_defaults"],
@@ -176,20 +134,6 @@ cc_prebuilt_library_shared {
             ],
         },
     },
-}
-
-install_symlink {
-    name: "oneplus5_cheeseburger_libchromatix_imx350_3a_1536x866_30fps_video_stage",
-    vendor: true,
-    enabled: select(soong_config_variable("oneplus5", "unified"), {
-        true: true,
-        default: false,
-    }),
-    installed_location: "oneplus/cheeseburger/lib/libchromatix_imx350_3a_1536x866_30fps_video.so",
-    symlink_target: "/vendor/lib/oneplus/cheeseburger/libchromatix_imx350_3a_1536x866_30fps_video.so",
-    required: [
-        "oneplus5_cheeseburger_libchromatix_imx350_3a_1536x866_30fps_video",
-    ],
 }
 
 cc_prebuilt_library_shared {
@@ -215,20 +159,6 @@ cc_prebuilt_library_shared {
     },
 }
 
-install_symlink {
-    name: "oneplus5_cheeseburger_libchromatix_imx350_3a_2304x1300_30fps_preview_stage",
-    vendor: true,
-    enabled: select(soong_config_variable("oneplus5", "unified"), {
-        true: true,
-        default: false,
-    }),
-    installed_location: "oneplus/cheeseburger/lib/libchromatix_imx350_3a_2304x1300_30fps_preview.so",
-    symlink_target: "/vendor/lib/oneplus/cheeseburger/libchromatix_imx350_3a_2304x1300_30fps_preview.so",
-    required: [
-        "oneplus5_cheeseburger_libchromatix_imx350_3a_2304x1300_30fps_preview",
-    ],
-}
-
 cc_prebuilt_library_shared {
     name: "oneplus5_cheeseburger_libchromatix_imx350_3a_2304x1300_30fps_video",
     defaults: ["oneplus5_variant_prebuilt_defaults"],
@@ -250,20 +180,6 @@ cc_prebuilt_library_shared {
             ],
         },
     },
-}
-
-install_symlink {
-    name: "oneplus5_cheeseburger_libchromatix_imx350_3a_2304x1300_30fps_video_stage",
-    vendor: true,
-    enabled: select(soong_config_variable("oneplus5", "unified"), {
-        true: true,
-        default: false,
-    }),
-    installed_location: "oneplus/cheeseburger/lib/libchromatix_imx350_3a_2304x1300_30fps_video.so",
-    symlink_target: "/vendor/lib/oneplus/cheeseburger/libchromatix_imx350_3a_2304x1300_30fps_video.so",
-    required: [
-        "oneplus5_cheeseburger_libchromatix_imx350_3a_2304x1300_30fps_video",
-    ],
 }
 
 cc_prebuilt_library_shared {
@@ -289,20 +205,6 @@ cc_prebuilt_library_shared {
     },
 }
 
-install_symlink {
-    name: "oneplus5_cheeseburger_libchromatix_imx350_3a_2592x1940_24fps_preview_bokeh_stage",
-    vendor: true,
-    enabled: select(soong_config_variable("oneplus5", "unified"), {
-        true: true,
-        default: false,
-    }),
-    installed_location: "oneplus/cheeseburger/lib/libchromatix_imx350_3a_2592x1940_24fps_preview_bokeh.so",
-    symlink_target: "/vendor/lib/oneplus/cheeseburger/libchromatix_imx350_3a_2592x1940_24fps_preview_bokeh.so",
-    required: [
-        "oneplus5_cheeseburger_libchromatix_imx350_3a_2592x1940_24fps_preview_bokeh",
-    ],
-}
-
 cc_prebuilt_library_shared {
     name: "oneplus5_cheeseburger_libchromatix_imx350_3a_4160x3120_30fps_preview_bokeh",
     defaults: ["oneplus5_variant_prebuilt_defaults"],
@@ -324,20 +226,6 @@ cc_prebuilt_library_shared {
             ],
         },
     },
-}
-
-install_symlink {
-    name: "oneplus5_cheeseburger_libchromatix_imx350_3a_4160x3120_30fps_preview_bokeh_stage",
-    vendor: true,
-    enabled: select(soong_config_variable("oneplus5", "unified"), {
-        true: true,
-        default: false,
-    }),
-    installed_location: "oneplus/cheeseburger/lib/libchromatix_imx350_3a_4160x3120_30fps_preview_bokeh.so",
-    symlink_target: "/vendor/lib/oneplus/cheeseburger/libchromatix_imx350_3a_4160x3120_30fps_preview_bokeh.so",
-    required: [
-        "oneplus5_cheeseburger_libchromatix_imx350_3a_4160x3120_30fps_preview_bokeh",
-    ],
 }
 
 cc_prebuilt_library_shared {
@@ -363,20 +251,6 @@ cc_prebuilt_library_shared {
     },
 }
 
-install_symlink {
-    name: "oneplus5_cheeseburger_libchromatix_imx350_3a_4608x3456_27fps_preview_stage",
-    vendor: true,
-    enabled: select(soong_config_variable("oneplus5", "unified"), {
-        true: true,
-        default: false,
-    }),
-    installed_location: "oneplus/cheeseburger/lib/libchromatix_imx350_3a_4608x3456_27fps_preview.so",
-    symlink_target: "/vendor/lib/oneplus/cheeseburger/libchromatix_imx350_3a_4608x3456_27fps_preview.so",
-    required: [
-        "oneplus5_cheeseburger_libchromatix_imx350_3a_4608x3456_27fps_preview",
-    ],
-}
-
 cc_prebuilt_library_shared {
     name: "oneplus5_cheeseburger_libchromatix_imx350_3a_5184x3880_30fps_preview",
     defaults: ["oneplus5_variant_prebuilt_defaults"],
@@ -398,20 +272,6 @@ cc_prebuilt_library_shared {
             ],
         },
     },
-}
-
-install_symlink {
-    name: "oneplus5_cheeseburger_libchromatix_imx350_3a_5184x3880_30fps_preview_stage",
-    vendor: true,
-    enabled: select(soong_config_variable("oneplus5", "unified"), {
-        true: true,
-        default: false,
-    }),
-    installed_location: "oneplus/cheeseburger/lib/libchromatix_imx350_3a_5184x3880_30fps_preview.so",
-    symlink_target: "/vendor/lib/oneplus/cheeseburger/libchromatix_imx350_3a_5184x3880_30fps_preview.so",
-    required: [
-        "oneplus5_cheeseburger_libchromatix_imx350_3a_5184x3880_30fps_preview",
-    ],
 }
 
 cc_prebuilt_library_shared {
@@ -437,20 +297,6 @@ cc_prebuilt_library_shared {
     },
 }
 
-install_symlink {
-    name: "oneplus5_cheeseburger_libchromatix_imx350_common_stage",
-    vendor: true,
-    enabled: select(soong_config_variable("oneplus5", "unified"), {
-        true: true,
-        default: false,
-    }),
-    installed_location: "oneplus/cheeseburger/lib/libchromatix_imx350_common.so",
-    symlink_target: "/vendor/lib/oneplus/cheeseburger/libchromatix_imx350_common.so",
-    required: [
-        "oneplus5_cheeseburger_libchromatix_imx350_common",
-    ],
-}
-
 cc_prebuilt_library_shared {
     name: "oneplus5_cheeseburger_libchromatix_imx350_cpp_1536x866_30fps_video",
     defaults: ["oneplus5_variant_prebuilt_defaults"],
@@ -472,20 +318,6 @@ cc_prebuilt_library_shared {
             ],
         },
     },
-}
-
-install_symlink {
-    name: "oneplus5_cheeseburger_libchromatix_imx350_cpp_1536x866_30fps_video_stage",
-    vendor: true,
-    enabled: select(soong_config_variable("oneplus5", "unified"), {
-        true: true,
-        default: false,
-    }),
-    installed_location: "oneplus/cheeseburger/lib/libchromatix_imx350_cpp_1536x866_30fps_video.so",
-    symlink_target: "/vendor/lib/oneplus/cheeseburger/libchromatix_imx350_cpp_1536x866_30fps_video.so",
-    required: [
-        "oneplus5_cheeseburger_libchromatix_imx350_cpp_1536x866_30fps_video",
-    ],
 }
 
 cc_prebuilt_library_shared {
@@ -511,20 +343,6 @@ cc_prebuilt_library_shared {
     },
 }
 
-install_symlink {
-    name: "oneplus5_cheeseburger_libchromatix_imx350_cpp_2304x1300_30fps_video_stage",
-    vendor: true,
-    enabled: select(soong_config_variable("oneplus5", "unified"), {
-        true: true,
-        default: false,
-    }),
-    installed_location: "oneplus/cheeseburger/lib/libchromatix_imx350_cpp_2304x1300_30fps_video.so",
-    symlink_target: "/vendor/lib/oneplus/cheeseburger/libchromatix_imx350_cpp_2304x1300_30fps_video.so",
-    required: [
-        "oneplus5_cheeseburger_libchromatix_imx350_cpp_2304x1300_30fps_video",
-    ],
-}
-
 cc_prebuilt_library_shared {
     name: "oneplus5_cheeseburger_libchromatix_imx350_cpp_4160x3120_30fps_preview_bokeh",
     defaults: ["oneplus5_variant_prebuilt_defaults"],
@@ -546,20 +364,6 @@ cc_prebuilt_library_shared {
             ],
         },
     },
-}
-
-install_symlink {
-    name: "oneplus5_cheeseburger_libchromatix_imx350_cpp_4160x3120_30fps_preview_bokeh_stage",
-    vendor: true,
-    enabled: select(soong_config_variable("oneplus5", "unified"), {
-        true: true,
-        default: false,
-    }),
-    installed_location: "oneplus/cheeseburger/lib/libchromatix_imx350_cpp_4160x3120_30fps_preview_bokeh.so",
-    symlink_target: "/vendor/lib/oneplus/cheeseburger/libchromatix_imx350_cpp_4160x3120_30fps_preview_bokeh.so",
-    required: [
-        "oneplus5_cheeseburger_libchromatix_imx350_cpp_4160x3120_30fps_preview_bokeh",
-    ],
 }
 
 cc_prebuilt_library_shared {
@@ -585,20 +389,6 @@ cc_prebuilt_library_shared {
     },
 }
 
-install_symlink {
-    name: "oneplus5_cheeseburger_libchromatix_imx350_cpp_4160x3120_30fps_snapshot_bokeh_stage",
-    vendor: true,
-    enabled: select(soong_config_variable("oneplus5", "unified"), {
-        true: true,
-        default: false,
-    }),
-    installed_location: "oneplus/cheeseburger/lib/libchromatix_imx350_cpp_4160x3120_30fps_snapshot_bokeh.so",
-    symlink_target: "/vendor/lib/oneplus/cheeseburger/libchromatix_imx350_cpp_4160x3120_30fps_snapshot_bokeh.so",
-    required: [
-        "oneplus5_cheeseburger_libchromatix_imx350_cpp_4160x3120_30fps_snapshot_bokeh",
-    ],
-}
-
 cc_prebuilt_library_shared {
     name: "oneplus5_cheeseburger_libchromatix_imx350_cpp_4608x3456_27fps_preview",
     defaults: ["oneplus5_variant_prebuilt_defaults"],
@@ -620,20 +410,6 @@ cc_prebuilt_library_shared {
             ],
         },
     },
-}
-
-install_symlink {
-    name: "oneplus5_cheeseburger_libchromatix_imx350_cpp_4608x3456_27fps_preview_stage",
-    vendor: true,
-    enabled: select(soong_config_variable("oneplus5", "unified"), {
-        true: true,
-        default: false,
-    }),
-    installed_location: "oneplus/cheeseburger/lib/libchromatix_imx350_cpp_4608x3456_27fps_preview.so",
-    symlink_target: "/vendor/lib/oneplus/cheeseburger/libchromatix_imx350_cpp_4608x3456_27fps_preview.so",
-    required: [
-        "oneplus5_cheeseburger_libchromatix_imx350_cpp_4608x3456_27fps_preview",
-    ],
 }
 
 cc_prebuilt_library_shared {
@@ -659,20 +435,6 @@ cc_prebuilt_library_shared {
     },
 }
 
-install_symlink {
-    name: "oneplus5_cheeseburger_libchromatix_imx350_cpp_4608x3456_27fps_snapshot_stage",
-    vendor: true,
-    enabled: select(soong_config_variable("oneplus5", "unified"), {
-        true: true,
-        default: false,
-    }),
-    installed_location: "oneplus/cheeseburger/lib/libchromatix_imx350_cpp_4608x3456_27fps_snapshot.so",
-    symlink_target: "/vendor/lib/oneplus/cheeseburger/libchromatix_imx350_cpp_4608x3456_27fps_snapshot.so",
-    required: [
-        "oneplus5_cheeseburger_libchromatix_imx350_cpp_4608x3456_27fps_snapshot",
-    ],
-}
-
 cc_prebuilt_library_shared {
     name: "oneplus5_cheeseburger_libchromatix_imx350_cpp_5184x3880_30fps_preview",
     defaults: ["oneplus5_variant_prebuilt_defaults"],
@@ -694,20 +456,6 @@ cc_prebuilt_library_shared {
             ],
         },
     },
-}
-
-install_symlink {
-    name: "oneplus5_cheeseburger_libchromatix_imx350_cpp_5184x3880_30fps_preview_stage",
-    vendor: true,
-    enabled: select(soong_config_variable("oneplus5", "unified"), {
-        true: true,
-        default: false,
-    }),
-    installed_location: "oneplus/cheeseburger/lib/libchromatix_imx350_cpp_5184x3880_30fps_preview.so",
-    symlink_target: "/vendor/lib/oneplus/cheeseburger/libchromatix_imx350_cpp_5184x3880_30fps_preview.so",
-    required: [
-        "oneplus5_cheeseburger_libchromatix_imx350_cpp_5184x3880_30fps_preview",
-    ],
 }
 
 cc_prebuilt_library_shared {
@@ -733,20 +481,6 @@ cc_prebuilt_library_shared {
     },
 }
 
-install_symlink {
-    name: "oneplus5_cheeseburger_libchromatix_imx350_cpp_5184x3880_30fps_snapshot_stage",
-    vendor: true,
-    enabled: select(soong_config_variable("oneplus5", "unified"), {
-        true: true,
-        default: false,
-    }),
-    installed_location: "oneplus/cheeseburger/lib/libchromatix_imx350_cpp_5184x3880_30fps_snapshot.so",
-    symlink_target: "/vendor/lib/oneplus/cheeseburger/libchromatix_imx350_cpp_5184x3880_30fps_snapshot.so",
-    required: [
-        "oneplus5_cheeseburger_libchromatix_imx350_cpp_5184x3880_30fps_snapshot",
-    ],
-}
-
 cc_prebuilt_library_shared {
     name: "oneplus5_cheeseburger_libchromatix_imx350_isp_1536x866_30fps_video",
     defaults: ["oneplus5_variant_prebuilt_defaults"],
@@ -768,20 +502,6 @@ cc_prebuilt_library_shared {
             ],
         },
     },
-}
-
-install_symlink {
-    name: "oneplus5_cheeseburger_libchromatix_imx350_isp_1536x866_30fps_video_stage",
-    vendor: true,
-    enabled: select(soong_config_variable("oneplus5", "unified"), {
-        true: true,
-        default: false,
-    }),
-    installed_location: "oneplus/cheeseburger/lib/libchromatix_imx350_isp_1536x866_30fps_video.so",
-    symlink_target: "/vendor/lib/oneplus/cheeseburger/libchromatix_imx350_isp_1536x866_30fps_video.so",
-    required: [
-        "oneplus5_cheeseburger_libchromatix_imx350_isp_1536x866_30fps_video",
-    ],
 }
 
 cc_prebuilt_library_shared {
@@ -807,20 +527,6 @@ cc_prebuilt_library_shared {
     },
 }
 
-install_symlink {
-    name: "oneplus5_cheeseburger_libchromatix_imx350_isp_2304x1300_30fps_video_stage",
-    vendor: true,
-    enabled: select(soong_config_variable("oneplus5", "unified"), {
-        true: true,
-        default: false,
-    }),
-    installed_location: "oneplus/cheeseburger/lib/libchromatix_imx350_isp_2304x1300_30fps_video.so",
-    symlink_target: "/vendor/lib/oneplus/cheeseburger/libchromatix_imx350_isp_2304x1300_30fps_video.so",
-    required: [
-        "oneplus5_cheeseburger_libchromatix_imx350_isp_2304x1300_30fps_video",
-    ],
-}
-
 cc_prebuilt_library_shared {
     name: "oneplus5_cheeseburger_libchromatix_imx350_isp_4160x3120_30fps_snapshot_bokeh",
     defaults: ["oneplus5_variant_prebuilt_defaults"],
@@ -842,20 +548,6 @@ cc_prebuilt_library_shared {
             ],
         },
     },
-}
-
-install_symlink {
-    name: "oneplus5_cheeseburger_libchromatix_imx350_isp_4160x3120_30fps_snapshot_bokeh_stage",
-    vendor: true,
-    enabled: select(soong_config_variable("oneplus5", "unified"), {
-        true: true,
-        default: false,
-    }),
-    installed_location: "oneplus/cheeseburger/lib/libchromatix_imx350_isp_4160x3120_30fps_snapshot_bokeh.so",
-    symlink_target: "/vendor/lib/oneplus/cheeseburger/libchromatix_imx350_isp_4160x3120_30fps_snapshot_bokeh.so",
-    required: [
-        "oneplus5_cheeseburger_libchromatix_imx350_isp_4160x3120_30fps_snapshot_bokeh",
-    ],
 }
 
 cc_prebuilt_library_shared {
@@ -881,20 +573,6 @@ cc_prebuilt_library_shared {
     },
 }
 
-install_symlink {
-    name: "oneplus5_cheeseburger_libchromatix_imx350_isp_4608x3456_27fps_snapshot_stage",
-    vendor: true,
-    enabled: select(soong_config_variable("oneplus5", "unified"), {
-        true: true,
-        default: false,
-    }),
-    installed_location: "oneplus/cheeseburger/lib/libchromatix_imx350_isp_4608x3456_27fps_snapshot.so",
-    symlink_target: "/vendor/lib/oneplus/cheeseburger/libchromatix_imx350_isp_4608x3456_27fps_snapshot.so",
-    required: [
-        "oneplus5_cheeseburger_libchromatix_imx350_isp_4608x3456_27fps_snapshot",
-    ],
-}
-
 cc_prebuilt_library_shared {
     name: "oneplus5_cheeseburger_libchromatix_imx350_isp_5184x3880_30fps_snapshot",
     defaults: ["oneplus5_variant_prebuilt_defaults"],
@@ -916,20 +594,6 @@ cc_prebuilt_library_shared {
             ],
         },
     },
-}
-
-install_symlink {
-    name: "oneplus5_cheeseburger_libchromatix_imx350_isp_5184x3880_30fps_snapshot_stage",
-    vendor: true,
-    enabled: select(soong_config_variable("oneplus5", "unified"), {
-        true: true,
-        default: false,
-    }),
-    installed_location: "oneplus/cheeseburger/lib/libchromatix_imx350_isp_5184x3880_30fps_snapshot.so",
-    symlink_target: "/vendor/lib/oneplus/cheeseburger/libchromatix_imx350_isp_5184x3880_30fps_snapshot.so",
-    required: [
-        "oneplus5_cheeseburger_libchromatix_imx350_isp_5184x3880_30fps_snapshot",
-    ],
 }
 
 cc_prebuilt_library_shared {
@@ -955,20 +619,6 @@ cc_prebuilt_library_shared {
     },
 }
 
-install_symlink {
-    name: "oneplus5_cheeseburger_libchromatix_imx350_postproc_stage",
-    vendor: true,
-    enabled: select(soong_config_variable("oneplus5", "unified"), {
-        true: true,
-        default: false,
-    }),
-    installed_location: "oneplus/cheeseburger/lib/libchromatix_imx350_postproc.so",
-    symlink_target: "/vendor/lib/oneplus/cheeseburger/libchromatix_imx350_postproc.so",
-    required: [
-        "oneplus5_cheeseburger_libchromatix_imx350_postproc",
-    ],
-}
-
 cc_prebuilt_library_shared {
     name: "oneplus5_cheeseburger_libchromatix_imx371_cpp_640x480_30fps_video",
     defaults: ["oneplus5_variant_prebuilt_defaults"],
@@ -990,20 +640,6 @@ cc_prebuilt_library_shared {
             ],
         },
     },
-}
-
-install_symlink {
-    name: "oneplus5_cheeseburger_libchromatix_imx371_cpp_640x480_30fps_video_stage",
-    vendor: true,
-    enabled: select(soong_config_variable("oneplus5", "unified"), {
-        true: true,
-        default: false,
-    }),
-    installed_location: "oneplus/cheeseburger/lib/libchromatix_imx371_cpp_640x480_30fps_video.so",
-    symlink_target: "/vendor/lib/oneplus/cheeseburger/libchromatix_imx371_cpp_640x480_30fps_video.so",
-    required: [
-        "oneplus5_cheeseburger_libchromatix_imx371_cpp_640x480_30fps_video",
-    ],
 }
 
 cc_prebuilt_library_shared {
@@ -1029,20 +665,6 @@ cc_prebuilt_library_shared {
     },
 }
 
-install_symlink {
-    name: "oneplus5_cheeseburger_libchromatix_imx398_3a_3264x2448_24fps_preview_bokeh_stage",
-    vendor: true,
-    enabled: select(soong_config_variable("oneplus5", "unified"), {
-        true: true,
-        default: false,
-    }),
-    installed_location: "oneplus/cheeseburger/lib/libchromatix_imx398_3a_3264x2448_24fps_preview_bokeh.so",
-    symlink_target: "/vendor/lib/oneplus/cheeseburger/libchromatix_imx398_3a_3264x2448_24fps_preview_bokeh.so",
-    required: [
-        "oneplus5_cheeseburger_libchromatix_imx398_3a_3264x2448_24fps_preview_bokeh",
-    ],
-}
-
 cc_prebuilt_library_shared {
     name: "oneplus5_cheeseburger_libchromatix_imx398_3a_wechat_preview",
     defaults: ["oneplus5_variant_prebuilt_defaults"],
@@ -1064,20 +686,6 @@ cc_prebuilt_library_shared {
             ],
         },
     },
-}
-
-install_symlink {
-    name: "oneplus5_cheeseburger_libchromatix_imx398_3a_wechat_preview_stage",
-    vendor: true,
-    enabled: select(soong_config_variable("oneplus5", "unified"), {
-        true: true,
-        default: false,
-    }),
-    installed_location: "oneplus/cheeseburger/lib/libchromatix_imx398_3a_wechat_preview.so",
-    symlink_target: "/vendor/lib/oneplus/cheeseburger/libchromatix_imx398_3a_wechat_preview.so",
-    required: [
-        "oneplus5_cheeseburger_libchromatix_imx398_3a_wechat_preview",
-    ],
 }
 
 cc_prebuilt_library_shared {
@@ -1103,20 +711,6 @@ cc_prebuilt_library_shared {
     },
 }
 
-install_symlink {
-    name: "oneplus5_cheeseburger_libchromatix_imx398_isp_zsl_snapshot_stage",
-    vendor: true,
-    enabled: select(soong_config_variable("oneplus5", "unified"), {
-        true: true,
-        default: false,
-    }),
-    installed_location: "oneplus/cheeseburger/lib/libchromatix_imx398_isp_zsl_snapshot.so",
-    symlink_target: "/vendor/lib/oneplus/cheeseburger/libchromatix_imx398_isp_zsl_snapshot.so",
-    required: [
-        "oneplus5_cheeseburger_libchromatix_imx398_isp_zsl_snapshot",
-    ],
-}
-
 cc_prebuilt_library_shared {
     name: "oneplus5_cheeseburger_libchromatix_imx398_preview_1080p_cpp",
     defaults: ["oneplus5_variant_prebuilt_defaults"],
@@ -1138,20 +732,6 @@ cc_prebuilt_library_shared {
             ],
         },
     },
-}
-
-install_symlink {
-    name: "oneplus5_cheeseburger_libchromatix_imx398_preview_1080p_cpp_stage",
-    vendor: true,
-    enabled: select(soong_config_variable("oneplus5", "unified"), {
-        true: true,
-        default: false,
-    }),
-    installed_location: "oneplus/cheeseburger/lib/libchromatix_imx398_preview_1080p_cpp.so",
-    symlink_target: "/vendor/lib/oneplus/cheeseburger/libchromatix_imx398_preview_1080p_cpp.so",
-    required: [
-        "oneplus5_cheeseburger_libchromatix_imx398_preview_1080p_cpp",
-    ],
 }
 
 cc_prebuilt_library_shared {
@@ -1181,20 +761,6 @@ cc_prebuilt_library_shared {
     },
 }
 
-install_symlink {
-    name: "libmmcamera2_iface_modules_stage",
-    vendor: true,
-    enabled: select(soong_config_variable("oneplus5", "unified"), {
-        true: true,
-        default: false,
-    }),
-    installed_location: "oneplus/cheeseburger/lib/libmmcamera2_iface_modules.so",
-    symlink_target: "/vendor/lib/oneplus/cheeseburger/libmmcamera2_iface_modules.so",
-    required: [
-        "libmmcamera2_iface_modules",
-    ],
-}
-
 cc_prebuilt_library_shared {
     name: "libmmcamera2_imglib_modules",
     defaults: ["oneplus5_variant_prebuilt_defaults"],
@@ -1222,20 +788,6 @@ cc_prebuilt_library_shared {
     },
 }
 
-install_symlink {
-    name: "libmmcamera2_imglib_modules_stage",
-    vendor: true,
-    enabled: select(soong_config_variable("oneplus5", "unified"), {
-        true: true,
-        default: false,
-    }),
-    installed_location: "oneplus/cheeseburger/lib/libmmcamera2_imglib_modules.so",
-    symlink_target: "/vendor/lib/oneplus/cheeseburger/libmmcamera2_imglib_modules.so",
-    required: [
-        "libmmcamera2_imglib_modules",
-    ],
-}
-
 cc_prebuilt_library_shared {
     name: "libmmcamera2_mct",
     defaults: ["oneplus5_variant_prebuilt_defaults"],
@@ -1259,20 +811,6 @@ cc_prebuilt_library_shared {
             ],
         },
     },
-}
-
-install_symlink {
-    name: "libmmcamera2_mct_stage",
-    vendor: true,
-    enabled: select(soong_config_variable("oneplus5", "unified"), {
-        true: true,
-        default: false,
-    }),
-    installed_location: "oneplus/cheeseburger/lib/libmmcamera2_mct.so",
-    symlink_target: "/vendor/lib/oneplus/cheeseburger/libmmcamera2_mct.so",
-    required: [
-        "libmmcamera2_mct",
-    ],
 }
 
 cc_prebuilt_library_shared {
@@ -1303,20 +841,6 @@ cc_prebuilt_library_shared {
             ],
         },
     },
-}
-
-install_symlink {
-    name: "libmmcamera2_sensor_modules_stage",
-    vendor: true,
-    enabled: select(soong_config_variable("oneplus5", "unified"), {
-        true: true,
-        default: false,
-    }),
-    installed_location: "oneplus/cheeseburger/lib/libmmcamera2_sensor_modules.so",
-    symlink_target: "/vendor/lib/oneplus/cheeseburger/libmmcamera2_sensor_modules.so",
-    required: [
-        "libmmcamera2_sensor_modules",
-    ],
 }
 
 cc_prebuilt_library_shared {
@@ -1356,20 +880,6 @@ cc_prebuilt_library_shared {
     },
 }
 
-install_symlink {
-    name: "libmmcamera2_stats_modules_stage",
-    vendor: true,
-    enabled: select(soong_config_variable("oneplus5", "unified"), {
-        true: true,
-        default: false,
-    }),
-    installed_location: "oneplus/cheeseburger/lib/libmmcamera2_stats_modules.so",
-    symlink_target: "/vendor/lib/oneplus/cheeseburger/libmmcamera2_stats_modules.so",
-    required: [
-        "libmmcamera2_stats_modules",
-    ],
-}
-
 cc_prebuilt_library_shared {
     name: "oneplus5_cheeseburger_libmmcamera_imx350",
     defaults: ["oneplus5_variant_prebuilt_defaults"],
@@ -1392,20 +902,6 @@ cc_prebuilt_library_shared {
             ],
         },
     },
-}
-
-install_symlink {
-    name: "oneplus5_cheeseburger_libmmcamera_imx350_stage",
-    vendor: true,
-    enabled: select(soong_config_variable("oneplus5", "unified"), {
-        true: true,
-        default: false,
-    }),
-    installed_location: "oneplus/cheeseburger/lib/libmmcamera_imx350.so",
-    symlink_target: "/vendor/lib/oneplus/cheeseburger/libmmcamera_imx350.so",
-    required: [
-        "oneplus5_cheeseburger_libmmcamera_imx350",
-    ],
 }
 
 cc_prebuilt_library_shared {
@@ -1433,20 +929,6 @@ cc_prebuilt_library_shared {
     },
 }
 
-install_symlink {
-    name: "oneplus5_cheeseburger_libmmcamera_imx350_gt24c64ass_eeprom_stage",
-    vendor: true,
-    enabled: select(soong_config_variable("oneplus5", "unified"), {
-        true: true,
-        default: false,
-    }),
-    installed_location: "oneplus/cheeseburger/lib/libmmcamera_imx350_gt24c64ass_eeprom.so",
-    symlink_target: "/vendor/lib/oneplus/cheeseburger/libmmcamera_imx350_gt24c64ass_eeprom.so",
-    required: [
-        "oneplus5_cheeseburger_libmmcamera_imx350_gt24c64ass_eeprom",
-    ],
-}
-
 cc_prebuilt_library_shared {
     name: "oneplus5_cheeseburger_libmmcamera_imx398",
     defaults: ["oneplus5_variant_prebuilt_defaults"],
@@ -1468,20 +950,6 @@ cc_prebuilt_library_shared {
             ],
         },
     },
-}
-
-install_symlink {
-    name: "oneplus5_cheeseburger_libmmcamera_imx398_stage",
-    vendor: true,
-    enabled: select(soong_config_variable("oneplus5", "unified"), {
-        true: true,
-        default: false,
-    }),
-    installed_location: "oneplus/cheeseburger/lib/libmmcamera_imx398.so",
-    symlink_target: "/vendor/lib/oneplus/cheeseburger/libmmcamera_imx398.so",
-    required: [
-        "oneplus5_cheeseburger_libmmcamera_imx398",
-    ],
 }
 
 cc_prebuilt_library_shared {
@@ -1514,20 +982,6 @@ cc_prebuilt_library_shared {
             ],
         },
     },
-}
-
-install_symlink {
-    name: "oneplus5_cheeseburger_fingerprint.msm8998_stage",
-    vendor: true,
-    enabled: select(soong_config_variable("oneplus5", "unified"), {
-        true: true,
-        default: false,
-    }),
-    installed_location: "oneplus/cheeseburger/lib64/hw/fingerprint.msm8998.so",
-    symlink_target: "/vendor/lib64/oneplus/cheeseburger/hw/fingerprint.msm8998.so",
-    required: [
-        "oneplus5_cheeseburger_fingerprint.msm8998",
-    ],
 }
 
 cc_prebuilt_library_shared {
@@ -1571,20 +1025,6 @@ cc_prebuilt_library_shared {
     },
 }
 
-install_symlink {
-    name: "oneplus5_dumpling_camera.msm8998_stage",
-    vendor: true,
-    enabled: select(soong_config_variable("oneplus5", "unified"), {
-        true: true,
-        default: false,
-    }),
-    installed_location: "oneplus/dumpling/lib/hw/camera.msm8998.so",
-    symlink_target: "/vendor/lib/oneplus/dumpling/hw/camera.msm8998.so",
-    required: [
-        "oneplus5_dumpling_camera.msm8998",
-    ],
-}
-
 cc_prebuilt_library_shared {
     name: "oneplus5_dumpling_libactuator_lc898217xc_imx376k",
     defaults: ["oneplus5_variant_prebuilt_defaults"],
@@ -1606,20 +1046,6 @@ cc_prebuilt_library_shared {
             ],
         },
     },
-}
-
-install_symlink {
-    name: "oneplus5_dumpling_libactuator_lc898217xc_imx376k_stage",
-    vendor: true,
-    enabled: select(soong_config_variable("oneplus5", "unified"), {
-        true: true,
-        default: false,
-    }),
-    installed_location: "oneplus/dumpling/lib/libactuator_lc898217xc_imx376k.so",
-    symlink_target: "/vendor/lib/oneplus/dumpling/libactuator_lc898217xc_imx376k.so",
-    required: [
-        "oneplus5_dumpling_libactuator_lc898217xc_imx376k",
-    ],
 }
 
 cc_prebuilt_library_shared {
@@ -1645,20 +1071,6 @@ cc_prebuilt_library_shared {
     },
 }
 
-install_symlink {
-    name: "oneplus5_dumpling_libchromatix_imx376k_3a_1840x1380_30fps_preview_bokeh_stage",
-    vendor: true,
-    enabled: select(soong_config_variable("oneplus5", "unified"), {
-        true: true,
-        default: false,
-    }),
-    installed_location: "oneplus/dumpling/lib/libchromatix_imx376k_3a_1840x1380_30fps_preview_bokeh.so",
-    symlink_target: "/vendor/lib/oneplus/dumpling/libchromatix_imx376k_3a_1840x1380_30fps_preview_bokeh.so",
-    required: [
-        "oneplus5_dumpling_libchromatix_imx376k_3a_1840x1380_30fps_preview_bokeh",
-    ],
-}
-
 cc_prebuilt_library_shared {
     name: "oneplus5_dumpling_libchromatix_imx376k_3a_2592x1458_120fps_video",
     defaults: ["oneplus5_variant_prebuilt_defaults"],
@@ -1680,20 +1092,6 @@ cc_prebuilt_library_shared {
             ],
         },
     },
-}
-
-install_symlink {
-    name: "oneplus5_dumpling_libchromatix_imx376k_3a_2592x1458_120fps_video_stage",
-    vendor: true,
-    enabled: select(soong_config_variable("oneplus5", "unified"), {
-        true: true,
-        default: false,
-    }),
-    installed_location: "oneplus/dumpling/lib/libchromatix_imx376k_3a_2592x1458_120fps_video.so",
-    symlink_target: "/vendor/lib/oneplus/dumpling/libchromatix_imx376k_3a_2592x1458_120fps_video.so",
-    required: [
-        "oneplus5_dumpling_libchromatix_imx376k_3a_2592x1458_120fps_video",
-    ],
 }
 
 cc_prebuilt_library_shared {
@@ -1719,20 +1117,6 @@ cc_prebuilt_library_shared {
     },
 }
 
-install_symlink {
-    name: "oneplus5_dumpling_libchromatix_imx376k_3a_2592x1458_60fps_video_stage",
-    vendor: true,
-    enabled: select(soong_config_variable("oneplus5", "unified"), {
-        true: true,
-        default: false,
-    }),
-    installed_location: "oneplus/dumpling/lib/libchromatix_imx376k_3a_2592x1458_60fps_video.so",
-    symlink_target: "/vendor/lib/oneplus/dumpling/libchromatix_imx376k_3a_2592x1458_60fps_video.so",
-    required: [
-        "oneplus5_dumpling_libchromatix_imx376k_3a_2592x1458_60fps_video",
-    ],
-}
-
 cc_prebuilt_library_shared {
     name: "oneplus5_dumpling_libchromatix_imx376k_3a_2592x1940_30fps_preview",
     defaults: ["oneplus5_variant_prebuilt_defaults"],
@@ -1754,20 +1138,6 @@ cc_prebuilt_library_shared {
             ],
         },
     },
-}
-
-install_symlink {
-    name: "oneplus5_dumpling_libchromatix_imx376k_3a_2592x1940_30fps_preview_stage",
-    vendor: true,
-    enabled: select(soong_config_variable("oneplus5", "unified"), {
-        true: true,
-        default: false,
-    }),
-    installed_location: "oneplus/dumpling/lib/libchromatix_imx376k_3a_2592x1940_30fps_preview.so",
-    symlink_target: "/vendor/lib/oneplus/dumpling/libchromatix_imx376k_3a_2592x1940_30fps_preview.so",
-    required: [
-        "oneplus5_dumpling_libchromatix_imx376k_3a_2592x1940_30fps_preview",
-    ],
 }
 
 cc_prebuilt_library_shared {
@@ -1793,20 +1163,6 @@ cc_prebuilt_library_shared {
     },
 }
 
-install_symlink {
-    name: "oneplus5_dumpling_libchromatix_imx376k_3a_2592x1940_30fps_preview_bokeh_stage",
-    vendor: true,
-    enabled: select(soong_config_variable("oneplus5", "unified"), {
-        true: true,
-        default: false,
-    }),
-    installed_location: "oneplus/dumpling/lib/libchromatix_imx376k_3a_2592x1940_30fps_preview_bokeh.so",
-    symlink_target: "/vendor/lib/oneplus/dumpling/libchromatix_imx376k_3a_2592x1940_30fps_preview_bokeh.so",
-    required: [
-        "oneplus5_dumpling_libchromatix_imx376k_3a_2592x1940_30fps_preview_bokeh",
-    ],
-}
-
 cc_prebuilt_library_shared {
     name: "oneplus5_dumpling_libchromatix_imx376k_3a_2592x1940_30fps_preview_wechat",
     defaults: ["oneplus5_variant_prebuilt_defaults"],
@@ -1828,20 +1184,6 @@ cc_prebuilt_library_shared {
             ],
         },
     },
-}
-
-install_symlink {
-    name: "oneplus5_dumpling_libchromatix_imx376k_3a_2592x1940_30fps_preview_wechat_stage",
-    vendor: true,
-    enabled: select(soong_config_variable("oneplus5", "unified"), {
-        true: true,
-        default: false,
-    }),
-    installed_location: "oneplus/dumpling/lib/libchromatix_imx376k_3a_2592x1940_30fps_preview_wechat.so",
-    symlink_target: "/vendor/lib/oneplus/dumpling/libchromatix_imx376k_3a_2592x1940_30fps_preview_wechat.so",
-    required: [
-        "oneplus5_dumpling_libchromatix_imx376k_3a_2592x1940_30fps_preview_wechat",
-    ],
 }
 
 cc_prebuilt_library_shared {
@@ -1867,20 +1209,6 @@ cc_prebuilt_library_shared {
     },
 }
 
-install_symlink {
-    name: "oneplus5_dumpling_libchromatix_imx376k_common_stage",
-    vendor: true,
-    enabled: select(soong_config_variable("oneplus5", "unified"), {
-        true: true,
-        default: false,
-    }),
-    installed_location: "oneplus/dumpling/lib/libchromatix_imx376k_common.so",
-    symlink_target: "/vendor/lib/oneplus/dumpling/libchromatix_imx376k_common.so",
-    required: [
-        "oneplus5_dumpling_libchromatix_imx376k_common",
-    ],
-}
-
 cc_prebuilt_library_shared {
     name: "oneplus5_dumpling_libchromatix_imx376k_cpp_2592x1458_120fps_video",
     defaults: ["oneplus5_variant_prebuilt_defaults"],
@@ -1902,20 +1230,6 @@ cc_prebuilt_library_shared {
             ],
         },
     },
-}
-
-install_symlink {
-    name: "oneplus5_dumpling_libchromatix_imx376k_cpp_2592x1458_120fps_video_stage",
-    vendor: true,
-    enabled: select(soong_config_variable("oneplus5", "unified"), {
-        true: true,
-        default: false,
-    }),
-    installed_location: "oneplus/dumpling/lib/libchromatix_imx376k_cpp_2592x1458_120fps_video.so",
-    symlink_target: "/vendor/lib/oneplus/dumpling/libchromatix_imx376k_cpp_2592x1458_120fps_video.so",
-    required: [
-        "oneplus5_dumpling_libchromatix_imx376k_cpp_2592x1458_120fps_video",
-    ],
 }
 
 cc_prebuilt_library_shared {
@@ -1941,20 +1255,6 @@ cc_prebuilt_library_shared {
     },
 }
 
-install_symlink {
-    name: "oneplus5_dumpling_libchromatix_imx376k_cpp_2592x1458_60fps_video_stage",
-    vendor: true,
-    enabled: select(soong_config_variable("oneplus5", "unified"), {
-        true: true,
-        default: false,
-    }),
-    installed_location: "oneplus/dumpling/lib/libchromatix_imx376k_cpp_2592x1458_60fps_video.so",
-    symlink_target: "/vendor/lib/oneplus/dumpling/libchromatix_imx376k_cpp_2592x1458_60fps_video.so",
-    required: [
-        "oneplus5_dumpling_libchromatix_imx376k_cpp_2592x1458_60fps_video",
-    ],
-}
-
 cc_prebuilt_library_shared {
     name: "oneplus5_dumpling_libchromatix_imx376k_cpp_2592x1940_24fps_preview_bokeh",
     defaults: ["oneplus5_variant_prebuilt_defaults"],
@@ -1976,20 +1276,6 @@ cc_prebuilt_library_shared {
             ],
         },
     },
-}
-
-install_symlink {
-    name: "oneplus5_dumpling_libchromatix_imx376k_cpp_2592x1940_24fps_preview_bokeh_stage",
-    vendor: true,
-    enabled: select(soong_config_variable("oneplus5", "unified"), {
-        true: true,
-        default: false,
-    }),
-    installed_location: "oneplus/dumpling/lib/libchromatix_imx376k_cpp_2592x1940_24fps_preview_bokeh.so",
-    symlink_target: "/vendor/lib/oneplus/dumpling/libchromatix_imx376k_cpp_2592x1940_24fps_preview_bokeh.so",
-    required: [
-        "oneplus5_dumpling_libchromatix_imx376k_cpp_2592x1940_24fps_preview_bokeh",
-    ],
 }
 
 cc_prebuilt_library_shared {
@@ -2015,20 +1301,6 @@ cc_prebuilt_library_shared {
     },
 }
 
-install_symlink {
-    name: "oneplus5_dumpling_libchromatix_imx376k_cpp_2592x1940_24fps_snapshot_bokeh_stage",
-    vendor: true,
-    enabled: select(soong_config_variable("oneplus5", "unified"), {
-        true: true,
-        default: false,
-    }),
-    installed_location: "oneplus/dumpling/lib/libchromatix_imx376k_cpp_2592x1940_24fps_snapshot_bokeh.so",
-    symlink_target: "/vendor/lib/oneplus/dumpling/libchromatix_imx376k_cpp_2592x1940_24fps_snapshot_bokeh.so",
-    required: [
-        "oneplus5_dumpling_libchromatix_imx376k_cpp_2592x1940_24fps_snapshot_bokeh",
-    ],
-}
-
 cc_prebuilt_library_shared {
     name: "oneplus5_dumpling_libchromatix_imx376k_cpp_2592x1940_30fps_preview",
     defaults: ["oneplus5_variant_prebuilt_defaults"],
@@ -2050,20 +1322,6 @@ cc_prebuilt_library_shared {
             ],
         },
     },
-}
-
-install_symlink {
-    name: "oneplus5_dumpling_libchromatix_imx376k_cpp_2592x1940_30fps_preview_stage",
-    vendor: true,
-    enabled: select(soong_config_variable("oneplus5", "unified"), {
-        true: true,
-        default: false,
-    }),
-    installed_location: "oneplus/dumpling/lib/libchromatix_imx376k_cpp_2592x1940_30fps_preview.so",
-    symlink_target: "/vendor/lib/oneplus/dumpling/libchromatix_imx376k_cpp_2592x1940_30fps_preview.so",
-    required: [
-        "oneplus5_dumpling_libchromatix_imx376k_cpp_2592x1940_30fps_preview",
-    ],
 }
 
 cc_prebuilt_library_shared {
@@ -2089,20 +1347,6 @@ cc_prebuilt_library_shared {
     },
 }
 
-install_symlink {
-    name: "oneplus5_dumpling_libchromatix_imx376k_cpp_2592x1940_30fps_snapshot_stage",
-    vendor: true,
-    enabled: select(soong_config_variable("oneplus5", "unified"), {
-        true: true,
-        default: false,
-    }),
-    installed_location: "oneplus/dumpling/lib/libchromatix_imx376k_cpp_2592x1940_30fps_snapshot.so",
-    symlink_target: "/vendor/lib/oneplus/dumpling/libchromatix_imx376k_cpp_2592x1940_30fps_snapshot.so",
-    required: [
-        "oneplus5_dumpling_libchromatix_imx376k_cpp_2592x1940_30fps_snapshot",
-    ],
-}
-
 cc_prebuilt_library_shared {
     name: "oneplus5_dumpling_libchromatix_imx376k_isp_2592x1458_120fps_video",
     defaults: ["oneplus5_variant_prebuilt_defaults"],
@@ -2124,20 +1368,6 @@ cc_prebuilt_library_shared {
             ],
         },
     },
-}
-
-install_symlink {
-    name: "oneplus5_dumpling_libchromatix_imx376k_isp_2592x1458_120fps_video_stage",
-    vendor: true,
-    enabled: select(soong_config_variable("oneplus5", "unified"), {
-        true: true,
-        default: false,
-    }),
-    installed_location: "oneplus/dumpling/lib/libchromatix_imx376k_isp_2592x1458_120fps_video.so",
-    symlink_target: "/vendor/lib/oneplus/dumpling/libchromatix_imx376k_isp_2592x1458_120fps_video.so",
-    required: [
-        "oneplus5_dumpling_libchromatix_imx376k_isp_2592x1458_120fps_video",
-    ],
 }
 
 cc_prebuilt_library_shared {
@@ -2163,20 +1393,6 @@ cc_prebuilt_library_shared {
     },
 }
 
-install_symlink {
-    name: "oneplus5_dumpling_libchromatix_imx376k_isp_2592x1458_60fps_video_stage",
-    vendor: true,
-    enabled: select(soong_config_variable("oneplus5", "unified"), {
-        true: true,
-        default: false,
-    }),
-    installed_location: "oneplus/dumpling/lib/libchromatix_imx376k_isp_2592x1458_60fps_video.so",
-    symlink_target: "/vendor/lib/oneplus/dumpling/libchromatix_imx376k_isp_2592x1458_60fps_video.so",
-    required: [
-        "oneplus5_dumpling_libchromatix_imx376k_isp_2592x1458_60fps_video",
-    ],
-}
-
 cc_prebuilt_library_shared {
     name: "oneplus5_dumpling_libchromatix_imx376k_isp_2592x1940_24fps_snapshot_bokeh",
     defaults: ["oneplus5_variant_prebuilt_defaults"],
@@ -2198,20 +1414,6 @@ cc_prebuilt_library_shared {
             ],
         },
     },
-}
-
-install_symlink {
-    name: "oneplus5_dumpling_libchromatix_imx376k_isp_2592x1940_24fps_snapshot_bokeh_stage",
-    vendor: true,
-    enabled: select(soong_config_variable("oneplus5", "unified"), {
-        true: true,
-        default: false,
-    }),
-    installed_location: "oneplus/dumpling/lib/libchromatix_imx376k_isp_2592x1940_24fps_snapshot_bokeh.so",
-    symlink_target: "/vendor/lib/oneplus/dumpling/libchromatix_imx376k_isp_2592x1940_24fps_snapshot_bokeh.so",
-    required: [
-        "oneplus5_dumpling_libchromatix_imx376k_isp_2592x1940_24fps_snapshot_bokeh",
-    ],
 }
 
 cc_prebuilt_library_shared {
@@ -2237,20 +1439,6 @@ cc_prebuilt_library_shared {
     },
 }
 
-install_symlink {
-    name: "oneplus5_dumpling_libchromatix_imx376k_isp_2592x1940_30fps_snapshot_stage",
-    vendor: true,
-    enabled: select(soong_config_variable("oneplus5", "unified"), {
-        true: true,
-        default: false,
-    }),
-    installed_location: "oneplus/dumpling/lib/libchromatix_imx376k_isp_2592x1940_30fps_snapshot.so",
-    symlink_target: "/vendor/lib/oneplus/dumpling/libchromatix_imx376k_isp_2592x1940_30fps_snapshot.so",
-    required: [
-        "oneplus5_dumpling_libchromatix_imx376k_isp_2592x1940_30fps_snapshot",
-    ],
-}
-
 cc_prebuilt_library_shared {
     name: "oneplus5_dumpling_libchromatix_imx376k_postproc",
     defaults: ["oneplus5_variant_prebuilt_defaults"],
@@ -2272,20 +1460,6 @@ cc_prebuilt_library_shared {
             ],
         },
     },
-}
-
-install_symlink {
-    name: "oneplus5_dumpling_libchromatix_imx376k_postproc_stage",
-    vendor: true,
-    enabled: select(soong_config_variable("oneplus5", "unified"), {
-        true: true,
-        default: false,
-    }),
-    installed_location: "oneplus/dumpling/lib/libchromatix_imx376k_postproc.so",
-    symlink_target: "/vendor/lib/oneplus/dumpling/libchromatix_imx376k_postproc.so",
-    required: [
-        "oneplus5_dumpling_libchromatix_imx376k_postproc",
-    ],
 }
 
 cc_prebuilt_library_shared {
@@ -2311,20 +1485,6 @@ cc_prebuilt_library_shared {
     },
 }
 
-install_symlink {
-    name: "oneplus5_dumpling_libchromatix_imx398_3a_4608x3456_30fps_preview_bokeh_stage",
-    vendor: true,
-    enabled: select(soong_config_variable("oneplus5", "unified"), {
-        true: true,
-        default: false,
-    }),
-    installed_location: "oneplus/dumpling/lib/libchromatix_imx398_3a_4608x3456_30fps_preview_bokeh.so",
-    symlink_target: "/vendor/lib/oneplus/dumpling/libchromatix_imx398_3a_4608x3456_30fps_preview_bokeh.so",
-    required: [
-        "oneplus5_dumpling_libchromatix_imx398_3a_4608x3456_30fps_preview_bokeh",
-    ],
-}
-
 cc_prebuilt_library_shared {
     name: "oneplus5_dumpling_libchromatix_imx398_cpp_4608x3456_snapshot_bokeh",
     defaults: ["oneplus5_variant_prebuilt_defaults"],
@@ -2346,20 +1506,6 @@ cc_prebuilt_library_shared {
             ],
         },
     },
-}
-
-install_symlink {
-    name: "oneplus5_dumpling_libchromatix_imx398_cpp_4608x3456_snapshot_bokeh_stage",
-    vendor: true,
-    enabled: select(soong_config_variable("oneplus5", "unified"), {
-        true: true,
-        default: false,
-    }),
-    installed_location: "oneplus/dumpling/lib/libchromatix_imx398_cpp_4608x3456_snapshot_bokeh.so",
-    symlink_target: "/vendor/lib/oneplus/dumpling/libchromatix_imx398_cpp_4608x3456_snapshot_bokeh.so",
-    required: [
-        "oneplus5_dumpling_libchromatix_imx398_cpp_4608x3456_snapshot_bokeh",
-    ],
 }
 
 cc_prebuilt_library_shared {
@@ -2389,20 +1535,6 @@ cc_prebuilt_library_shared {
     },
 }
 
-install_symlink {
-    name: "oneplus5_dumpling_libmmcamera2_iface_modules_stage",
-    vendor: true,
-    enabled: select(soong_config_variable("oneplus5", "unified"), {
-        true: true,
-        default: false,
-    }),
-    installed_location: "oneplus/dumpling/lib/libmmcamera2_iface_modules.so",
-    symlink_target: "/vendor/lib/oneplus/dumpling/libmmcamera2_iface_modules.so",
-    required: [
-        "oneplus5_dumpling_libmmcamera2_iface_modules",
-    ],
-}
-
 cc_prebuilt_library_shared {
     name: "oneplus5_dumpling_libmmcamera2_imglib_modules",
     defaults: ["oneplus5_variant_prebuilt_defaults"],
@@ -2430,20 +1562,6 @@ cc_prebuilt_library_shared {
     },
 }
 
-install_symlink {
-    name: "oneplus5_dumpling_libmmcamera2_imglib_modules_stage",
-    vendor: true,
-    enabled: select(soong_config_variable("oneplus5", "unified"), {
-        true: true,
-        default: false,
-    }),
-    installed_location: "oneplus/dumpling/lib/libmmcamera2_imglib_modules.so",
-    symlink_target: "/vendor/lib/oneplus/dumpling/libmmcamera2_imglib_modules.so",
-    required: [
-        "oneplus5_dumpling_libmmcamera2_imglib_modules",
-    ],
-}
-
 cc_prebuilt_library_shared {
     name: "oneplus5_dumpling_libmmcamera2_mct",
     defaults: ["oneplus5_variant_prebuilt_defaults"],
@@ -2467,20 +1585,6 @@ cc_prebuilt_library_shared {
             ],
         },
     },
-}
-
-install_symlink {
-    name: "oneplus5_dumpling_libmmcamera2_mct_stage",
-    vendor: true,
-    enabled: select(soong_config_variable("oneplus5", "unified"), {
-        true: true,
-        default: false,
-    }),
-    installed_location: "oneplus/dumpling/lib/libmmcamera2_mct.so",
-    symlink_target: "/vendor/lib/oneplus/dumpling/libmmcamera2_mct.so",
-    required: [
-        "oneplus5_dumpling_libmmcamera2_mct",
-    ],
 }
 
 cc_prebuilt_library_shared {
@@ -2511,20 +1615,6 @@ cc_prebuilt_library_shared {
             ],
         },
     },
-}
-
-install_symlink {
-    name: "oneplus5_dumpling_libmmcamera2_sensor_modules_stage",
-    vendor: true,
-    enabled: select(soong_config_variable("oneplus5", "unified"), {
-        true: true,
-        default: false,
-    }),
-    installed_location: "oneplus/dumpling/lib/libmmcamera2_sensor_modules.so",
-    symlink_target: "/vendor/lib/oneplus/dumpling/libmmcamera2_sensor_modules.so",
-    required: [
-        "oneplus5_dumpling_libmmcamera2_sensor_modules",
-    ],
 }
 
 cc_prebuilt_library_shared {
@@ -2564,20 +1654,6 @@ cc_prebuilt_library_shared {
     },
 }
 
-install_symlink {
-    name: "oneplus5_dumpling_libmmcamera2_stats_modules_stage",
-    vendor: true,
-    enabled: select(soong_config_variable("oneplus5", "unified"), {
-        true: true,
-        default: false,
-    }),
-    installed_location: "oneplus/dumpling/lib/libmmcamera2_stats_modules.so",
-    symlink_target: "/vendor/lib/oneplus/dumpling/libmmcamera2_stats_modules.so",
-    required: [
-        "oneplus5_dumpling_libmmcamera2_stats_modules",
-    ],
-}
-
 cc_prebuilt_library_shared {
     name: "oneplus5_dumpling_libmmcamera_imx398",
     defaults: ["oneplus5_variant_prebuilt_defaults"],
@@ -2599,20 +1675,6 @@ cc_prebuilt_library_shared {
             ],
         },
     },
-}
-
-install_symlink {
-    name: "oneplus5_dumpling_libmmcamera_imx398_stage",
-    vendor: true,
-    enabled: select(soong_config_variable("oneplus5", "unified"), {
-        true: true,
-        default: false,
-    }),
-    installed_location: "oneplus/dumpling/lib/libmmcamera_imx398.so",
-    symlink_target: "/vendor/lib/oneplus/dumpling/libmmcamera_imx398.so",
-    required: [
-        "oneplus5_dumpling_libmmcamera_imx398",
-    ],
 }
 
 cc_prebuilt_library_shared {
@@ -2645,20 +1707,6 @@ cc_prebuilt_library_shared {
     },
 }
 
-install_symlink {
-    name: "oneplus5_dumpling_fingerprint.msm8998_stage",
-    vendor: true,
-    enabled: select(soong_config_variable("oneplus5", "unified"), {
-        true: true,
-        default: false,
-    }),
-    installed_location: "oneplus/dumpling/lib64/hw/fingerprint.msm8998.so",
-    symlink_target: "/vendor/lib64/oneplus/dumpling/hw/fingerprint.msm8998.so",
-    required: [
-        "oneplus5_dumpling_fingerprint.msm8998",
-    ],
-}
-
 cc_prebuilt_library_shared {
     name: "oneplus5_dumpling_libgf_ca",
     defaults: ["oneplus5_variant_prebuilt_defaults"],
@@ -2681,20 +1729,6 @@ cc_prebuilt_library_shared {
             ],
         },
     },
-}
-
-install_symlink {
-    name: "oneplus5_dumpling_libgf_ca_stage",
-    vendor: true,
-    enabled: select(soong_config_variable("oneplus5", "unified"), {
-        true: true,
-        default: false,
-    }),
-    installed_location: "oneplus/dumpling/lib64/libgf_ca.so",
-    symlink_target: "/vendor/lib64/oneplus/dumpling/libgf_ca.so",
-    required: [
-        "oneplus5_dumpling_libgf_ca",
-    ],
 }
 
 cc_prebuilt_library_shared {
@@ -2723,20 +1757,6 @@ cc_prebuilt_library_shared {
             ],
         },
     },
-}
-
-install_symlink {
-    name: "oneplus5_dumpling_libgf_hal_stage",
-    vendor: true,
-    enabled: select(soong_config_variable("oneplus5", "unified"), {
-        true: true,
-        default: false,
-    }),
-    installed_location: "oneplus/dumpling/lib64/libgf_hal.so",
-    symlink_target: "/vendor/lib64/oneplus/dumpling/libgf_hal.so",
-    required: [
-        "oneplus5_dumpling_libgf_hal",
-    ],
 }
 
 cc_prebuilt_library_shared {
@@ -2768,14 +1788,890 @@ cc_prebuilt_library_shared {
 }
 
 install_symlink {
-    name: "oneplus5_dumpling_libgoodixfingerprintd_binder_stage",
+    name: "oneplus5_selected_lib_hw_camera.msm8998.so",
     vendor: true,
     enabled: select(soong_config_variable("oneplus5", "unified"), {
         true: true,
         default: false,
     }),
-    installed_location: "oneplus/dumpling/lib64/libgoodixfingerprintd_binder.so",
-    symlink_target: "/vendor/lib64/oneplus/dumpling/libgoodixfingerprintd_binder.so",
+    installed_location: "lib/hw/camera.msm8998.so",
+    symlink_target: "/vendor/lib/oneplus/selected/hw/camera.msm8998.so",
+    required: [
+        "oneplus5_cheeseburger_camera.msm8998",
+        "oneplus5_dumpling_camera.msm8998",
+    ],
+}
+
+install_symlink {
+    name: "oneplus5_selected_lib_libSonyIMX350PdafLibrary.so",
+    vendor: true,
+    enabled: select(soong_config_variable("oneplus5", "unified"), {
+        true: true,
+        default: false,
+    }),
+    installed_location: "lib/libSonyIMX350PdafLibrary.so",
+    symlink_target: "/vendor/lib/oneplus/selected/libSonyIMX350PdafLibrary.so",
+    required: [
+        "oneplus5_cheeseburger_libSonyIMX350PdafLibrary",
+    ],
+}
+
+install_symlink {
+    name: "oneplus5_selected_lib_libactuator_lc898217xc_imx350.so",
+    vendor: true,
+    enabled: select(soong_config_variable("oneplus5", "unified"), {
+        true: true,
+        default: false,
+    }),
+    installed_location: "lib/libactuator_lc898217xc_imx350.so",
+    symlink_target: "/vendor/lib/oneplus/selected/libactuator_lc898217xc_imx350.so",
+    required: [
+        "oneplus5_cheeseburger_libactuator_lc898217xc_imx350",
+    ],
+}
+
+install_symlink {
+    name: "oneplus5_selected_lib_libchromatix_imx350_3a_1536x866_30fps_video.so",
+    vendor: true,
+    enabled: select(soong_config_variable("oneplus5", "unified"), {
+        true: true,
+        default: false,
+    }),
+    installed_location: "lib/libchromatix_imx350_3a_1536x866_30fps_video.so",
+    symlink_target: "/vendor/lib/oneplus/selected/libchromatix_imx350_3a_1536x866_30fps_video.so",
+    required: [
+        "oneplus5_cheeseburger_libchromatix_imx350_3a_1536x866_30fps_video",
+    ],
+}
+
+install_symlink {
+    name: "oneplus5_selected_lib_libchromatix_imx350_3a_2304x1300_30fps_preview.so",
+    vendor: true,
+    enabled: select(soong_config_variable("oneplus5", "unified"), {
+        true: true,
+        default: false,
+    }),
+    installed_location: "lib/libchromatix_imx350_3a_2304x1300_30fps_preview.so",
+    symlink_target: "/vendor/lib/oneplus/selected/libchromatix_imx350_3a_2304x1300_30fps_preview.so",
+    required: [
+        "oneplus5_cheeseburger_libchromatix_imx350_3a_2304x1300_30fps_preview",
+    ],
+}
+
+install_symlink {
+    name: "oneplus5_selected_lib_libchromatix_imx350_3a_2304x1300_30fps_video.so",
+    vendor: true,
+    enabled: select(soong_config_variable("oneplus5", "unified"), {
+        true: true,
+        default: false,
+    }),
+    installed_location: "lib/libchromatix_imx350_3a_2304x1300_30fps_video.so",
+    symlink_target: "/vendor/lib/oneplus/selected/libchromatix_imx350_3a_2304x1300_30fps_video.so",
+    required: [
+        "oneplus5_cheeseburger_libchromatix_imx350_3a_2304x1300_30fps_video",
+    ],
+}
+
+install_symlink {
+    name: "oneplus5_selected_lib_libchromatix_imx350_3a_2592x1940_24fps_preview_bokeh.so",
+    vendor: true,
+    enabled: select(soong_config_variable("oneplus5", "unified"), {
+        true: true,
+        default: false,
+    }),
+    installed_location: "lib/libchromatix_imx350_3a_2592x1940_24fps_preview_bokeh.so",
+    symlink_target: "/vendor/lib/oneplus/selected/libchromatix_imx350_3a_2592x1940_24fps_preview_bokeh.so",
+    required: [
+        "oneplus5_cheeseburger_libchromatix_imx350_3a_2592x1940_24fps_preview_bokeh",
+    ],
+}
+
+install_symlink {
+    name: "oneplus5_selected_lib_libchromatix_imx350_3a_4160x3120_30fps_preview_bokeh.so",
+    vendor: true,
+    enabled: select(soong_config_variable("oneplus5", "unified"), {
+        true: true,
+        default: false,
+    }),
+    installed_location: "lib/libchromatix_imx350_3a_4160x3120_30fps_preview_bokeh.so",
+    symlink_target: "/vendor/lib/oneplus/selected/libchromatix_imx350_3a_4160x3120_30fps_preview_bokeh.so",
+    required: [
+        "oneplus5_cheeseburger_libchromatix_imx350_3a_4160x3120_30fps_preview_bokeh",
+    ],
+}
+
+install_symlink {
+    name: "oneplus5_selected_lib_libchromatix_imx350_3a_4608x3456_27fps_preview.so",
+    vendor: true,
+    enabled: select(soong_config_variable("oneplus5", "unified"), {
+        true: true,
+        default: false,
+    }),
+    installed_location: "lib/libchromatix_imx350_3a_4608x3456_27fps_preview.so",
+    symlink_target: "/vendor/lib/oneplus/selected/libchromatix_imx350_3a_4608x3456_27fps_preview.so",
+    required: [
+        "oneplus5_cheeseburger_libchromatix_imx350_3a_4608x3456_27fps_preview",
+    ],
+}
+
+install_symlink {
+    name: "oneplus5_selected_lib_libchromatix_imx350_3a_5184x3880_30fps_preview.so",
+    vendor: true,
+    enabled: select(soong_config_variable("oneplus5", "unified"), {
+        true: true,
+        default: false,
+    }),
+    installed_location: "lib/libchromatix_imx350_3a_5184x3880_30fps_preview.so",
+    symlink_target: "/vendor/lib/oneplus/selected/libchromatix_imx350_3a_5184x3880_30fps_preview.so",
+    required: [
+        "oneplus5_cheeseburger_libchromatix_imx350_3a_5184x3880_30fps_preview",
+    ],
+}
+
+install_symlink {
+    name: "oneplus5_selected_lib_libchromatix_imx350_common.so",
+    vendor: true,
+    enabled: select(soong_config_variable("oneplus5", "unified"), {
+        true: true,
+        default: false,
+    }),
+    installed_location: "lib/libchromatix_imx350_common.so",
+    symlink_target: "/vendor/lib/oneplus/selected/libchromatix_imx350_common.so",
+    required: [
+        "oneplus5_cheeseburger_libchromatix_imx350_common",
+    ],
+}
+
+install_symlink {
+    name: "oneplus5_selected_lib_libchromatix_imx350_cpp_1536x866_30fps_video.so",
+    vendor: true,
+    enabled: select(soong_config_variable("oneplus5", "unified"), {
+        true: true,
+        default: false,
+    }),
+    installed_location: "lib/libchromatix_imx350_cpp_1536x866_30fps_video.so",
+    symlink_target: "/vendor/lib/oneplus/selected/libchromatix_imx350_cpp_1536x866_30fps_video.so",
+    required: [
+        "oneplus5_cheeseburger_libchromatix_imx350_cpp_1536x866_30fps_video",
+    ],
+}
+
+install_symlink {
+    name: "oneplus5_selected_lib_libchromatix_imx350_cpp_2304x1300_30fps_video.so",
+    vendor: true,
+    enabled: select(soong_config_variable("oneplus5", "unified"), {
+        true: true,
+        default: false,
+    }),
+    installed_location: "lib/libchromatix_imx350_cpp_2304x1300_30fps_video.so",
+    symlink_target: "/vendor/lib/oneplus/selected/libchromatix_imx350_cpp_2304x1300_30fps_video.so",
+    required: [
+        "oneplus5_cheeseburger_libchromatix_imx350_cpp_2304x1300_30fps_video",
+    ],
+}
+
+install_symlink {
+    name: "oneplus5_selected_lib_libchromatix_imx350_cpp_4160x3120_30fps_preview_bokeh.so",
+    vendor: true,
+    enabled: select(soong_config_variable("oneplus5", "unified"), {
+        true: true,
+        default: false,
+    }),
+    installed_location: "lib/libchromatix_imx350_cpp_4160x3120_30fps_preview_bokeh.so",
+    symlink_target: "/vendor/lib/oneplus/selected/libchromatix_imx350_cpp_4160x3120_30fps_preview_bokeh.so",
+    required: [
+        "oneplus5_cheeseburger_libchromatix_imx350_cpp_4160x3120_30fps_preview_bokeh",
+    ],
+}
+
+install_symlink {
+    name: "oneplus5_selected_lib_libchromatix_imx350_cpp_4160x3120_30fps_snapshot_bokeh.so",
+    vendor: true,
+    enabled: select(soong_config_variable("oneplus5", "unified"), {
+        true: true,
+        default: false,
+    }),
+    installed_location: "lib/libchromatix_imx350_cpp_4160x3120_30fps_snapshot_bokeh.so",
+    symlink_target: "/vendor/lib/oneplus/selected/libchromatix_imx350_cpp_4160x3120_30fps_snapshot_bokeh.so",
+    required: [
+        "oneplus5_cheeseburger_libchromatix_imx350_cpp_4160x3120_30fps_snapshot_bokeh",
+    ],
+}
+
+install_symlink {
+    name: "oneplus5_selected_lib_libchromatix_imx350_cpp_4608x3456_27fps_preview.so",
+    vendor: true,
+    enabled: select(soong_config_variable("oneplus5", "unified"), {
+        true: true,
+        default: false,
+    }),
+    installed_location: "lib/libchromatix_imx350_cpp_4608x3456_27fps_preview.so",
+    symlink_target: "/vendor/lib/oneplus/selected/libchromatix_imx350_cpp_4608x3456_27fps_preview.so",
+    required: [
+        "oneplus5_cheeseburger_libchromatix_imx350_cpp_4608x3456_27fps_preview",
+    ],
+}
+
+install_symlink {
+    name: "oneplus5_selected_lib_libchromatix_imx350_cpp_4608x3456_27fps_snapshot.so",
+    vendor: true,
+    enabled: select(soong_config_variable("oneplus5", "unified"), {
+        true: true,
+        default: false,
+    }),
+    installed_location: "lib/libchromatix_imx350_cpp_4608x3456_27fps_snapshot.so",
+    symlink_target: "/vendor/lib/oneplus/selected/libchromatix_imx350_cpp_4608x3456_27fps_snapshot.so",
+    required: [
+        "oneplus5_cheeseburger_libchromatix_imx350_cpp_4608x3456_27fps_snapshot",
+    ],
+}
+
+install_symlink {
+    name: "oneplus5_selected_lib_libchromatix_imx350_cpp_5184x3880_30fps_preview.so",
+    vendor: true,
+    enabled: select(soong_config_variable("oneplus5", "unified"), {
+        true: true,
+        default: false,
+    }),
+    installed_location: "lib/libchromatix_imx350_cpp_5184x3880_30fps_preview.so",
+    symlink_target: "/vendor/lib/oneplus/selected/libchromatix_imx350_cpp_5184x3880_30fps_preview.so",
+    required: [
+        "oneplus5_cheeseburger_libchromatix_imx350_cpp_5184x3880_30fps_preview",
+    ],
+}
+
+install_symlink {
+    name: "oneplus5_selected_lib_libchromatix_imx350_cpp_5184x3880_30fps_snapshot.so",
+    vendor: true,
+    enabled: select(soong_config_variable("oneplus5", "unified"), {
+        true: true,
+        default: false,
+    }),
+    installed_location: "lib/libchromatix_imx350_cpp_5184x3880_30fps_snapshot.so",
+    symlink_target: "/vendor/lib/oneplus/selected/libchromatix_imx350_cpp_5184x3880_30fps_snapshot.so",
+    required: [
+        "oneplus5_cheeseburger_libchromatix_imx350_cpp_5184x3880_30fps_snapshot",
+    ],
+}
+
+install_symlink {
+    name: "oneplus5_selected_lib_libchromatix_imx350_isp_1536x866_30fps_video.so",
+    vendor: true,
+    enabled: select(soong_config_variable("oneplus5", "unified"), {
+        true: true,
+        default: false,
+    }),
+    installed_location: "lib/libchromatix_imx350_isp_1536x866_30fps_video.so",
+    symlink_target: "/vendor/lib/oneplus/selected/libchromatix_imx350_isp_1536x866_30fps_video.so",
+    required: [
+        "oneplus5_cheeseburger_libchromatix_imx350_isp_1536x866_30fps_video",
+    ],
+}
+
+install_symlink {
+    name: "oneplus5_selected_lib_libchromatix_imx350_isp_2304x1300_30fps_video.so",
+    vendor: true,
+    enabled: select(soong_config_variable("oneplus5", "unified"), {
+        true: true,
+        default: false,
+    }),
+    installed_location: "lib/libchromatix_imx350_isp_2304x1300_30fps_video.so",
+    symlink_target: "/vendor/lib/oneplus/selected/libchromatix_imx350_isp_2304x1300_30fps_video.so",
+    required: [
+        "oneplus5_cheeseburger_libchromatix_imx350_isp_2304x1300_30fps_video",
+    ],
+}
+
+install_symlink {
+    name: "oneplus5_selected_lib_libchromatix_imx350_isp_4160x3120_30fps_snapshot_bokeh.so",
+    vendor: true,
+    enabled: select(soong_config_variable("oneplus5", "unified"), {
+        true: true,
+        default: false,
+    }),
+    installed_location: "lib/libchromatix_imx350_isp_4160x3120_30fps_snapshot_bokeh.so",
+    symlink_target: "/vendor/lib/oneplus/selected/libchromatix_imx350_isp_4160x3120_30fps_snapshot_bokeh.so",
+    required: [
+        "oneplus5_cheeseburger_libchromatix_imx350_isp_4160x3120_30fps_snapshot_bokeh",
+    ],
+}
+
+install_symlink {
+    name: "oneplus5_selected_lib_libchromatix_imx350_isp_4608x3456_27fps_snapshot.so",
+    vendor: true,
+    enabled: select(soong_config_variable("oneplus5", "unified"), {
+        true: true,
+        default: false,
+    }),
+    installed_location: "lib/libchromatix_imx350_isp_4608x3456_27fps_snapshot.so",
+    symlink_target: "/vendor/lib/oneplus/selected/libchromatix_imx350_isp_4608x3456_27fps_snapshot.so",
+    required: [
+        "oneplus5_cheeseburger_libchromatix_imx350_isp_4608x3456_27fps_snapshot",
+    ],
+}
+
+install_symlink {
+    name: "oneplus5_selected_lib_libchromatix_imx350_isp_5184x3880_30fps_snapshot.so",
+    vendor: true,
+    enabled: select(soong_config_variable("oneplus5", "unified"), {
+        true: true,
+        default: false,
+    }),
+    installed_location: "lib/libchromatix_imx350_isp_5184x3880_30fps_snapshot.so",
+    symlink_target: "/vendor/lib/oneplus/selected/libchromatix_imx350_isp_5184x3880_30fps_snapshot.so",
+    required: [
+        "oneplus5_cheeseburger_libchromatix_imx350_isp_5184x3880_30fps_snapshot",
+    ],
+}
+
+install_symlink {
+    name: "oneplus5_selected_lib_libchromatix_imx350_postproc.so",
+    vendor: true,
+    enabled: select(soong_config_variable("oneplus5", "unified"), {
+        true: true,
+        default: false,
+    }),
+    installed_location: "lib/libchromatix_imx350_postproc.so",
+    symlink_target: "/vendor/lib/oneplus/selected/libchromatix_imx350_postproc.so",
+    required: [
+        "oneplus5_cheeseburger_libchromatix_imx350_postproc",
+    ],
+}
+
+install_symlink {
+    name: "oneplus5_selected_lib_libchromatix_imx371_cpp_640x480_30fps_video.so",
+    vendor: true,
+    enabled: select(soong_config_variable("oneplus5", "unified"), {
+        true: true,
+        default: false,
+    }),
+    installed_location: "lib/libchromatix_imx371_cpp_640x480_30fps_video.so",
+    symlink_target: "/vendor/lib/oneplus/selected/libchromatix_imx371_cpp_640x480_30fps_video.so",
+    required: [
+        "oneplus5_cheeseburger_libchromatix_imx371_cpp_640x480_30fps_video",
+    ],
+}
+
+install_symlink {
+    name: "oneplus5_selected_lib_libchromatix_imx398_3a_3264x2448_24fps_preview_bokeh.so",
+    vendor: true,
+    enabled: select(soong_config_variable("oneplus5", "unified"), {
+        true: true,
+        default: false,
+    }),
+    installed_location: "lib/libchromatix_imx398_3a_3264x2448_24fps_preview_bokeh.so",
+    symlink_target: "/vendor/lib/oneplus/selected/libchromatix_imx398_3a_3264x2448_24fps_preview_bokeh.so",
+    required: [
+        "oneplus5_cheeseburger_libchromatix_imx398_3a_3264x2448_24fps_preview_bokeh",
+    ],
+}
+
+install_symlink {
+    name: "oneplus5_selected_lib_libchromatix_imx398_3a_wechat_preview.so",
+    vendor: true,
+    enabled: select(soong_config_variable("oneplus5", "unified"), {
+        true: true,
+        default: false,
+    }),
+    installed_location: "lib/libchromatix_imx398_3a_wechat_preview.so",
+    symlink_target: "/vendor/lib/oneplus/selected/libchromatix_imx398_3a_wechat_preview.so",
+    required: [
+        "oneplus5_cheeseburger_libchromatix_imx398_3a_wechat_preview",
+    ],
+}
+
+install_symlink {
+    name: "oneplus5_selected_lib_libchromatix_imx398_isp_zsl_snapshot.so",
+    vendor: true,
+    enabled: select(soong_config_variable("oneplus5", "unified"), {
+        true: true,
+        default: false,
+    }),
+    installed_location: "lib/libchromatix_imx398_isp_zsl_snapshot.so",
+    symlink_target: "/vendor/lib/oneplus/selected/libchromatix_imx398_isp_zsl_snapshot.so",
+    required: [
+        "oneplus5_cheeseburger_libchromatix_imx398_isp_zsl_snapshot",
+    ],
+}
+
+install_symlink {
+    name: "oneplus5_selected_lib_libchromatix_imx398_preview_1080p_cpp.so",
+    vendor: true,
+    enabled: select(soong_config_variable("oneplus5", "unified"), {
+        true: true,
+        default: false,
+    }),
+    installed_location: "lib/libchromatix_imx398_preview_1080p_cpp.so",
+    symlink_target: "/vendor/lib/oneplus/selected/libchromatix_imx398_preview_1080p_cpp.so",
+    required: [
+        "oneplus5_cheeseburger_libchromatix_imx398_preview_1080p_cpp",
+    ],
+}
+
+install_symlink {
+    name: "oneplus5_selected_lib_libmmcamera2_iface_modules.so",
+    vendor: true,
+    enabled: select(soong_config_variable("oneplus5", "unified"), {
+        true: true,
+        default: false,
+    }),
+    installed_location: "lib/libmmcamera2_iface_modules.so",
+    symlink_target: "/vendor/lib/oneplus/selected/libmmcamera2_iface_modules.so",
+    required: [
+        "libmmcamera2_iface_modules",
+        "oneplus5_dumpling_libmmcamera2_iface_modules",
+    ],
+}
+
+install_symlink {
+    name: "oneplus5_selected_lib_libmmcamera2_imglib_modules.so",
+    vendor: true,
+    enabled: select(soong_config_variable("oneplus5", "unified"), {
+        true: true,
+        default: false,
+    }),
+    installed_location: "lib/libmmcamera2_imglib_modules.so",
+    symlink_target: "/vendor/lib/oneplus/selected/libmmcamera2_imglib_modules.so",
+    required: [
+        "libmmcamera2_imglib_modules",
+        "oneplus5_dumpling_libmmcamera2_imglib_modules",
+    ],
+}
+
+install_symlink {
+    name: "oneplus5_selected_lib_libmmcamera2_mct.so",
+    vendor: true,
+    enabled: select(soong_config_variable("oneplus5", "unified"), {
+        true: true,
+        default: false,
+    }),
+    installed_location: "lib/libmmcamera2_mct.so",
+    symlink_target: "/vendor/lib/oneplus/selected/libmmcamera2_mct.so",
+    required: [
+        "libmmcamera2_mct",
+        "oneplus5_dumpling_libmmcamera2_mct",
+    ],
+}
+
+install_symlink {
+    name: "oneplus5_selected_lib_libmmcamera2_sensor_modules.so",
+    vendor: true,
+    enabled: select(soong_config_variable("oneplus5", "unified"), {
+        true: true,
+        default: false,
+    }),
+    installed_location: "lib/libmmcamera2_sensor_modules.so",
+    symlink_target: "/vendor/lib/oneplus/selected/libmmcamera2_sensor_modules.so",
+    required: [
+        "libmmcamera2_sensor_modules",
+        "oneplus5_dumpling_libmmcamera2_sensor_modules",
+    ],
+}
+
+install_symlink {
+    name: "oneplus5_selected_lib_libmmcamera2_stats_modules.so",
+    vendor: true,
+    enabled: select(soong_config_variable("oneplus5", "unified"), {
+        true: true,
+        default: false,
+    }),
+    installed_location: "lib/libmmcamera2_stats_modules.so",
+    symlink_target: "/vendor/lib/oneplus/selected/libmmcamera2_stats_modules.so",
+    required: [
+        "libmmcamera2_stats_modules",
+        "oneplus5_dumpling_libmmcamera2_stats_modules",
+    ],
+}
+
+install_symlink {
+    name: "oneplus5_selected_lib_libmmcamera_imx350.so",
+    vendor: true,
+    enabled: select(soong_config_variable("oneplus5", "unified"), {
+        true: true,
+        default: false,
+    }),
+    installed_location: "lib/libmmcamera_imx350.so",
+    symlink_target: "/vendor/lib/oneplus/selected/libmmcamera_imx350.so",
+    required: [
+        "oneplus5_cheeseburger_libmmcamera_imx350",
+    ],
+}
+
+install_symlink {
+    name: "oneplus5_selected_lib_libmmcamera_imx350_gt24c64ass_eeprom.so",
+    vendor: true,
+    enabled: select(soong_config_variable("oneplus5", "unified"), {
+        true: true,
+        default: false,
+    }),
+    installed_location: "lib/libmmcamera_imx350_gt24c64ass_eeprom.so",
+    symlink_target: "/vendor/lib/oneplus/selected/libmmcamera_imx350_gt24c64ass_eeprom.so",
+    required: [
+        "oneplus5_cheeseburger_libmmcamera_imx350_gt24c64ass_eeprom",
+    ],
+}
+
+install_symlink {
+    name: "oneplus5_selected_lib_libmmcamera_imx398.so",
+    vendor: true,
+    enabled: select(soong_config_variable("oneplus5", "unified"), {
+        true: true,
+        default: false,
+    }),
+    installed_location: "lib/libmmcamera_imx398.so",
+    symlink_target: "/vendor/lib/oneplus/selected/libmmcamera_imx398.so",
+    required: [
+        "oneplus5_cheeseburger_libmmcamera_imx398",
+        "oneplus5_dumpling_libmmcamera_imx398",
+    ],
+}
+
+install_symlink {
+    name: "oneplus5_selected_lib64_hw_fingerprint.msm8998.so",
+    vendor: true,
+    enabled: select(soong_config_variable("oneplus5", "unified"), {
+        true: true,
+        default: false,
+    }),
+    installed_location: "lib64/hw/fingerprint.msm8998.so",
+    symlink_target: "/vendor/lib64/oneplus/selected/hw/fingerprint.msm8998.so",
+    required: [
+        "oneplus5_cheeseburger_fingerprint.msm8998",
+        "oneplus5_dumpling_fingerprint.msm8998",
+    ],
+}
+
+install_symlink {
+    name: "oneplus5_selected_lib_libactuator_lc898217xc_imx376k.so",
+    vendor: true,
+    enabled: select(soong_config_variable("oneplus5", "unified"), {
+        true: true,
+        default: false,
+    }),
+    installed_location: "lib/libactuator_lc898217xc_imx376k.so",
+    symlink_target: "/vendor/lib/oneplus/selected/libactuator_lc898217xc_imx376k.so",
+    required: [
+        "oneplus5_dumpling_libactuator_lc898217xc_imx376k",
+    ],
+}
+
+install_symlink {
+    name: "oneplus5_selected_lib_libchromatix_imx376k_3a_1840x1380_30fps_preview_bokeh.so",
+    vendor: true,
+    enabled: select(soong_config_variable("oneplus5", "unified"), {
+        true: true,
+        default: false,
+    }),
+    installed_location: "lib/libchromatix_imx376k_3a_1840x1380_30fps_preview_bokeh.so",
+    symlink_target: "/vendor/lib/oneplus/selected/libchromatix_imx376k_3a_1840x1380_30fps_preview_bokeh.so",
+    required: [
+        "oneplus5_dumpling_libchromatix_imx376k_3a_1840x1380_30fps_preview_bokeh",
+    ],
+}
+
+install_symlink {
+    name: "oneplus5_selected_lib_libchromatix_imx376k_3a_2592x1458_120fps_video.so",
+    vendor: true,
+    enabled: select(soong_config_variable("oneplus5", "unified"), {
+        true: true,
+        default: false,
+    }),
+    installed_location: "lib/libchromatix_imx376k_3a_2592x1458_120fps_video.so",
+    symlink_target: "/vendor/lib/oneplus/selected/libchromatix_imx376k_3a_2592x1458_120fps_video.so",
+    required: [
+        "oneplus5_dumpling_libchromatix_imx376k_3a_2592x1458_120fps_video",
+    ],
+}
+
+install_symlink {
+    name: "oneplus5_selected_lib_libchromatix_imx376k_3a_2592x1458_60fps_video.so",
+    vendor: true,
+    enabled: select(soong_config_variable("oneplus5", "unified"), {
+        true: true,
+        default: false,
+    }),
+    installed_location: "lib/libchromatix_imx376k_3a_2592x1458_60fps_video.so",
+    symlink_target: "/vendor/lib/oneplus/selected/libchromatix_imx376k_3a_2592x1458_60fps_video.so",
+    required: [
+        "oneplus5_dumpling_libchromatix_imx376k_3a_2592x1458_60fps_video",
+    ],
+}
+
+install_symlink {
+    name: "oneplus5_selected_lib_libchromatix_imx376k_3a_2592x1940_30fps_preview.so",
+    vendor: true,
+    enabled: select(soong_config_variable("oneplus5", "unified"), {
+        true: true,
+        default: false,
+    }),
+    installed_location: "lib/libchromatix_imx376k_3a_2592x1940_30fps_preview.so",
+    symlink_target: "/vendor/lib/oneplus/selected/libchromatix_imx376k_3a_2592x1940_30fps_preview.so",
+    required: [
+        "oneplus5_dumpling_libchromatix_imx376k_3a_2592x1940_30fps_preview",
+    ],
+}
+
+install_symlink {
+    name: "oneplus5_selected_lib_libchromatix_imx376k_3a_2592x1940_30fps_preview_bokeh.so",
+    vendor: true,
+    enabled: select(soong_config_variable("oneplus5", "unified"), {
+        true: true,
+        default: false,
+    }),
+    installed_location: "lib/libchromatix_imx376k_3a_2592x1940_30fps_preview_bokeh.so",
+    symlink_target: "/vendor/lib/oneplus/selected/libchromatix_imx376k_3a_2592x1940_30fps_preview_bokeh.so",
+    required: [
+        "oneplus5_dumpling_libchromatix_imx376k_3a_2592x1940_30fps_preview_bokeh",
+    ],
+}
+
+install_symlink {
+    name: "oneplus5_selected_lib_libchromatix_imx376k_3a_2592x1940_30fps_preview_wechat.so",
+    vendor: true,
+    enabled: select(soong_config_variable("oneplus5", "unified"), {
+        true: true,
+        default: false,
+    }),
+    installed_location: "lib/libchromatix_imx376k_3a_2592x1940_30fps_preview_wechat.so",
+    symlink_target: "/vendor/lib/oneplus/selected/libchromatix_imx376k_3a_2592x1940_30fps_preview_wechat.so",
+    required: [
+        "oneplus5_dumpling_libchromatix_imx376k_3a_2592x1940_30fps_preview_wechat",
+    ],
+}
+
+install_symlink {
+    name: "oneplus5_selected_lib_libchromatix_imx376k_common.so",
+    vendor: true,
+    enabled: select(soong_config_variable("oneplus5", "unified"), {
+        true: true,
+        default: false,
+    }),
+    installed_location: "lib/libchromatix_imx376k_common.so",
+    symlink_target: "/vendor/lib/oneplus/selected/libchromatix_imx376k_common.so",
+    required: [
+        "oneplus5_dumpling_libchromatix_imx376k_common",
+    ],
+}
+
+install_symlink {
+    name: "oneplus5_selected_lib_libchromatix_imx376k_cpp_2592x1458_120fps_video.so",
+    vendor: true,
+    enabled: select(soong_config_variable("oneplus5", "unified"), {
+        true: true,
+        default: false,
+    }),
+    installed_location: "lib/libchromatix_imx376k_cpp_2592x1458_120fps_video.so",
+    symlink_target: "/vendor/lib/oneplus/selected/libchromatix_imx376k_cpp_2592x1458_120fps_video.so",
+    required: [
+        "oneplus5_dumpling_libchromatix_imx376k_cpp_2592x1458_120fps_video",
+    ],
+}
+
+install_symlink {
+    name: "oneplus5_selected_lib_libchromatix_imx376k_cpp_2592x1458_60fps_video.so",
+    vendor: true,
+    enabled: select(soong_config_variable("oneplus5", "unified"), {
+        true: true,
+        default: false,
+    }),
+    installed_location: "lib/libchromatix_imx376k_cpp_2592x1458_60fps_video.so",
+    symlink_target: "/vendor/lib/oneplus/selected/libchromatix_imx376k_cpp_2592x1458_60fps_video.so",
+    required: [
+        "oneplus5_dumpling_libchromatix_imx376k_cpp_2592x1458_60fps_video",
+    ],
+}
+
+install_symlink {
+    name: "oneplus5_selected_lib_libchromatix_imx376k_cpp_2592x1940_24fps_preview_bokeh.so",
+    vendor: true,
+    enabled: select(soong_config_variable("oneplus5", "unified"), {
+        true: true,
+        default: false,
+    }),
+    installed_location: "lib/libchromatix_imx376k_cpp_2592x1940_24fps_preview_bokeh.so",
+    symlink_target: "/vendor/lib/oneplus/selected/libchromatix_imx376k_cpp_2592x1940_24fps_preview_bokeh.so",
+    required: [
+        "oneplus5_dumpling_libchromatix_imx376k_cpp_2592x1940_24fps_preview_bokeh",
+    ],
+}
+
+install_symlink {
+    name: "oneplus5_selected_lib_libchromatix_imx376k_cpp_2592x1940_24fps_snapshot_bokeh.so",
+    vendor: true,
+    enabled: select(soong_config_variable("oneplus5", "unified"), {
+        true: true,
+        default: false,
+    }),
+    installed_location: "lib/libchromatix_imx376k_cpp_2592x1940_24fps_snapshot_bokeh.so",
+    symlink_target: "/vendor/lib/oneplus/selected/libchromatix_imx376k_cpp_2592x1940_24fps_snapshot_bokeh.so",
+    required: [
+        "oneplus5_dumpling_libchromatix_imx376k_cpp_2592x1940_24fps_snapshot_bokeh",
+    ],
+}
+
+install_symlink {
+    name: "oneplus5_selected_lib_libchromatix_imx376k_cpp_2592x1940_30fps_preview.so",
+    vendor: true,
+    enabled: select(soong_config_variable("oneplus5", "unified"), {
+        true: true,
+        default: false,
+    }),
+    installed_location: "lib/libchromatix_imx376k_cpp_2592x1940_30fps_preview.so",
+    symlink_target: "/vendor/lib/oneplus/selected/libchromatix_imx376k_cpp_2592x1940_30fps_preview.so",
+    required: [
+        "oneplus5_dumpling_libchromatix_imx376k_cpp_2592x1940_30fps_preview",
+    ],
+}
+
+install_symlink {
+    name: "oneplus5_selected_lib_libchromatix_imx376k_cpp_2592x1940_30fps_snapshot.so",
+    vendor: true,
+    enabled: select(soong_config_variable("oneplus5", "unified"), {
+        true: true,
+        default: false,
+    }),
+    installed_location: "lib/libchromatix_imx376k_cpp_2592x1940_30fps_snapshot.so",
+    symlink_target: "/vendor/lib/oneplus/selected/libchromatix_imx376k_cpp_2592x1940_30fps_snapshot.so",
+    required: [
+        "oneplus5_dumpling_libchromatix_imx376k_cpp_2592x1940_30fps_snapshot",
+    ],
+}
+
+install_symlink {
+    name: "oneplus5_selected_lib_libchromatix_imx376k_isp_2592x1458_120fps_video.so",
+    vendor: true,
+    enabled: select(soong_config_variable("oneplus5", "unified"), {
+        true: true,
+        default: false,
+    }),
+    installed_location: "lib/libchromatix_imx376k_isp_2592x1458_120fps_video.so",
+    symlink_target: "/vendor/lib/oneplus/selected/libchromatix_imx376k_isp_2592x1458_120fps_video.so",
+    required: [
+        "oneplus5_dumpling_libchromatix_imx376k_isp_2592x1458_120fps_video",
+    ],
+}
+
+install_symlink {
+    name: "oneplus5_selected_lib_libchromatix_imx376k_isp_2592x1458_60fps_video.so",
+    vendor: true,
+    enabled: select(soong_config_variable("oneplus5", "unified"), {
+        true: true,
+        default: false,
+    }),
+    installed_location: "lib/libchromatix_imx376k_isp_2592x1458_60fps_video.so",
+    symlink_target: "/vendor/lib/oneplus/selected/libchromatix_imx376k_isp_2592x1458_60fps_video.so",
+    required: [
+        "oneplus5_dumpling_libchromatix_imx376k_isp_2592x1458_60fps_video",
+    ],
+}
+
+install_symlink {
+    name: "oneplus5_selected_lib_libchromatix_imx376k_isp_2592x1940_24fps_snapshot_bokeh.so",
+    vendor: true,
+    enabled: select(soong_config_variable("oneplus5", "unified"), {
+        true: true,
+        default: false,
+    }),
+    installed_location: "lib/libchromatix_imx376k_isp_2592x1940_24fps_snapshot_bokeh.so",
+    symlink_target: "/vendor/lib/oneplus/selected/libchromatix_imx376k_isp_2592x1940_24fps_snapshot_bokeh.so",
+    required: [
+        "oneplus5_dumpling_libchromatix_imx376k_isp_2592x1940_24fps_snapshot_bokeh",
+    ],
+}
+
+install_symlink {
+    name: "oneplus5_selected_lib_libchromatix_imx376k_isp_2592x1940_30fps_snapshot.so",
+    vendor: true,
+    enabled: select(soong_config_variable("oneplus5", "unified"), {
+        true: true,
+        default: false,
+    }),
+    installed_location: "lib/libchromatix_imx376k_isp_2592x1940_30fps_snapshot.so",
+    symlink_target: "/vendor/lib/oneplus/selected/libchromatix_imx376k_isp_2592x1940_30fps_snapshot.so",
+    required: [
+        "oneplus5_dumpling_libchromatix_imx376k_isp_2592x1940_30fps_snapshot",
+    ],
+}
+
+install_symlink {
+    name: "oneplus5_selected_lib_libchromatix_imx376k_postproc.so",
+    vendor: true,
+    enabled: select(soong_config_variable("oneplus5", "unified"), {
+        true: true,
+        default: false,
+    }),
+    installed_location: "lib/libchromatix_imx376k_postproc.so",
+    symlink_target: "/vendor/lib/oneplus/selected/libchromatix_imx376k_postproc.so",
+    required: [
+        "oneplus5_dumpling_libchromatix_imx376k_postproc",
+    ],
+}
+
+install_symlink {
+    name: "oneplus5_selected_lib_libchromatix_imx398_3a_4608x3456_30fps_preview_bokeh.so",
+    vendor: true,
+    enabled: select(soong_config_variable("oneplus5", "unified"), {
+        true: true,
+        default: false,
+    }),
+    installed_location: "lib/libchromatix_imx398_3a_4608x3456_30fps_preview_bokeh.so",
+    symlink_target: "/vendor/lib/oneplus/selected/libchromatix_imx398_3a_4608x3456_30fps_preview_bokeh.so",
+    required: [
+        "oneplus5_dumpling_libchromatix_imx398_3a_4608x3456_30fps_preview_bokeh",
+    ],
+}
+
+install_symlink {
+    name: "oneplus5_selected_lib_libchromatix_imx398_cpp_4608x3456_snapshot_bokeh.so",
+    vendor: true,
+    enabled: select(soong_config_variable("oneplus5", "unified"), {
+        true: true,
+        default: false,
+    }),
+    installed_location: "lib/libchromatix_imx398_cpp_4608x3456_snapshot_bokeh.so",
+    symlink_target: "/vendor/lib/oneplus/selected/libchromatix_imx398_cpp_4608x3456_snapshot_bokeh.so",
+    required: [
+        "oneplus5_dumpling_libchromatix_imx398_cpp_4608x3456_snapshot_bokeh",
+    ],
+}
+
+install_symlink {
+    name: "oneplus5_selected_lib64_libgf_ca.so",
+    vendor: true,
+    enabled: select(soong_config_variable("oneplus5", "unified"), {
+        true: true,
+        default: false,
+    }),
+    installed_location: "lib64/libgf_ca.so",
+    symlink_target: "/vendor/lib64/oneplus/selected/libgf_ca.so",
+    required: [
+        "oneplus5_dumpling_libgf_ca",
+    ],
+}
+
+install_symlink {
+    name: "oneplus5_selected_lib64_libgf_hal.so",
+    vendor: true,
+    enabled: select(soong_config_variable("oneplus5", "unified"), {
+        true: true,
+        default: false,
+    }),
+    installed_location: "lib64/libgf_hal.so",
+    symlink_target: "/vendor/lib64/oneplus/selected/libgf_hal.so",
+    required: [
+        "oneplus5_dumpling_libgf_hal",
+    ],
+}
+
+install_symlink {
+    name: "oneplus5_selected_lib64_libgoodixfingerprintd_binder.so",
+    vendor: true,
+    enabled: select(soong_config_variable("oneplus5", "unified"), {
+        true: true,
+        default: false,
+    }),
+    installed_location: "lib64/libgoodixfingerprintd_binder.so",
+    symlink_target: "/vendor/lib64/oneplus/selected/libgoodixfingerprintd_binder.so",
     required: [
         "oneplus5_dumpling_libgoodixfingerprintd_binder",
     ],

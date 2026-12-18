@@ -57,6 +57,8 @@ PRODUCT_COPY_FILES += \
     device/oneplus/dumpling/camera/camera_config.xml:$(TARGET_COPY_OUT_VENDOR)/oneplus/dumpling/etc/camera/camera_config.xml \
     device/oneplus/msm8998-common/oneplus5/vintf/vendor.lineage.touch-keys.xml:$(TARGET_COPY_OUT_VENDOR)/oneplus/cheeseburger/etc/vintf/manifest/vendor.lineage.touch-keys.xml
 
-# Ensure the keylayout mount target exists in the base vendor image
+# Ensure the keylayout and selected library mount targets exist in the base vendor image
 PRODUCT_COPY_FILES += \
-    device/oneplus/msm8998-common/oneplus5/keylayout.mountpoint:$(TARGET_COPY_OUT_VENDOR)/usr/keylayout/keylayout.mountpoint
+    device/oneplus/msm8998-common/oneplus5/keylayout.mountpoint:$(TARGET_COPY_OUT_VENDOR)/usr/keylayout/keylayout.mountpoint \
+    device/oneplus/msm8998-common/oneplus5/library.mountpoint:$(TARGET_COPY_OUT_VENDOR)/lib/oneplus/selected/library.mountpoint \
+    device/oneplus/msm8998-common/oneplus5/library.mountpoint:$(TARGET_COPY_OUT_VENDOR)/lib64/oneplus/selected/library.mountpoint

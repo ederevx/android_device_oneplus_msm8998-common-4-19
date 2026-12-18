@@ -6,7 +6,6 @@
 
 #include "vendor_overlay.h"
 
-#include <android-base/file.h>
 #include <android-base/logging.h>
 
 #include <sys/mount.h>
@@ -17,10 +16,8 @@
 
 namespace {
 
-constexpr std::array<const char*, 5> kDirectories = {
+constexpr std::array<const char*, 3> kDirectories = {
         "etc",
-        "lib",
-        "lib64",
         "firmware",
         "usr/keylayout",
 };
@@ -35,13 +32,42 @@ bool IsRegularFile(const std::string& path) {
     return lstat(path.c_str(), &st) == 0 && S_ISREG(st.st_mode);
 }
 
-bool IsStagedLibrary(const std::string& path, const std::string& expectedTarget) {
-    std::string target;
-    if (!android::base::Readlink(path, &target) || target != expectedTarget) {
+bool IsSelectedLibrary(const std::string& path, const std::string& expected) {
+    struct stat actual {};
+    struct stat selected {};
+
+    return stat(path.c_str(), &actual) == 0 &&
+           stat(expected.c_str(), &selected) == 0 &&
+           S_ISREG(actual.st_mode) &&
+           S_ISREG(selected.st_mode) &&
+           actual.st_dev == selected.st_dev &&
+           actual.st_ino == selected.st_ino;
+}
+
+bool BindVariantLibraries(const std::string& directory, const std::string& name) {
+    const std::string root = "/vendor/" + directory + "/oneplus/";
+    const std::string source = root + name;
+    const std::string target = root + "selected";
+
+    if (!IsDirectory(source) || !IsDirectory(target)) {
+        LOG(ERROR) << "Missing variant library directory: " << source << " or " << target;
         return false;
     }
 
-    return IsRegularFile(expectedTarget);
+    if (mount(source.c_str(), target.c_str(), nullptr, MS_BIND, nullptr) != 0) {
+        PLOG(ERROR) << "Failed to bind " << source << " on " << target;
+        return false;
+    }
+
+    struct stat src {};
+    struct stat dst {};
+    if (stat(source.c_str(), &src) || stat(target.c_str(), &dst) ||
+        src.st_dev != dst.st_dev || src.st_ino != dst.st_ino) {
+        LOG(ERROR) << "Invalid variant library bind: " << target;
+        return false;
+    }
+
+    return true;
 }
 
 }  // namespace
@@ -72,11 +98,20 @@ bool MountVariantVendorFiles(oneplus::Variant variant) {
     const std::string libRoot = std::string("/vendor/lib/oneplus/") + name;
     const std::string lib64Root = std::string("/vendor/lib64/oneplus/") + name;
 
-    if (!IsStagedLibrary(root + "/lib/hw/camera.msm8998.so",
-                         libRoot + "/hw/camera.msm8998.so") ||
-        !IsStagedLibrary(root + "/lib64/hw/fingerprint.msm8998.so",
-                         lib64Root + "/hw/fingerprint.msm8998.so")) {
-        LOG(ERROR) << "Missing or invalid staged libraries for " << name;
+    if (!IsRegularFile(libRoot + "/hw/camera.msm8998.so") ||
+        !IsRegularFile(lib64Root + "/hw/fingerprint.msm8998.so")) {
+        LOG(ERROR) << "Missing variant library payloads for " << name;
+        return false;
+    }
+
+    if (!IsDirectory(libRoot) || !IsDirectory(lib64Root) ||
+        !IsDirectory("/vendor/lib/oneplus/selected") ||
+        !IsDirectory("/vendor/lib64/oneplus/selected")) {
+        LOG(ERROR) << "Missing variant library directories for " << name;
+        return false;
+    }
+
+    if (!BindVariantLibraries("lib", name) || !BindVariantLibraries("lib64", name)) {
         return false;
     }
 
@@ -92,11 +127,11 @@ bool MountVariantVendorFiles(oneplus::Variant variant) {
         }
     }
 
-    if (!IsStagedLibrary("/vendor/lib/hw/camera.msm8998.so",
-                         libRoot + "/hw/camera.msm8998.so") ||
-        !IsStagedLibrary("/vendor/lib64/hw/fingerprint.msm8998.so",
-                         lib64Root + "/hw/fingerprint.msm8998.so")) {
-        LOG(ERROR) << "Failed to validate visible staged libraries for " << name;
+    if (!IsSelectedLibrary("/vendor/lib/hw/camera.msm8998.so",
+                           libRoot + "/hw/camera.msm8998.so") ||
+        !IsSelectedLibrary("/vendor/lib64/hw/fingerprint.msm8998.so",
+                           lib64Root + "/hw/fingerprint.msm8998.so")) {
+        LOG(ERROR) << "Failed to validate selected libraries for " << name;
         return false;
     }
 
