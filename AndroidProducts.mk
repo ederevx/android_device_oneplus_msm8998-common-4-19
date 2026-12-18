@@ -5,4 +5,4 @@
 #
 
 PRODUCT_MAKEFILES := \
-    $(LOCAL_DIR)/lineage_oneplus5.mk
+    $(LOCAL_DIR)/oneplus5.mk
