@@ -1326,6 +1326,9 @@ cc_prebuilt_library_shared {
     compile_multilib: "32",
     relative_install_path: "oneplus/cheeseburger",
     prefer: true,
+    // libhidltransport is deprecated and no longer visible to device packages;
+    // the vendor image still provides it for this legacy prebuilt.
+    check_elf_files: false,
     target: {
         android_arm: {
             srcs: [
@@ -1341,7 +1344,6 @@ cc_prebuilt_library_shared {
                 "libmmcamera_dbg",
                 "liblog",
                 "libhidlbase",
-                "libhidltransport",
                 "android.frameworks.sensorservice@1.0",
                 "libmmcamera2_is",
                 "libsensor1",
@@ -1489,6 +1491,9 @@ cc_prebuilt_library_shared {
     compile_multilib: "64",
     relative_install_path: "oneplus/cheeseburger/hw",
     prefer: true,
+    // libhidltransport is deprecated and no longer visible to device packages;
+    // the vendor image still provides it for this legacy prebuilt.
+    check_elf_files: false,
     target: {
         android_arm64: {
             srcs: [
@@ -1497,7 +1502,6 @@ cc_prebuilt_library_shared {
             shared_libs: [
                 "liblog",
                 "libhidlbase",
-                "libhidltransport",
                 "libutils",
                 "libbinder",
                 "libhardware",
@@ -2530,6 +2534,9 @@ cc_prebuilt_library_shared {
     compile_multilib: "32",
     relative_install_path: "oneplus/dumpling",
     prefer: true,
+    // libhidltransport is deprecated and no longer visible to device packages;
+    // the vendor image still provides it for this legacy prebuilt.
+    check_elf_files: false,
     target: {
         android_arm: {
             srcs: [
@@ -2545,7 +2552,6 @@ cc_prebuilt_library_shared {
                 "libmmcamera_dbg",
                 "liblog",
                 "libhidlbase",
-                "libhidltransport",
                 "android.frameworks.sensorservice@1.0",
                 "libmmcamera2_is",
                 "libsensor1",
