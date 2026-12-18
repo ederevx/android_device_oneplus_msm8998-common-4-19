@@ -6,6 +6,7 @@
 
 #include "vendor_overlay.h"
 
+#include <android-base/file.h>
 #include <android-base/logging.h>
 
 #include <sys/mount.h>
@@ -24,12 +25,6 @@ constexpr std::array<const char*, 5> kDirectories = {
         "usr/keylayout",
 };
 
-constexpr std::array<const char*, 3> kMandatoryFiles = {
-        "lib/hw/camera.msm8998.so",
-        "lib64/hw/fingerprint.msm8998.so",
-        "usr/keylayout/gf_input.kl",
-};
-
 bool IsDirectory(const std::string& path) {
     struct stat st {};
     return lstat(path.c_str(), &st) == 0 && S_ISDIR(st.st_mode);
@@ -38,6 +33,15 @@ bool IsDirectory(const std::string& path) {
 bool IsRegularFile(const std::string& path) {
     struct stat st {};
     return lstat(path.c_str(), &st) == 0 && S_ISREG(st.st_mode);
+}
+
+bool IsStagedLibrary(const std::string& path, const std::string& expectedTarget) {
+    std::string target;
+    if (!android::base::Readlink(path, &target) || target != expectedTarget) {
+        return false;
+    }
+
+    return IsRegularFile(expectedTarget);
 }
 
 }  // namespace
@@ -60,12 +64,20 @@ bool MountVariantVendorFiles(oneplus::Variant variant) {
         }
     }
 
-    for (const char* file : kMandatoryFiles) {
-        const std::string path = root + "/" + file;
-        if (!IsRegularFile(path)) {
-            LOG(ERROR) << "Missing mandatory variant file: " << path;
-            return false;
-        }
+    if (!IsRegularFile(root + "/usr/keylayout/gf_input.kl")) {
+        LOG(ERROR) << "Missing mandatory variant file: " << root << "/usr/keylayout/gf_input.kl";
+        return false;
+    }
+
+    const std::string libRoot = std::string("/vendor/lib/oneplus/") + name;
+    const std::string lib64Root = std::string("/vendor/lib64/oneplus/") + name;
+
+    if (!IsStagedLibrary(root + "/lib/hw/camera.msm8998.so",
+                         libRoot + "/hw/camera.msm8998.so") ||
+        !IsStagedLibrary(root + "/lib64/hw/fingerprint.msm8998.so",
+                         lib64Root + "/hw/fingerprint.msm8998.so")) {
+        LOG(ERROR) << "Missing or invalid staged libraries for " << name;
+        return false;
     }
 
     for (const char* directory : kDirectories) {
@@ -78,6 +90,14 @@ bool MountVariantVendorFiles(oneplus::Variant variant) {
             PLOG(ERROR) << "Failed to mount variant overlay on " << target;
             return false;
         }
+    }
+
+    if (!IsStagedLibrary("/vendor/lib/hw/camera.msm8998.so",
+                         libRoot + "/hw/camera.msm8998.so") ||
+        !IsStagedLibrary("/vendor/lib64/hw/fingerprint.msm8998.so",
+                         lib64Root + "/hw/fingerprint.msm8998.so")) {
+        LOG(ERROR) << "Failed to validate visible staged libraries for " << name;
+        return false;
     }
 
     return true;

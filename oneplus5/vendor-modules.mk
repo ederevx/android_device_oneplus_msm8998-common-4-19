@@ -4,7 +4,7 @@
 # SPDX-License-Identifier: Apache-2.0
 #
 
-PRODUCT_PACKAGES += \
+ONEPLUS5_VARIANT_LIBRARIES := \
     oneplus5_cheeseburger_camera.msm8998 \
     oneplus5_cheeseburger_libSonyIMX350PdafLibrary \
     oneplus5_cheeseburger_libactuator_lc898217xc_imx350 \
@@ -35,11 +35,11 @@ PRODUCT_PACKAGES += \
     oneplus5_cheeseburger_libchromatix_imx398_3a_wechat_preview \
     oneplus5_cheeseburger_libchromatix_imx398_isp_zsl_snapshot \
     oneplus5_cheeseburger_libchromatix_imx398_preview_1080p_cpp \
-    oneplus5_cheeseburger_libmmcamera2_iface_modules \
-    oneplus5_cheeseburger_libmmcamera2_imglib_modules \
-    oneplus5_cheeseburger_libmmcamera2_mct \
-    oneplus5_cheeseburger_libmmcamera2_sensor_modules \
-    oneplus5_cheeseburger_libmmcamera2_stats_modules \
+    libmmcamera2_iface_modules \
+    libmmcamera2_imglib_modules \
+    libmmcamera2_mct \
+    libmmcamera2_sensor_modules \
+    libmmcamera2_stats_modules \
     oneplus5_cheeseburger_libmmcamera_imx350 \
     oneplus5_cheeseburger_libmmcamera_imx350_gt24c64ass_eeprom \
     oneplus5_cheeseburger_libmmcamera_imx398 \
@@ -76,3 +76,7 @@ PRODUCT_PACKAGES += \
     oneplus5_dumpling_libgf_ca \
     oneplus5_dumpling_libgf_hal \
     oneplus5_dumpling_libgoodixfingerprintd_binder
+
+PRODUCT_PACKAGES += \
+    $(ONEPLUS5_VARIANT_LIBRARIES) \
+    $(addsuffix _stage,$(ONEPLUS5_VARIANT_LIBRARIES))
