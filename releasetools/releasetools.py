@@ -196,13 +196,17 @@ def AddUnifiedModemAssertion(info, requirements):
 
   cmd = (
       'ifelse(oneplus.device_variant() == "cheeseburger",\n'
-      '  assert(oneplus.verify_modem("' + cheeseburger_modem + '") == "1" ||\n'
-      '         abort("OnePlus 5 requires firmware ' + cheeseburger_firmware +
-      ' or newer.")),\n'
+      '  (\n'
+      '    ui_print("Detected OnePlus 5 (cheeseburger)");\n'
+      '    assert(oneplus.verify_modem("' + cheeseburger_modem + '") == "1" ||\n'
+      '           abort("OnePlus 5 requires firmware ' + cheeseburger_firmware +
+      ' or newer."))),\n'
       '  ifelse(oneplus.device_variant() == "dumpling",\n'
-      '    assert(oneplus.verify_modem("' + dumpling_modem + '") == "1" ||\n'
-      '           abort("OnePlus 5T requires firmware ' + dumpling_firmware +
-      ' or newer.")),\n'
+      '    (\n'
+      '      ui_print("Detected OnePlus 5T (dumpling)");\n'
+      '      assert(oneplus.verify_modem("' + dumpling_modem + '") == "1" ||\n'
+      '             abort("OnePlus 5T requires firmware ' + dumpling_firmware +
+      ' or newer."))),\n'
       '    abort("Unsupported OnePlus hardware.")));')
   info.script.AppendExtra(cmd)
 
