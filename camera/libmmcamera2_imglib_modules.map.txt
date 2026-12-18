@@ -1,0 +1,29 @@
+#
+# Copyright (C) 2026 The LineageOS Project
+# SPDX-License-Identifier: Apache-2.0
+#
+
+LIBMMCAMERA2_IMGLIB_MODULES {
+  global:
+    module_cac_set_parent;
+    module_imgbase_deinit;
+    module_imgbase_set_parent;
+    module_imglib_deinit;
+    module_imglib_init;
+    module_llvd_deinit;
+    module_llvd_init;
+    module_llvd_set_parent;
+    module_paaf_deinit;
+    module_paaf_init;
+    module_paaf_set_parent;
+    module_ppeiscore_deinit;
+    module_ppeiscore_init;
+    module_ppeiscore_set_parent;
+    module_qdc_common_deinit;
+    module_qdc_common_init;
+    module_quadracfa_init;
+    module_sw_tnr_set_parent;
+    module_wnr_set_parent;
+  local:
+    *;
+};
