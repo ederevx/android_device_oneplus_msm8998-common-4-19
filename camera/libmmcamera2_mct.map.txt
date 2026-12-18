@@ -1,0 +1,64 @@
+#
+# Copyright (C) 2026 The LineageOS Project
+# SPDX-License-Identifier: Apache-2.0
+#
+
+LIBMMCAMERA2_MCT {
+  global:
+    add_metadata_entry;
+    get_pointer_of;
+    get_size_of;
+    mct_controller_destroy;
+    mct_controller_new;
+    mct_controller_proc_serv_msg;
+    mct_list_append;
+    mct_list_find_custom;
+    mct_list_free_all;
+    mct_list_free_all_on_data;
+    mct_list_free_list;
+    mct_list_operate_nodes;
+    mct_list_remove;
+    mct_list_traverse;
+    mct_module_add_port;
+    mct_module_add_type;
+    mct_module_create;
+    mct_module_destroy;
+    mct_module_find_type;
+    mct_module_get_buffer;
+    mct_module_get_buffer_ptr;
+    mct_module_get_stream_info;
+    mct_module_link;
+    mct_module_post_bus_msg;
+    mct_module_remove_port;
+    mct_module_remove_type;
+    mct_module_unlink;
+    mct_object_set_parent;
+    mct_pipeline_get_stream;
+    mct_pipeline_lookup_session_data;
+    mct_pipeline_pack_event;
+    mct_port_add_child;
+    mct_port_check_link;
+    mct_port_create;
+    mct_port_destroy;
+    mct_port_destroy_link;
+    mct_port_establish_link;
+    mct_port_find_intra_port_across_session;
+    mct_port_remove_child;
+    mct_port_send_event_to_peer;
+    mct_port_send_intra_module_event;
+    mct_queue_flush;
+    mct_queue_free;
+    mct_queue_free_all;
+    mct_queue_init;
+    mct_queue_look_at_head;
+    mct_queue_pop_head;
+    mct_queue_push_tail;
+    mct_queue_traverse;
+    mct_stream_link_modules;
+    mct_stream_new;
+    mct_stream_operate_unlink;
+    mct_stream_remove_stream_from_module;
+    mct_util_calculate_lcm;
+  local:
+    *;
+};
