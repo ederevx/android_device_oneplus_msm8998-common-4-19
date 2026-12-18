@@ -1,0 +1,12 @@
+#
+# Copyright (C) 2026 The LineageOS Project
+# SPDX-License-Identifier: Apache-2.0
+#
+
+LIBMMCAMERA2_STATS_MODULES {
+  global:
+    stats_module_deinit;
+    stats_module_init;
+  local:
+    *;
+};

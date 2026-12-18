@@ -1,0 +1,95 @@
+//
+// Copyright (C) 2026 The LineageOS Project
+// SPDX-License-Identifier: Apache-2.0
+//
+
+cc_defaults {
+    name: "msm8998_camera_abi_defaults",
+    compile_multilib: "32",
+    soc_specific: true,
+    installable: false,
+}
+
+genrule_defaults {
+    name: "msm8998_camera_abi_gen_defaults",
+    tools: ["ndkstubgen"],
+    tool_files: ["api_levels.json"],
+    cmd: "$(location ndkstubgen) --arch arm --api current " +
+        "--api-map $(location api_levels.json) " +
+        "$(in) $(out) /dev/null /dev/null",
+}
+
+genrule {
+    name: "msm8998_camera_iface_abi_src",
+    defaults: ["msm8998_camera_abi_gen_defaults"],
+    srcs: ["libmmcamera2_iface_modules.map.txt"],
+    out: ["libmmcamera2_iface_modules_stub.c"],
+}
+
+genrule {
+    name: "msm8998_camera_imglib_abi_src",
+    defaults: ["msm8998_camera_abi_gen_defaults"],
+    srcs: ["libmmcamera2_imglib_modules.map.txt"],
+    out: ["libmmcamera2_imglib_modules_stub.c"],
+}
+
+genrule {
+    name: "msm8998_camera_mct_abi_src",
+    defaults: ["msm8998_camera_abi_gen_defaults"],
+    srcs: ["libmmcamera2_mct.map.txt"],
+    out: ["libmmcamera2_mct_stub.c"],
+}
+
+genrule {
+    name: "msm8998_camera_sensor_abi_src",
+    defaults: ["msm8998_camera_abi_gen_defaults"],
+    srcs: ["libmmcamera2_sensor_modules.map.txt"],
+    out: ["libmmcamera2_sensor_modules_stub.c"],
+}
+
+genrule {
+    name: "msm8998_camera_stats_abi_src",
+    defaults: ["msm8998_camera_abi_gen_defaults"],
+    srcs: ["libmmcamera2_stats_modules.map.txt"],
+    out: ["libmmcamera2_stats_modules_stub.c"],
+}
+
+cc_library_shared {
+    name: "libmmcamera2_iface_modules",
+    defaults: ["msm8998_camera_abi_defaults"],
+    srcs: [
+        ":msm8998_camera_iface_abi_src",
+    ],
+}
+
+cc_library_shared {
+    name: "libmmcamera2_imglib_modules",
+    defaults: ["msm8998_camera_abi_defaults"],
+    srcs: [
+        ":msm8998_camera_imglib_abi_src",
+    ],
+}
+
+cc_library_shared {
+    name: "libmmcamera2_mct",
+    defaults: ["msm8998_camera_abi_defaults"],
+    srcs: [
+        ":msm8998_camera_mct_abi_src",
+    ],
+}
+
+cc_library_shared {
+    name: "libmmcamera2_sensor_modules",
+    defaults: ["msm8998_camera_abi_defaults"],
+    srcs: [
+        ":msm8998_camera_sensor_abi_src",
+    ],
+}
+
+cc_library_shared {
+    name: "libmmcamera2_stats_modules",
+    defaults: ["msm8998_camera_abi_defaults"],
+    srcs: [
+        ":msm8998_camera_stats_abi_src",
+    ],
+}
