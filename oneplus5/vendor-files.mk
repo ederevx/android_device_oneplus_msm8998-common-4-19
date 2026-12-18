@@ -62,3 +62,60 @@ PRODUCT_COPY_FILES += \
     device/oneplus/msm8998-common/oneplus5/keylayout.mountpoint:$(TARGET_COPY_OUT_VENDOR)/usr/keylayout/keylayout.mountpoint \
     device/oneplus/msm8998-common/oneplus5/library.mountpoint:$(TARGET_COPY_OUT_VENDOR)/lib/oneplus/selected/library.mountpoint \
     device/oneplus/msm8998-common/oneplus5/library.mountpoint:$(TARGET_COPY_OUT_VENDOR)/lib64/oneplus/selected/library.mountpoint
+# Inert markers for variant payloads unavailable on the other board.
+PRODUCT_COPY_FILES += \
+    device/oneplus/msm8998-common/oneplus5/library.unavailable:$(TARGET_COPY_OUT_VENDOR)/lib/oneplus/dumpling/libSonyIMX350PdafLibrary.so \
+    device/oneplus/msm8998-common/oneplus5/library.unavailable:$(TARGET_COPY_OUT_VENDOR)/lib/oneplus/dumpling/libactuator_lc898217xc_imx350.so \
+    device/oneplus/msm8998-common/oneplus5/library.unavailable:$(TARGET_COPY_OUT_VENDOR)/lib/oneplus/dumpling/libchromatix_imx350_3a_1536x866_30fps_video.so \
+    device/oneplus/msm8998-common/oneplus5/library.unavailable:$(TARGET_COPY_OUT_VENDOR)/lib/oneplus/dumpling/libchromatix_imx350_3a_2304x1300_30fps_preview.so \
+    device/oneplus/msm8998-common/oneplus5/library.unavailable:$(TARGET_COPY_OUT_VENDOR)/lib/oneplus/dumpling/libchromatix_imx350_3a_2304x1300_30fps_video.so \
+    device/oneplus/msm8998-common/oneplus5/library.unavailable:$(TARGET_COPY_OUT_VENDOR)/lib/oneplus/dumpling/libchromatix_imx350_3a_2592x1940_24fps_preview_bokeh.so \
+    device/oneplus/msm8998-common/oneplus5/library.unavailable:$(TARGET_COPY_OUT_VENDOR)/lib/oneplus/dumpling/libchromatix_imx350_3a_4160x3120_30fps_preview_bokeh.so \
+    device/oneplus/msm8998-common/oneplus5/library.unavailable:$(TARGET_COPY_OUT_VENDOR)/lib/oneplus/dumpling/libchromatix_imx350_3a_4608x3456_27fps_preview.so \
+    device/oneplus/msm8998-common/oneplus5/library.unavailable:$(TARGET_COPY_OUT_VENDOR)/lib/oneplus/dumpling/libchromatix_imx350_3a_5184x3880_30fps_preview.so \
+    device/oneplus/msm8998-common/oneplus5/library.unavailable:$(TARGET_COPY_OUT_VENDOR)/lib/oneplus/dumpling/libchromatix_imx350_common.so \
+    device/oneplus/msm8998-common/oneplus5/library.unavailable:$(TARGET_COPY_OUT_VENDOR)/lib/oneplus/dumpling/libchromatix_imx350_cpp_1536x866_30fps_video.so \
+    device/oneplus/msm8998-common/oneplus5/library.unavailable:$(TARGET_COPY_OUT_VENDOR)/lib/oneplus/dumpling/libchromatix_imx350_cpp_2304x1300_30fps_video.so \
+    device/oneplus/msm8998-common/oneplus5/library.unavailable:$(TARGET_COPY_OUT_VENDOR)/lib/oneplus/dumpling/libchromatix_imx350_cpp_4160x3120_30fps_preview_bokeh.so \
+    device/oneplus/msm8998-common/oneplus5/library.unavailable:$(TARGET_COPY_OUT_VENDOR)/lib/oneplus/dumpling/libchromatix_imx350_cpp_4160x3120_30fps_snapshot_bokeh.so \
+    device/oneplus/msm8998-common/oneplus5/library.unavailable:$(TARGET_COPY_OUT_VENDOR)/lib/oneplus/dumpling/libchromatix_imx350_cpp_4608x3456_27fps_preview.so \
+    device/oneplus/msm8998-common/oneplus5/library.unavailable:$(TARGET_COPY_OUT_VENDOR)/lib/oneplus/dumpling/libchromatix_imx350_cpp_4608x3456_27fps_snapshot.so \
+    device/oneplus/msm8998-common/oneplus5/library.unavailable:$(TARGET_COPY_OUT_VENDOR)/lib/oneplus/dumpling/libchromatix_imx350_cpp_5184x3880_30fps_preview.so \
+    device/oneplus/msm8998-common/oneplus5/library.unavailable:$(TARGET_COPY_OUT_VENDOR)/lib/oneplus/dumpling/libchromatix_imx350_cpp_5184x3880_30fps_snapshot.so \
+    device/oneplus/msm8998-common/oneplus5/library.unavailable:$(TARGET_COPY_OUT_VENDOR)/lib/oneplus/dumpling/libchromatix_imx350_isp_1536x866_30fps_video.so \
+    device/oneplus/msm8998-common/oneplus5/library.unavailable:$(TARGET_COPY_OUT_VENDOR)/lib/oneplus/dumpling/libchromatix_imx350_isp_2304x1300_30fps_video.so \
+    device/oneplus/msm8998-common/oneplus5/library.unavailable:$(TARGET_COPY_OUT_VENDOR)/lib/oneplus/dumpling/libchromatix_imx350_isp_4160x3120_30fps_snapshot_bokeh.so \
+    device/oneplus/msm8998-common/oneplus5/library.unavailable:$(TARGET_COPY_OUT_VENDOR)/lib/oneplus/dumpling/libchromatix_imx350_isp_4608x3456_27fps_snapshot.so \
+    device/oneplus/msm8998-common/oneplus5/library.unavailable:$(TARGET_COPY_OUT_VENDOR)/lib/oneplus/dumpling/libchromatix_imx350_isp_5184x3880_30fps_snapshot.so \
+    device/oneplus/msm8998-common/oneplus5/library.unavailable:$(TARGET_COPY_OUT_VENDOR)/lib/oneplus/dumpling/libchromatix_imx350_postproc.so \
+    device/oneplus/msm8998-common/oneplus5/library.unavailable:$(TARGET_COPY_OUT_VENDOR)/lib/oneplus/dumpling/libchromatix_imx371_cpp_640x480_30fps_video.so \
+    device/oneplus/msm8998-common/oneplus5/library.unavailable:$(TARGET_COPY_OUT_VENDOR)/lib/oneplus/dumpling/libchromatix_imx398_3a_3264x2448_24fps_preview_bokeh.so \
+    device/oneplus/msm8998-common/oneplus5/library.unavailable:$(TARGET_COPY_OUT_VENDOR)/lib/oneplus/dumpling/libchromatix_imx398_3a_wechat_preview.so \
+    device/oneplus/msm8998-common/oneplus5/library.unavailable:$(TARGET_COPY_OUT_VENDOR)/lib/oneplus/dumpling/libchromatix_imx398_isp_zsl_snapshot.so \
+    device/oneplus/msm8998-common/oneplus5/library.unavailable:$(TARGET_COPY_OUT_VENDOR)/lib/oneplus/dumpling/libchromatix_imx398_preview_1080p_cpp.so \
+    device/oneplus/msm8998-common/oneplus5/library.unavailable:$(TARGET_COPY_OUT_VENDOR)/lib/oneplus/dumpling/libmmcamera_imx350.so \
+    device/oneplus/msm8998-common/oneplus5/library.unavailable:$(TARGET_COPY_OUT_VENDOR)/lib/oneplus/dumpling/libmmcamera_imx350_gt24c64ass_eeprom.so \
+    device/oneplus/msm8998-common/oneplus5/library.unavailable:$(TARGET_COPY_OUT_VENDOR)/lib/oneplus/cheeseburger/libactuator_lc898217xc_imx376k.so \
+    device/oneplus/msm8998-common/oneplus5/library.unavailable:$(TARGET_COPY_OUT_VENDOR)/lib/oneplus/cheeseburger/libchromatix_imx376k_3a_1840x1380_30fps_preview_bokeh.so \
+    device/oneplus/msm8998-common/oneplus5/library.unavailable:$(TARGET_COPY_OUT_VENDOR)/lib/oneplus/cheeseburger/libchromatix_imx376k_3a_2592x1458_120fps_video.so \
+    device/oneplus/msm8998-common/oneplus5/library.unavailable:$(TARGET_COPY_OUT_VENDOR)/lib/oneplus/cheeseburger/libchromatix_imx376k_3a_2592x1458_60fps_video.so \
+    device/oneplus/msm8998-common/oneplus5/library.unavailable:$(TARGET_COPY_OUT_VENDOR)/lib/oneplus/cheeseburger/libchromatix_imx376k_3a_2592x1940_30fps_preview.so \
+    device/oneplus/msm8998-common/oneplus5/library.unavailable:$(TARGET_COPY_OUT_VENDOR)/lib/oneplus/cheeseburger/libchromatix_imx376k_3a_2592x1940_30fps_preview_bokeh.so \
+    device/oneplus/msm8998-common/oneplus5/library.unavailable:$(TARGET_COPY_OUT_VENDOR)/lib/oneplus/cheeseburger/libchromatix_imx376k_3a_2592x1940_30fps_preview_wechat.so \
+    device/oneplus/msm8998-common/oneplus5/library.unavailable:$(TARGET_COPY_OUT_VENDOR)/lib/oneplus/cheeseburger/libchromatix_imx376k_common.so \
+    device/oneplus/msm8998-common/oneplus5/library.unavailable:$(TARGET_COPY_OUT_VENDOR)/lib/oneplus/cheeseburger/libchromatix_imx376k_cpp_2592x1458_120fps_video.so \
+    device/oneplus/msm8998-common/oneplus5/library.unavailable:$(TARGET_COPY_OUT_VENDOR)/lib/oneplus/cheeseburger/libchromatix_imx376k_cpp_2592x1458_60fps_video.so \
+    device/oneplus/msm8998-common/oneplus5/library.unavailable:$(TARGET_COPY_OUT_VENDOR)/lib/oneplus/cheeseburger/libchromatix_imx376k_cpp_2592x1940_24fps_preview_bokeh.so \
+    device/oneplus/msm8998-common/oneplus5/library.unavailable:$(TARGET_COPY_OUT_VENDOR)/lib/oneplus/cheeseburger/libchromatix_imx376k_cpp_2592x1940_24fps_snapshot_bokeh.so \
+    device/oneplus/msm8998-common/oneplus5/library.unavailable:$(TARGET_COPY_OUT_VENDOR)/lib/oneplus/cheeseburger/libchromatix_imx376k_cpp_2592x1940_30fps_preview.so \
+    device/oneplus/msm8998-common/oneplus5/library.unavailable:$(TARGET_COPY_OUT_VENDOR)/lib/oneplus/cheeseburger/libchromatix_imx376k_cpp_2592x1940_30fps_snapshot.so \
+    device/oneplus/msm8998-common/oneplus5/library.unavailable:$(TARGET_COPY_OUT_VENDOR)/lib/oneplus/cheeseburger/libchromatix_imx376k_isp_2592x1458_120fps_video.so \
+    device/oneplus/msm8998-common/oneplus5/library.unavailable:$(TARGET_COPY_OUT_VENDOR)/lib/oneplus/cheeseburger/libchromatix_imx376k_isp_2592x1458_60fps_video.so \
+    device/oneplus/msm8998-common/oneplus5/library.unavailable:$(TARGET_COPY_OUT_VENDOR)/lib/oneplus/cheeseburger/libchromatix_imx376k_isp_2592x1940_24fps_snapshot_bokeh.so \
+    device/oneplus/msm8998-common/oneplus5/library.unavailable:$(TARGET_COPY_OUT_VENDOR)/lib/oneplus/cheeseburger/libchromatix_imx376k_isp_2592x1940_30fps_snapshot.so \
+    device/oneplus/msm8998-common/oneplus5/library.unavailable:$(TARGET_COPY_OUT_VENDOR)/lib/oneplus/cheeseburger/libchromatix_imx376k_postproc.so \
+    device/oneplus/msm8998-common/oneplus5/library.unavailable:$(TARGET_COPY_OUT_VENDOR)/lib/oneplus/cheeseburger/libchromatix_imx398_3a_4608x3456_30fps_preview_bokeh.so \
+    device/oneplus/msm8998-common/oneplus5/library.unavailable:$(TARGET_COPY_OUT_VENDOR)/lib/oneplus/cheeseburger/libchromatix_imx398_cpp_4608x3456_snapshot_bokeh.so \
+    device/oneplus/msm8998-common/oneplus5/library.unavailable:$(TARGET_COPY_OUT_VENDOR)/lib64/oneplus/cheeseburger/libgf_ca.so \
+    device/oneplus/msm8998-common/oneplus5/library.unavailable:$(TARGET_COPY_OUT_VENDOR)/lib64/oneplus/cheeseburger/libgf_hal.so \
+    device/oneplus/msm8998-common/oneplus5/library.unavailable:$(TARGET_COPY_OUT_VENDOR)/lib64/oneplus/cheeseburger/libgoodixfingerprintd_binder.so

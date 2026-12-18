@@ -236,11 +236,24 @@ void vendor_load_properties() {
     const char* name = oneplus::VariantName(variant);
 
     if (name == nullptr) {
-        LOG(FATAL) << "Invalid or unsupported OnePlus board ID";
+        LOG(ERROR) << "Invalid or unsupported OnePlus board ID";
+        return;
     }
 
-    if (!MountVariantVendorFiles(variant) || !ApplyVariantProperties(variant) ||
-        !property_override("ro.vendor.oneplus.variant", name)) {
-        LOG(FATAL) << "Failed to initialize OnePlus variant " << name;
+    if (!MountVariantVendorFiles(variant)) {
+        LOG(ERROR) << "Failed to mount OnePlus variant " << name;
+        return;
     }
+
+    if (!ApplyVariantProperties(variant)) {
+        LOG(ERROR) << "Failed to apply OnePlus properties for " << name;
+        return;
+    }
+
+    if (!property_override("ro.vendor.oneplus.variant", name)) {
+        LOG(ERROR) << "Failed to publish OnePlus variant " << name;
+        return;
+    }
+
+    LOG(INFO) << "Initialized OnePlus variant " << name;
 }
