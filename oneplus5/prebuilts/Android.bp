@@ -1182,7 +1182,7 @@ cc_prebuilt_library_shared {
 }
 
 install_symlink {
-    name: "oneplus5_cheeseburger_libmmcamera2_iface_modules_stage",
+    name: "libmmcamera2_iface_modules_stage",
     vendor: true,
     enabled: select(soong_config_variable("oneplus5", "unified"), {
         true: true,
@@ -1223,7 +1223,7 @@ cc_prebuilt_library_shared {
 }
 
 install_symlink {
-    name: "oneplus5_cheeseburger_libmmcamera2_imglib_modules_stage",
+    name: "libmmcamera2_imglib_modules_stage",
     vendor: true,
     enabled: select(soong_config_variable("oneplus5", "unified"), {
         true: true,
@@ -1262,7 +1262,7 @@ cc_prebuilt_library_shared {
 }
 
 install_symlink {
-    name: "oneplus5_cheeseburger_libmmcamera2_mct_stage",
+    name: "libmmcamera2_mct_stage",
     vendor: true,
     enabled: select(soong_config_variable("oneplus5", "unified"), {
         true: true,
@@ -1306,7 +1306,7 @@ cc_prebuilt_library_shared {
 }
 
 install_symlink {
-    name: "oneplus5_cheeseburger_libmmcamera2_sensor_modules_stage",
+    name: "libmmcamera2_sensor_modules_stage",
     vendor: true,
     enabled: select(soong_config_variable("oneplus5", "unified"), {
         true: true,
@@ -1357,7 +1357,7 @@ cc_prebuilt_library_shared {
 }
 
 install_symlink {
-    name: "oneplus5_cheeseburger_libmmcamera2_stats_modules_stage",
+    name: "libmmcamera2_stats_modules_stage",
     vendor: true,
     enabled: select(soong_config_variable("oneplus5", "unified"), {
         true: true,
