@@ -35,11 +35,11 @@ ONEPLUS5_VARIANT_LIBRARIES := \
     oneplus5_cheeseburger_libchromatix_imx398_3a_wechat_preview \
     oneplus5_cheeseburger_libchromatix_imx398_isp_zsl_snapshot \
     oneplus5_cheeseburger_libchromatix_imx398_preview_1080p_cpp \
-    libmmcamera2_iface_modules \
-    libmmcamera2_imglib_modules \
-    libmmcamera2_mct \
-    libmmcamera2_sensor_modules \
-    libmmcamera2_stats_modules \
+    oneplus5_cheeseburger_libmmcamera2_iface_modules \
+    oneplus5_cheeseburger_libmmcamera2_imglib_modules \
+    oneplus5_cheeseburger_libmmcamera2_mct \
+    oneplus5_cheeseburger_libmmcamera2_sensor_modules \
+    oneplus5_cheeseburger_libmmcamera2_stats_modules \
     oneplus5_cheeseburger_libmmcamera_imx350 \
     oneplus5_cheeseburger_libmmcamera_imx350_gt24c64ass_eeprom \
     oneplus5_cheeseburger_libmmcamera_imx398 \
