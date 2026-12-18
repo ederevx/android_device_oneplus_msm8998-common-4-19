@@ -41,7 +41,7 @@ ndk::ScopedAStatus KeyDisabler::getEnabled(bool* _aidl_return) {
         return ndk::ScopedAStatus::fromExceptionCode(EX_UNSUPPORTED_OPERATION);
     }
 
-    *_aidl_return = android::base::Trim(controlBuf) == "0" && android::base::Trim(fpcBuf) == "0";
+    *_aidl_return = android::base::Trim(controlBuf) == "1" && android::base::Trim(fpcBuf) == "1";
     return ndk::ScopedAStatus::ok();
 }
 

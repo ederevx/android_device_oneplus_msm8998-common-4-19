@@ -54,7 +54,8 @@ PRODUCT_COPY_FILES += \
     device/oneplus/dumpling/audio/default_volume_tables.xml:$(TARGET_COPY_OUT_VENDOR)/oneplus/dumpling/etc/default_volume_tables.xml \
     device/oneplus/dumpling/audio/mixer_paths_tasha.xml:$(TARGET_COPY_OUT_VENDOR)/oneplus/dumpling/etc/mixer_paths_tasha.xml \
     device/oneplus/dumpling/keylayout/gf_input.kl:$(TARGET_COPY_OUT_VENDOR)/oneplus/dumpling/usr/keylayout/gf_input.kl \
-    device/oneplus/dumpling/camera/camera_config.xml:$(TARGET_COPY_OUT_VENDOR)/oneplus/dumpling/etc/camera/camera_config.xml
+    device/oneplus/dumpling/camera/camera_config.xml:$(TARGET_COPY_OUT_VENDOR)/oneplus/dumpling/etc/camera/camera_config.xml \
+    device/oneplus/msm8998-common/oneplus5/vintf/vendor.lineage.touch-keys.xml:$(TARGET_COPY_OUT_VENDOR)/oneplus/cheeseburger/etc/vintf/manifest/vendor.lineage.touch-keys.xml
 
 # Ensure the keylayout mount target exists in the base vendor image
 PRODUCT_COPY_FILES += \
