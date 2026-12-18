@@ -2,3 +2,6 @@
 on boot
     chown root shell /sys/kernel/dload/controlled_edl_900e
     chmod 0660 /sys/kernel/dload/controlled_edl_900e
+
+on property:sys.boot_completed=1
+    write /sys/kernel/dload/controlled_edl_900e disarm
