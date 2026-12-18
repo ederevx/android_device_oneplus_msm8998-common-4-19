@@ -1,0 +1,12 @@
+#
+# Copyright (C) 2026 The LineageOS Project
+# SPDX-License-Identifier: Apache-2.0
+#
+
+LIBMMCAMERA2_IFACE_MODULES {
+  global:
+    module_iface_deinit;
+    module_iface_init;
+  local:
+    *;
+};
