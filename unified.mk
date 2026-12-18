@@ -40,6 +40,12 @@ PRODUCT_PACKAGES += \
 PRODUCT_PACKAGES += \
     vendor.lineage.touch-service.oneplus5
 
+# Unified vendor prebuilts
+PRODUCT_SOONG_NAMESPACES += \
+    device/oneplus/msm8998-common/oneplus5/prebuilts
+
+$(call soong_config_set_bool,oneplus5,unified,true)
+
 # Variant-specific vendor payloads
 include device/oneplus/msm8998-common/oneplus5/vendor-files.mk
 include device/oneplus/msm8998-common/oneplus5/vendor-modules.mk

@@ -4,7 +4,7 @@
 # SPDX-License-Identifier: Apache-2.0
 #
 
-PRODUCT_PACKAGES += \
+ONEPLUS5_VARIANT_LIBRARIES := \
     oneplus5_cheeseburger_camera.msm8998 \
     oneplus5_cheeseburger_libSonyIMX350PdafLibrary \
     oneplus5_cheeseburger_libactuator_lc898217xc_imx350 \
@@ -76,3 +76,7 @@ PRODUCT_PACKAGES += \
     oneplus5_dumpling_libgf_ca \
     oneplus5_dumpling_libgf_hal \
     oneplus5_dumpling_libgoodixfingerprintd_binder
+
+PRODUCT_PACKAGES += \
+    $(ONEPLUS5_VARIANT_LIBRARIES) \
+    $(addsuffix _stage,$(ONEPLUS5_VARIANT_LIBRARIES))
