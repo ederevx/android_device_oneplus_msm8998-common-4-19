@@ -5,6 +5,12 @@ hal_client_domain(hal_face_default, hal_graphics_allocator)
 # SDK libraries are mapped straight out of the archive
 allow hal_face_default vendor_face_resources_file:file { r_file_perms map execute };
 
+# SDK GPU frequency discovery
+allow hal_face_default sysfs_kgsl:file { getattr open read };
+
+# Model data extracted into anonymous memfds
+allow hal_face_default tmpfs:file { getattr open read write map };
+
 # Enrollment state
 allow hal_face_default vendor_face_data_file:dir create_dir_perms;
 allow hal_face_default vendor_face_data_file:file create_file_perms;
