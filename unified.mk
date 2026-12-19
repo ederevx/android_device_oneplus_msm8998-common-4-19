@@ -8,10 +8,6 @@
 PRODUCT_AAPT_CONFIG := normal
 PRODUCT_AAPT_PREF_CONFIG := xxhdpi
 
-# Boot animation
-TARGET_SCREEN_WIDTH := 1080
-TARGET_SCREEN_HEIGHT := 2160
-
 # Unified product marker used by libinit
 PRODUCT_VENDOR_PROPERTIES += \
     ro.vendor.oneplus.unified=true
