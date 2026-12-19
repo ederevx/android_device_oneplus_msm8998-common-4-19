@@ -1489,7 +1489,7 @@ cc_prebuilt_library_shared {
     defaults: ["oneplus5_variant_prebuilt_defaults"],
     stem: "fingerprint.msm8998",
     compile_multilib: "64",
-    relative_install_path: "oneplus/cheeseburger/hw",
+    relative_install_path: "hw/oneplus/cheeseburger",
     prefer: true,
     // libhidltransport is deprecated and no longer visible to device packages;
     // the vendor image still provides it for this legacy prebuilt.
@@ -1524,7 +1524,7 @@ install_symlink {
         default: false,
     }),
     installed_location: "oneplus/cheeseburger/lib64/hw/fingerprint.msm8998.so",
-    symlink_target: "/vendor/lib64/oneplus/cheeseburger/hw/fingerprint.msm8998.so",
+    symlink_target: "/vendor/lib64/hw/oneplus/cheeseburger/fingerprint.msm8998.so",
     required: [
         "oneplus5_cheeseburger_fingerprint.msm8998",
     ],
@@ -2620,7 +2620,7 @@ cc_prebuilt_library_shared {
     defaults: ["oneplus5_variant_prebuilt_defaults"],
     stem: "fingerprint.msm8998",
     compile_multilib: "64",
-    relative_install_path: "oneplus/dumpling/hw",
+    relative_install_path: "hw/oneplus/dumpling",
     prefer: true,
     target: {
         android_arm64: {
@@ -2653,7 +2653,7 @@ install_symlink {
         default: false,
     }),
     installed_location: "oneplus/dumpling/lib64/hw/fingerprint.msm8998.so",
-    symlink_target: "/vendor/lib64/oneplus/dumpling/hw/fingerprint.msm8998.so",
+    symlink_target: "/vendor/lib64/hw/oneplus/dumpling/fingerprint.msm8998.so",
     required: [
         "oneplus5_dumpling_fingerprint.msm8998",
     ],
