@@ -20,14 +20,15 @@ PRODUCT_OTA_ENFORCE_VINTF_KERNEL_REQUIREMENTS := true
 PRODUCT_USE_DYNAMIC_PARTITIONS := true
 
 # Overlays
-DEVICE_PACKAGE_OVERLAYS += \
-    $(LOCAL_PATH)/overlay-lineage
-
 PRODUCT_ENFORCE_RRO_TARGETS += *
 
 PRODUCT_PACKAGES += \
+    ApertureResCommon \
+    DialerResCommon \
     FrameworksResCommon \
     KeyHandlerResCommon \
+    LineagePlatformResCommon \
+    LineageSettingsProviderResCommon \
     SettingsProviderResCommon \
     SettingsResCommon \
     SystemUIResCommon \
