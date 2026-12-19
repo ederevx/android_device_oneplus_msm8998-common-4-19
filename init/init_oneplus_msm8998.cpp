@@ -235,11 +235,28 @@ void vendor_load_properties() {
     const char* name = oneplus::VariantName(variant);
 
     if (name == nullptr) {
+        property_override("ro.vendor.oneplus.variant_status", "invalid_board_id");
+#ifdef ONEPLUS_VARIANT_NONFATAL
+        LOG(ERROR) << "Invalid or unsupported OnePlus board ID";
+        return;
+#else
         LOG(FATAL) << "Invalid or unsupported OnePlus board ID";
+#endif
     }
 
-    if (!ApplyVariantProperties(variant) ||
-        !property_override("ro.vendor.oneplus.variant", name)) {
+    const bool applied = ApplyVariantProperties(variant);
+    const bool variant_set = applied &&
+            property_override("ro.vendor.oneplus.variant", name);
+    if (!applied || !variant_set) {
+        const std::string status = std::string("variant_failed:") + name;
+        property_override("ro.vendor.oneplus.variant_status", status.c_str());
+#ifdef ONEPLUS_VARIANT_NONFATAL
+        LOG(ERROR) << "Failed to initialize OnePlus variant " << name;
+        return;
+#else
         LOG(FATAL) << "Failed to initialize OnePlus variant " << name;
+#endif
     }
+
+    property_override("ro.vendor.oneplus.variant_status", "ok");
 }

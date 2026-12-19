@@ -15,4 +15,9 @@ cc_library_static {
     shared_libs: [
         "libbase",
     ],
+    product_variables: {
+        debuggable: {
+            cflags: ["-DONEPLUS_VARIANT_NONFATAL"],
+        },
+    },
 }
