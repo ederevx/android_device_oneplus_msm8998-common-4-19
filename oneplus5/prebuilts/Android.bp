@@ -32,7 +32,7 @@ cc_prebuilt_library_shared {
     defaults: ["oneplus5_variant_prebuilt_defaults"],
     stem: "camera.msm8998",
     compile_multilib: "32",
-    relative_install_path: "oneplus/cheeseburger/hw",
+    relative_install_path: "hw/oneplus/cheeseburger",
     prefer: true,
     target: {
         android_arm: {
@@ -76,7 +76,7 @@ install_symlink {
         default: false,
     }),
     installed_location: "oneplus/cheeseburger/lib/hw/camera.msm8998.so",
-    symlink_target: "/vendor/lib/oneplus/cheeseburger/hw/camera.msm8998.so",
+    symlink_target: "/vendor/lib/hw/oneplus/cheeseburger/camera.msm8998.so",
     required: [
         "oneplus5_cheeseburger_camera.msm8998",
     ],
@@ -1535,7 +1535,7 @@ cc_prebuilt_library_shared {
     defaults: ["oneplus5_variant_prebuilt_defaults"],
     stem: "camera.msm8998",
     compile_multilib: "32",
-    relative_install_path: "oneplus/dumpling/hw",
+    relative_install_path: "hw/oneplus/dumpling",
     prefer: true,
     target: {
         android_arm: {
@@ -1579,7 +1579,7 @@ install_symlink {
         default: false,
     }),
     installed_location: "oneplus/dumpling/lib/hw/camera.msm8998.so",
-    symlink_target: "/vendor/lib/oneplus/dumpling/hw/camera.msm8998.so",
+    symlink_target: "/vendor/lib/hw/oneplus/dumpling/camera.msm8998.so",
     required: [
         "oneplus5_dumpling_camera.msm8998",
     ],
