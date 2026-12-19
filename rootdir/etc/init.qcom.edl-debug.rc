@@ -1,4 +1,34 @@
 # Installed only in userdebug and engineering builds.
+on early-init
+    write /dev/kmsg "OP5Diag phase=early-init"
+
+on post-fs
+    write /dev/kmsg "OP5Diag phase=post-fs"
+
+on post-fs-data
+    write /dev/kmsg "OP5Diag phase=post-fs-data"
+
+on property:sys.boot_completed=1
+    write /dev/kmsg "OP5Diag phase=boot-completed"
+
+on property:init.svc.zygote=running
+    write /dev/kmsg "OP5Diag zygote=running"
+
+on property:init.svc.zygote=restarting
+    write /dev/kmsg "OP5Diag zygote=restarting"
+
+on property:init.svc.vendor.sensors-hal-1-0=running
+    write /dev/kmsg "OP5Diag sensors=running"
+
+on property:init.svc.vendor.sensors-hal-1-0=restarting
+    write /dev/kmsg "OP5Diag sensors=restarting"
+
+on property:init.svc.vendor.camera-provider-2-4=running
+    write /dev/kmsg "OP5Diag camera=running"
+
+on property:init.svc.vendor.camera-provider-2-4=restarting
+    write /dev/kmsg "OP5Diag camera=restarting"
+
 on property:sys.edl900e.fire=1
     write /sys/kernel/dload/controlled_edl_900e fire
 
