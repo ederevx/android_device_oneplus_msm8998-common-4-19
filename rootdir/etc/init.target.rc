@@ -32,11 +32,8 @@ on boot && property:ro.vendor.oneplus.variant=cheeseburger
     chmod 0660 /sys/devices/platform/soc/soc:fpc_fpc1020/proximity_state
 
     # Touch panel
-    chown system system /proc/touchpanel/gesture_enable
-    chown system system /proc/touchpanel/gesture_switch
     chown system system /proc/touchpanel/key_switch
     chown system system /proc/touchpanel/key_disable
-    chown system system /proc/touchpanel/tpedge_limit_enable
     chown system system /proc/touchpanel/tp_debug_log
 
     # Hardware nav keys
@@ -60,6 +57,18 @@ on boot && property:ro.vendor.oneplus.variant=dumpling
     chmod 0660 /sys/devices/platform/soc/soc:goodix_fp/proximity_state
 
 on boot
+    # Touch panel
+    chown system system /proc/touchpanel/gesture_enable
+    chmod 0660 /proc/touchpanel/gesture_enable
+    chown system system /proc/touchpanel/gesture_switch
+    chmod 0660 /proc/touchpanel/gesture_switch
+    chown system system /proc/touchpanel/tpedge_limit_enable
+    chmod 0660 /proc/touchpanel/tpedge_limit_enable
+
+    # Double tap to wake (power HAL, group system)
+    chown system system /proc/touchpanel/double_tap_enable
+    chmod 0660 /proc/touchpanel/double_tap_enable
+
     # Touch gestures
     chown system system /proc/touchpanel/double_swipe_enable
     chmod 0660 /proc/touchpanel/double_swipe_enable
