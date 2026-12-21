@@ -200,6 +200,7 @@ bool ApplyVariantProperties(oneplus::Variant variant)
     set_property("vendor.boot.project_name", props->project);
     set_property("bluetooth.device.default_name", props->display_name);
     set_property("vendor.usb.product_string", props->display_name);
+    set_property("ro.product.marketname", props->display_name);
     set_property("ro.build.expect.modem", props->modem);
     set_property("ro.build.expect.firmware", props->firmware);
 
