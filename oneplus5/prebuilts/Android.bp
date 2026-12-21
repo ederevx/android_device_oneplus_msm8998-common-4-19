@@ -37,7 +37,7 @@ cc_prebuilt_library_shared {
     target: {
         android_arm: {
             srcs: [
-                "//vendor/oneplus/cheeseburger:camera.msm8998{unstripped}",
+                "//vendor/oneplus/msm8998-common/oneplus5/cheeseburger:camera.msm8998{unstripped}",
             ],
             shared_libs: [
                 "liblog",
@@ -92,7 +92,7 @@ cc_prebuilt_library_shared {
     target: {
         android_arm: {
             srcs: [
-                "//vendor/oneplus/cheeseburger:libSonyIMX350PdafLibrary{unstripped}",
+                "//vendor/oneplus/msm8998-common/oneplus5/cheeseburger:libSonyIMX350PdafLibrary{unstripped}",
             ],
             shared_libs: [
                 "libstdc++_vendor",
@@ -128,7 +128,7 @@ cc_prebuilt_library_shared {
     target: {
         android_arm: {
             srcs: [
-                "//vendor/oneplus/cheeseburger:libactuator_lc898217xc_imx350{unstripped}",
+                "//vendor/oneplus/msm8998-common/oneplus5/cheeseburger:libactuator_lc898217xc_imx350{unstripped}",
             ],
             shared_libs: [
                 "libcutils",
@@ -165,7 +165,7 @@ cc_prebuilt_library_shared {
     target: {
         android_arm: {
             srcs: [
-                "//vendor/oneplus/cheeseburger:libchromatix_imx350_3a_1536x866_30fps_video{unstripped}",
+                "//vendor/oneplus/msm8998-common/oneplus5/cheeseburger:libchromatix_imx350_3a_1536x866_30fps_video{unstripped}",
             ],
             shared_libs: [
                 "libcutils",
@@ -202,7 +202,7 @@ cc_prebuilt_library_shared {
     target: {
         android_arm: {
             srcs: [
-                "//vendor/oneplus/cheeseburger:libchromatix_imx350_3a_2304x1300_30fps_preview{unstripped}",
+                "//vendor/oneplus/msm8998-common/oneplus5/cheeseburger:libchromatix_imx350_3a_2304x1300_30fps_preview{unstripped}",
             ],
             shared_libs: [
                 "libcutils",
@@ -239,7 +239,7 @@ cc_prebuilt_library_shared {
     target: {
         android_arm: {
             srcs: [
-                "//vendor/oneplus/cheeseburger:libchromatix_imx350_3a_2304x1300_30fps_video{unstripped}",
+                "//vendor/oneplus/msm8998-common/oneplus5/cheeseburger:libchromatix_imx350_3a_2304x1300_30fps_video{unstripped}",
             ],
             shared_libs: [
                 "libcutils",
@@ -276,7 +276,7 @@ cc_prebuilt_library_shared {
     target: {
         android_arm: {
             srcs: [
-                "//vendor/oneplus/cheeseburger:libchromatix_imx350_3a_2592x1940_24fps_preview_bokeh{unstripped}",
+                "//vendor/oneplus/msm8998-common/oneplus5/cheeseburger:libchromatix_imx350_3a_2592x1940_24fps_preview_bokeh{unstripped}",
             ],
             shared_libs: [
                 "libcutils",
@@ -313,7 +313,7 @@ cc_prebuilt_library_shared {
     target: {
         android_arm: {
             srcs: [
-                "//vendor/oneplus/cheeseburger:libchromatix_imx350_3a_4160x3120_30fps_preview_bokeh{unstripped}",
+                "//vendor/oneplus/msm8998-common/oneplus5/cheeseburger:libchromatix_imx350_3a_4160x3120_30fps_preview_bokeh{unstripped}",
             ],
             shared_libs: [
                 "libcutils",
@@ -350,7 +350,7 @@ cc_prebuilt_library_shared {
     target: {
         android_arm: {
             srcs: [
-                "//vendor/oneplus/cheeseburger:libchromatix_imx350_3a_4608x3456_27fps_preview{unstripped}",
+                "//vendor/oneplus/msm8998-common/oneplus5/cheeseburger:libchromatix_imx350_3a_4608x3456_27fps_preview{unstripped}",
             ],
             shared_libs: [
                 "libcutils",
@@ -387,7 +387,7 @@ cc_prebuilt_library_shared {
     target: {
         android_arm: {
             srcs: [
-                "//vendor/oneplus/cheeseburger:libchromatix_imx350_3a_5184x3880_30fps_preview{unstripped}",
+                "//vendor/oneplus/msm8998-common/oneplus5/cheeseburger:libchromatix_imx350_3a_5184x3880_30fps_preview{unstripped}",
             ],
             shared_libs: [
                 "libcutils",
@@ -424,7 +424,7 @@ cc_prebuilt_library_shared {
     target: {
         android_arm: {
             srcs: [
-                "//vendor/oneplus/cheeseburger:libchromatix_imx350_common{unstripped}",
+                "//vendor/oneplus/msm8998-common/oneplus5/cheeseburger:libchromatix_imx350_common{unstripped}",
             ],
             shared_libs: [
                 "libcutils",
@@ -461,7 +461,7 @@ cc_prebuilt_library_shared {
     target: {
         android_arm: {
             srcs: [
-                "//vendor/oneplus/cheeseburger:libchromatix_imx350_cpp_1536x866_30fps_video{unstripped}",
+                "//vendor/oneplus/msm8998-common/oneplus5/cheeseburger:libchromatix_imx350_cpp_1536x866_30fps_video{unstripped}",
             ],
             shared_libs: [
                 "libcutils",
@@ -498,7 +498,7 @@ cc_prebuilt_library_shared {
     target: {
         android_arm: {
             srcs: [
-                "//vendor/oneplus/cheeseburger:libchromatix_imx350_cpp_2304x1300_30fps_video{unstripped}",
+                "//vendor/oneplus/msm8998-common/oneplus5/cheeseburger:libchromatix_imx350_cpp_2304x1300_30fps_video{unstripped}",
             ],
             shared_libs: [
                 "libcutils",
@@ -535,7 +535,7 @@ cc_prebuilt_library_shared {
     target: {
         android_arm: {
             srcs: [
-                "//vendor/oneplus/cheeseburger:libchromatix_imx350_cpp_4160x3120_30fps_preview_bokeh{unstripped}",
+                "//vendor/oneplus/msm8998-common/oneplus5/cheeseburger:libchromatix_imx350_cpp_4160x3120_30fps_preview_bokeh{unstripped}",
             ],
             shared_libs: [
                 "libcutils",
@@ -572,7 +572,7 @@ cc_prebuilt_library_shared {
     target: {
         android_arm: {
             srcs: [
-                "//vendor/oneplus/cheeseburger:libchromatix_imx350_cpp_4160x3120_30fps_snapshot_bokeh{unstripped}",
+                "//vendor/oneplus/msm8998-common/oneplus5/cheeseburger:libchromatix_imx350_cpp_4160x3120_30fps_snapshot_bokeh{unstripped}",
             ],
             shared_libs: [
                 "libcutils",
@@ -609,7 +609,7 @@ cc_prebuilt_library_shared {
     target: {
         android_arm: {
             srcs: [
-                "//vendor/oneplus/cheeseburger:libchromatix_imx350_cpp_4608x3456_27fps_preview{unstripped}",
+                "//vendor/oneplus/msm8998-common/oneplus5/cheeseburger:libchromatix_imx350_cpp_4608x3456_27fps_preview{unstripped}",
             ],
             shared_libs: [
                 "libcutils",
@@ -646,7 +646,7 @@ cc_prebuilt_library_shared {
     target: {
         android_arm: {
             srcs: [
-                "//vendor/oneplus/cheeseburger:libchromatix_imx350_cpp_4608x3456_27fps_snapshot{unstripped}",
+                "//vendor/oneplus/msm8998-common/oneplus5/cheeseburger:libchromatix_imx350_cpp_4608x3456_27fps_snapshot{unstripped}",
             ],
             shared_libs: [
                 "libcutils",
@@ -683,7 +683,7 @@ cc_prebuilt_library_shared {
     target: {
         android_arm: {
             srcs: [
-                "//vendor/oneplus/cheeseburger:libchromatix_imx350_cpp_5184x3880_30fps_preview{unstripped}",
+                "//vendor/oneplus/msm8998-common/oneplus5/cheeseburger:libchromatix_imx350_cpp_5184x3880_30fps_preview{unstripped}",
             ],
             shared_libs: [
                 "libcutils",
@@ -720,7 +720,7 @@ cc_prebuilt_library_shared {
     target: {
         android_arm: {
             srcs: [
-                "//vendor/oneplus/cheeseburger:libchromatix_imx350_cpp_5184x3880_30fps_snapshot{unstripped}",
+                "//vendor/oneplus/msm8998-common/oneplus5/cheeseburger:libchromatix_imx350_cpp_5184x3880_30fps_snapshot{unstripped}",
             ],
             shared_libs: [
                 "libcutils",
@@ -757,7 +757,7 @@ cc_prebuilt_library_shared {
     target: {
         android_arm: {
             srcs: [
-                "//vendor/oneplus/cheeseburger:libchromatix_imx350_isp_1536x866_30fps_video{unstripped}",
+                "//vendor/oneplus/msm8998-common/oneplus5/cheeseburger:libchromatix_imx350_isp_1536x866_30fps_video{unstripped}",
             ],
             shared_libs: [
                 "libcutils",
@@ -794,7 +794,7 @@ cc_prebuilt_library_shared {
     target: {
         android_arm: {
             srcs: [
-                "//vendor/oneplus/cheeseburger:libchromatix_imx350_isp_2304x1300_30fps_video{unstripped}",
+                "//vendor/oneplus/msm8998-common/oneplus5/cheeseburger:libchromatix_imx350_isp_2304x1300_30fps_video{unstripped}",
             ],
             shared_libs: [
                 "libcutils",
@@ -831,7 +831,7 @@ cc_prebuilt_library_shared {
     target: {
         android_arm: {
             srcs: [
-                "//vendor/oneplus/cheeseburger:libchromatix_imx350_isp_4160x3120_30fps_snapshot_bokeh{unstripped}",
+                "//vendor/oneplus/msm8998-common/oneplus5/cheeseburger:libchromatix_imx350_isp_4160x3120_30fps_snapshot_bokeh{unstripped}",
             ],
             shared_libs: [
                 "libcutils",
@@ -868,7 +868,7 @@ cc_prebuilt_library_shared {
     target: {
         android_arm: {
             srcs: [
-                "//vendor/oneplus/cheeseburger:libchromatix_imx350_isp_4608x3456_27fps_snapshot{unstripped}",
+                "//vendor/oneplus/msm8998-common/oneplus5/cheeseburger:libchromatix_imx350_isp_4608x3456_27fps_snapshot{unstripped}",
             ],
             shared_libs: [
                 "libcutils",
@@ -905,7 +905,7 @@ cc_prebuilt_library_shared {
     target: {
         android_arm: {
             srcs: [
-                "//vendor/oneplus/cheeseburger:libchromatix_imx350_isp_5184x3880_30fps_snapshot{unstripped}",
+                "//vendor/oneplus/msm8998-common/oneplus5/cheeseburger:libchromatix_imx350_isp_5184x3880_30fps_snapshot{unstripped}",
             ],
             shared_libs: [
                 "libcutils",
@@ -942,7 +942,7 @@ cc_prebuilt_library_shared {
     target: {
         android_arm: {
             srcs: [
-                "//vendor/oneplus/cheeseburger:libchromatix_imx350_postproc{unstripped}",
+                "//vendor/oneplus/msm8998-common/oneplus5/cheeseburger:libchromatix_imx350_postproc{unstripped}",
             ],
             shared_libs: [
                 "libcutils",
@@ -979,7 +979,7 @@ cc_prebuilt_library_shared {
     target: {
         android_arm: {
             srcs: [
-                "//vendor/oneplus/cheeseburger:libchromatix_imx371_cpp_640x480_30fps_video{unstripped}",
+                "//vendor/oneplus/msm8998-common/oneplus5/cheeseburger:libchromatix_imx371_cpp_640x480_30fps_video{unstripped}",
             ],
             shared_libs: [
                 "libcutils",
@@ -1016,7 +1016,7 @@ cc_prebuilt_library_shared {
     target: {
         android_arm: {
             srcs: [
-                "//vendor/oneplus/cheeseburger:libchromatix_imx398_3a_3264x2448_24fps_preview_bokeh{unstripped}",
+                "//vendor/oneplus/msm8998-common/oneplus5/cheeseburger:libchromatix_imx398_3a_3264x2448_24fps_preview_bokeh{unstripped}",
             ],
             shared_libs: [
                 "libcutils",
@@ -1053,7 +1053,7 @@ cc_prebuilt_library_shared {
     target: {
         android_arm: {
             srcs: [
-                "//vendor/oneplus/cheeseburger:libchromatix_imx398_3a_wechat_preview{unstripped}",
+                "//vendor/oneplus/msm8998-common/oneplus5/cheeseburger:libchromatix_imx398_3a_wechat_preview{unstripped}",
             ],
             shared_libs: [
                 "libcutils",
@@ -1090,7 +1090,7 @@ cc_prebuilt_library_shared {
     target: {
         android_arm: {
             srcs: [
-                "//vendor/oneplus/cheeseburger:libchromatix_imx398_isp_zsl_snapshot{unstripped}",
+                "//vendor/oneplus/msm8998-common/oneplus5/cheeseburger:libchromatix_imx398_isp_zsl_snapshot{unstripped}",
             ],
             shared_libs: [
                 "libcutils",
@@ -1127,7 +1127,7 @@ cc_prebuilt_library_shared {
     target: {
         android_arm: {
             srcs: [
-                "//vendor/oneplus/cheeseburger:libchromatix_imx398_preview_1080p_cpp{unstripped}",
+                "//vendor/oneplus/msm8998-common/oneplus5/cheeseburger:libchromatix_imx398_preview_1080p_cpp{unstripped}",
             ],
             shared_libs: [
                 "libcutils",
@@ -1164,7 +1164,7 @@ cc_prebuilt_library_shared {
     target: {
         android_arm: {
             srcs: [
-                "//vendor/oneplus/cheeseburger:libmmcamera2_iface_modules{unstripped}",
+                "//vendor/oneplus/msm8998-common/oneplus5/cheeseburger:libmmcamera2_iface_modules{unstripped}",
             ],
             shared_libs: [
                 "liblog",
@@ -1205,7 +1205,7 @@ cc_prebuilt_library_shared {
     target: {
         android_arm: {
             srcs: [
-                "//vendor/oneplus/cheeseburger:libmmcamera2_imglib_modules{unstripped}",
+                "//vendor/oneplus/msm8998-common/oneplus5/cheeseburger:libmmcamera2_imglib_modules{unstripped}",
             ],
             shared_libs: [
                 "liblog",
@@ -1246,7 +1246,7 @@ cc_prebuilt_library_shared {
     target: {
         android_arm: {
             srcs: [
-                "//vendor/oneplus/cheeseburger:libmmcamera2_mct{unstripped}",
+                "//vendor/oneplus/msm8998-common/oneplus5/cheeseburger:libmmcamera2_mct{unstripped}",
             ],
             shared_libs: [
                 "liblog",
@@ -1285,7 +1285,7 @@ cc_prebuilt_library_shared {
     target: {
         android_arm: {
             srcs: [
-                "//vendor/oneplus/cheeseburger:libmmcamera2_sensor_modules{unstripped}",
+                "//vendor/oneplus/msm8998-common/oneplus5/cheeseburger:libmmcamera2_sensor_modules{unstripped}",
             ],
             shared_libs: [
                 "libcutils",
@@ -1332,7 +1332,7 @@ cc_prebuilt_library_shared {
     target: {
         android_arm: {
             srcs: [
-                "//vendor/oneplus/cheeseburger:libmmcamera2_stats_modules{unstripped}",
+                "//vendor/oneplus/msm8998-common/oneplus5/cheeseburger:libmmcamera2_stats_modules{unstripped}",
             ],
             shared_libs: [
                 "libcutils",
@@ -1380,7 +1380,7 @@ cc_prebuilt_library_shared {
     target: {
         android_arm: {
             srcs: [
-                "//vendor/oneplus/cheeseburger:libmmcamera_imx350{unstripped}",
+                "//vendor/oneplus/msm8998-common/oneplus5/cheeseburger:libmmcamera_imx350{unstripped}",
             ],
             shared_libs: [
                 "libcutils",
@@ -1418,7 +1418,7 @@ cc_prebuilt_library_shared {
     target: {
         android_arm: {
             srcs: [
-                "//vendor/oneplus/cheeseburger:libmmcamera_imx350_gt24c64ass_eeprom{unstripped}",
+                "//vendor/oneplus/msm8998-common/oneplus5/cheeseburger:libmmcamera_imx350_gt24c64ass_eeprom{unstripped}",
             ],
             shared_libs: [
                 "libcutils",
@@ -1457,7 +1457,7 @@ cc_prebuilt_library_shared {
     target: {
         android_arm: {
             srcs: [
-                "//vendor/oneplus/cheeseburger:libmmcamera_imx398{unstripped}",
+                "//vendor/oneplus/msm8998-common/oneplus5/cheeseburger:libmmcamera_imx398{unstripped}",
             ],
             shared_libs: [
                 "libcutils",
@@ -1497,7 +1497,7 @@ cc_prebuilt_library_shared {
     target: {
         android_arm64: {
             srcs: [
-                "//vendor/oneplus/cheeseburger:fingerprint.msm8998{unstripped}",
+                "//vendor/oneplus/msm8998-common/oneplus5/cheeseburger:fingerprint.msm8998{unstripped}",
             ],
             shared_libs: [
                 "liblog",
@@ -1540,7 +1540,7 @@ cc_prebuilt_library_shared {
     target: {
         android_arm: {
             srcs: [
-                "//vendor/oneplus/dumpling:camera.msm8998{unstripped}",
+                "//vendor/oneplus/msm8998-common/oneplus5/dumpling:camera.msm8998{unstripped}",
             ],
             shared_libs: [
                 "liblog",
@@ -1595,7 +1595,7 @@ cc_prebuilt_library_shared {
     target: {
         android_arm: {
             srcs: [
-                "//vendor/oneplus/dumpling:libactuator_lc898217xc_imx376k{unstripped}",
+                "//vendor/oneplus/msm8998-common/oneplus5/dumpling:libactuator_lc898217xc_imx376k{unstripped}",
             ],
             shared_libs: [
                 "libcutils",
@@ -1632,7 +1632,7 @@ cc_prebuilt_library_shared {
     target: {
         android_arm: {
             srcs: [
-                "//vendor/oneplus/dumpling:libchromatix_imx376k_3a_1840x1380_30fps_preview_bokeh{unstripped}",
+                "//vendor/oneplus/msm8998-common/oneplus5/dumpling:libchromatix_imx376k_3a_1840x1380_30fps_preview_bokeh{unstripped}",
             ],
             shared_libs: [
                 "libcutils",
@@ -1669,7 +1669,7 @@ cc_prebuilt_library_shared {
     target: {
         android_arm: {
             srcs: [
-                "//vendor/oneplus/dumpling:libchromatix_imx376k_3a_2592x1458_120fps_video{unstripped}",
+                "//vendor/oneplus/msm8998-common/oneplus5/dumpling:libchromatix_imx376k_3a_2592x1458_120fps_video{unstripped}",
             ],
             shared_libs: [
                 "libcutils",
@@ -1706,7 +1706,7 @@ cc_prebuilt_library_shared {
     target: {
         android_arm: {
             srcs: [
-                "//vendor/oneplus/dumpling:libchromatix_imx376k_3a_2592x1458_60fps_video{unstripped}",
+                "//vendor/oneplus/msm8998-common/oneplus5/dumpling:libchromatix_imx376k_3a_2592x1458_60fps_video{unstripped}",
             ],
             shared_libs: [
                 "libcutils",
@@ -1743,7 +1743,7 @@ cc_prebuilt_library_shared {
     target: {
         android_arm: {
             srcs: [
-                "//vendor/oneplus/dumpling:libchromatix_imx376k_3a_2592x1940_30fps_preview{unstripped}",
+                "//vendor/oneplus/msm8998-common/oneplus5/dumpling:libchromatix_imx376k_3a_2592x1940_30fps_preview{unstripped}",
             ],
             shared_libs: [
                 "libcutils",
@@ -1780,7 +1780,7 @@ cc_prebuilt_library_shared {
     target: {
         android_arm: {
             srcs: [
-                "//vendor/oneplus/dumpling:libchromatix_imx376k_3a_2592x1940_30fps_preview_bokeh{unstripped}",
+                "//vendor/oneplus/msm8998-common/oneplus5/dumpling:libchromatix_imx376k_3a_2592x1940_30fps_preview_bokeh{unstripped}",
             ],
             shared_libs: [
                 "libcutils",
@@ -1817,7 +1817,7 @@ cc_prebuilt_library_shared {
     target: {
         android_arm: {
             srcs: [
-                "//vendor/oneplus/dumpling:libchromatix_imx376k_3a_2592x1940_30fps_preview_wechat{unstripped}",
+                "//vendor/oneplus/msm8998-common/oneplus5/dumpling:libchromatix_imx376k_3a_2592x1940_30fps_preview_wechat{unstripped}",
             ],
             shared_libs: [
                 "libcutils",
@@ -1854,7 +1854,7 @@ cc_prebuilt_library_shared {
     target: {
         android_arm: {
             srcs: [
-                "//vendor/oneplus/dumpling:libchromatix_imx376k_common{unstripped}",
+                "//vendor/oneplus/msm8998-common/oneplus5/dumpling:libchromatix_imx376k_common{unstripped}",
             ],
             shared_libs: [
                 "libcutils",
@@ -1891,7 +1891,7 @@ cc_prebuilt_library_shared {
     target: {
         android_arm: {
             srcs: [
-                "//vendor/oneplus/dumpling:libchromatix_imx376k_cpp_2592x1458_120fps_video{unstripped}",
+                "//vendor/oneplus/msm8998-common/oneplus5/dumpling:libchromatix_imx376k_cpp_2592x1458_120fps_video{unstripped}",
             ],
             shared_libs: [
                 "libcutils",
@@ -1928,7 +1928,7 @@ cc_prebuilt_library_shared {
     target: {
         android_arm: {
             srcs: [
-                "//vendor/oneplus/dumpling:libchromatix_imx376k_cpp_2592x1458_60fps_video{unstripped}",
+                "//vendor/oneplus/msm8998-common/oneplus5/dumpling:libchromatix_imx376k_cpp_2592x1458_60fps_video{unstripped}",
             ],
             shared_libs: [
                 "libcutils",
@@ -1965,7 +1965,7 @@ cc_prebuilt_library_shared {
     target: {
         android_arm: {
             srcs: [
-                "//vendor/oneplus/dumpling:libchromatix_imx376k_cpp_2592x1940_24fps_preview_bokeh{unstripped}",
+                "//vendor/oneplus/msm8998-common/oneplus5/dumpling:libchromatix_imx376k_cpp_2592x1940_24fps_preview_bokeh{unstripped}",
             ],
             shared_libs: [
                 "libcutils",
@@ -2002,7 +2002,7 @@ cc_prebuilt_library_shared {
     target: {
         android_arm: {
             srcs: [
-                "//vendor/oneplus/dumpling:libchromatix_imx376k_cpp_2592x1940_24fps_snapshot_bokeh{unstripped}",
+                "//vendor/oneplus/msm8998-common/oneplus5/dumpling:libchromatix_imx376k_cpp_2592x1940_24fps_snapshot_bokeh{unstripped}",
             ],
             shared_libs: [
                 "libcutils",
@@ -2039,7 +2039,7 @@ cc_prebuilt_library_shared {
     target: {
         android_arm: {
             srcs: [
-                "//vendor/oneplus/dumpling:libchromatix_imx376k_cpp_2592x1940_30fps_preview{unstripped}",
+                "//vendor/oneplus/msm8998-common/oneplus5/dumpling:libchromatix_imx376k_cpp_2592x1940_30fps_preview{unstripped}",
             ],
             shared_libs: [
                 "libcutils",
@@ -2076,7 +2076,7 @@ cc_prebuilt_library_shared {
     target: {
         android_arm: {
             srcs: [
-                "//vendor/oneplus/dumpling:libchromatix_imx376k_cpp_2592x1940_30fps_snapshot{unstripped}",
+                "//vendor/oneplus/msm8998-common/oneplus5/dumpling:libchromatix_imx376k_cpp_2592x1940_30fps_snapshot{unstripped}",
             ],
             shared_libs: [
                 "libcutils",
@@ -2113,7 +2113,7 @@ cc_prebuilt_library_shared {
     target: {
         android_arm: {
             srcs: [
-                "//vendor/oneplus/dumpling:libchromatix_imx376k_isp_2592x1458_120fps_video{unstripped}",
+                "//vendor/oneplus/msm8998-common/oneplus5/dumpling:libchromatix_imx376k_isp_2592x1458_120fps_video{unstripped}",
             ],
             shared_libs: [
                 "libcutils",
@@ -2150,7 +2150,7 @@ cc_prebuilt_library_shared {
     target: {
         android_arm: {
             srcs: [
-                "//vendor/oneplus/dumpling:libchromatix_imx376k_isp_2592x1458_60fps_video{unstripped}",
+                "//vendor/oneplus/msm8998-common/oneplus5/dumpling:libchromatix_imx376k_isp_2592x1458_60fps_video{unstripped}",
             ],
             shared_libs: [
                 "libcutils",
@@ -2187,7 +2187,7 @@ cc_prebuilt_library_shared {
     target: {
         android_arm: {
             srcs: [
-                "//vendor/oneplus/dumpling:libchromatix_imx376k_isp_2592x1940_24fps_snapshot_bokeh{unstripped}",
+                "//vendor/oneplus/msm8998-common/oneplus5/dumpling:libchromatix_imx376k_isp_2592x1940_24fps_snapshot_bokeh{unstripped}",
             ],
             shared_libs: [
                 "libcutils",
@@ -2224,7 +2224,7 @@ cc_prebuilt_library_shared {
     target: {
         android_arm: {
             srcs: [
-                "//vendor/oneplus/dumpling:libchromatix_imx376k_isp_2592x1940_30fps_snapshot{unstripped}",
+                "//vendor/oneplus/msm8998-common/oneplus5/dumpling:libchromatix_imx376k_isp_2592x1940_30fps_snapshot{unstripped}",
             ],
             shared_libs: [
                 "libcutils",
@@ -2261,7 +2261,7 @@ cc_prebuilt_library_shared {
     target: {
         android_arm: {
             srcs: [
-                "//vendor/oneplus/dumpling:libchromatix_imx376k_postproc{unstripped}",
+                "//vendor/oneplus/msm8998-common/oneplus5/dumpling:libchromatix_imx376k_postproc{unstripped}",
             ],
             shared_libs: [
                 "libcutils",
@@ -2298,7 +2298,7 @@ cc_prebuilt_library_shared {
     target: {
         android_arm: {
             srcs: [
-                "//vendor/oneplus/dumpling:libchromatix_imx398_3a_4608x3456_30fps_preview_bokeh{unstripped}",
+                "//vendor/oneplus/msm8998-common/oneplus5/dumpling:libchromatix_imx398_3a_4608x3456_30fps_preview_bokeh{unstripped}",
             ],
             shared_libs: [
                 "libcutils",
@@ -2335,7 +2335,7 @@ cc_prebuilt_library_shared {
     target: {
         android_arm: {
             srcs: [
-                "//vendor/oneplus/dumpling:libchromatix_imx398_cpp_4608x3456_snapshot_bokeh{unstripped}",
+                "//vendor/oneplus/msm8998-common/oneplus5/dumpling:libchromatix_imx398_cpp_4608x3456_snapshot_bokeh{unstripped}",
             ],
             shared_libs: [
                 "libcutils",
@@ -2372,7 +2372,7 @@ cc_prebuilt_library_shared {
     target: {
         android_arm: {
             srcs: [
-                "//vendor/oneplus/dumpling:libmmcamera2_iface_modules{unstripped}",
+                "//vendor/oneplus/msm8998-common/oneplus5/dumpling:libmmcamera2_iface_modules{unstripped}",
             ],
             shared_libs: [
                 "liblog",
@@ -2413,7 +2413,7 @@ cc_prebuilt_library_shared {
     target: {
         android_arm: {
             srcs: [
-                "//vendor/oneplus/dumpling:libmmcamera2_imglib_modules{unstripped}",
+                "//vendor/oneplus/msm8998-common/oneplus5/dumpling:libmmcamera2_imglib_modules{unstripped}",
             ],
             shared_libs: [
                 "liblog",
@@ -2454,7 +2454,7 @@ cc_prebuilt_library_shared {
     target: {
         android_arm: {
             srcs: [
-                "//vendor/oneplus/dumpling:libmmcamera2_mct{unstripped}",
+                "//vendor/oneplus/msm8998-common/oneplus5/dumpling:libmmcamera2_mct{unstripped}",
             ],
             shared_libs: [
                 "liblog",
@@ -2493,7 +2493,7 @@ cc_prebuilt_library_shared {
     target: {
         android_arm: {
             srcs: [
-                "//vendor/oneplus/dumpling:libmmcamera2_sensor_modules{unstripped}",
+                "//vendor/oneplus/msm8998-common/oneplus5/dumpling:libmmcamera2_sensor_modules{unstripped}",
             ],
             shared_libs: [
                 "libcutils",
@@ -2540,7 +2540,7 @@ cc_prebuilt_library_shared {
     target: {
         android_arm: {
             srcs: [
-                "//vendor/oneplus/dumpling:libmmcamera2_stats_modules{unstripped}",
+                "//vendor/oneplus/msm8998-common/oneplus5/dumpling:libmmcamera2_stats_modules{unstripped}",
             ],
             shared_libs: [
                 "libcutils",
@@ -2588,7 +2588,7 @@ cc_prebuilt_library_shared {
     target: {
         android_arm: {
             srcs: [
-                "//vendor/oneplus/dumpling:libmmcamera_imx398{unstripped}",
+                "//vendor/oneplus/msm8998-common/oneplus5/dumpling:libmmcamera_imx398{unstripped}",
             ],
             shared_libs: [
                 "libcutils",
@@ -2625,7 +2625,7 @@ cc_prebuilt_library_shared {
     target: {
         android_arm64: {
             srcs: [
-                "//vendor/oneplus/dumpling:fingerprint.msm8998{unstripped}",
+                "//vendor/oneplus/msm8998-common/oneplus5/dumpling:fingerprint.msm8998{unstripped}",
             ],
             shared_libs: [
                 "oneplus5_dumpling_libgf_hal",
@@ -2669,7 +2669,7 @@ cc_prebuilt_library_shared {
     target: {
         android_arm64: {
             srcs: [
-                "//vendor/oneplus/dumpling:libgf_ca{unstripped}",
+                "//vendor/oneplus/msm8998-common/oneplus5/dumpling:libgf_ca{unstripped}",
             ],
             shared_libs: [
                 "libQSEEComAPI",
@@ -2707,7 +2707,7 @@ cc_prebuilt_library_shared {
     target: {
         android_arm64: {
             srcs: [
-                "//vendor/oneplus/dumpling:libgf_hal{unstripped}",
+                "//vendor/oneplus/msm8998-common/oneplus5/dumpling:libgf_hal{unstripped}",
             ],
             shared_libs: [
                 "libcutils",
@@ -2749,7 +2749,7 @@ cc_prebuilt_library_shared {
     target: {
         android_arm64: {
             srcs: [
-                "//vendor/oneplus/dumpling:libgoodixfingerprintd_binder{unstripped}",
+                "//vendor/oneplus/msm8998-common/oneplus5/dumpling:libgoodixfingerprintd_binder{unstripped}",
             ],
             shared_libs: [
                 "libbinder",
