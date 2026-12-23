@@ -11,10 +11,25 @@ $(call inherit-product, $(SRC_TARGET_DIR)/product/full_base_telephony.mk)
 # Inherit from common OnePlus 5 series device
 $(call inherit-product, device/oneplus/msm8998-common/unified.mk)
 
-# Inherit some common Lineage stuff.
-$(call inherit-product, vendor/lineage/config/common_full_phone.mk)
+INFINITY_BUILD_TYPE := UNOFFICIAL
+INFINITY_MAINTAINER := ederevx
 
-PRODUCT_NAME := lineage_oneplus5
+ifeq ($(wildcard vendor/infinity-priv/keys/keys.mk),)
+    $(error Missing Infinity private signing configuration)
+endif
+
+ifeq ($(wildcard vendor/lineage-priv/keys/releasekey.pk8),)
+    $(error Missing private release key)
+endif
+
+ifeq ($(wildcard vendor/lineage-priv/keys/releasekey.x509.pem),)
+    $(error Missing release certificate)
+endif
+
+# Inherit some common Infinity stuff.
+$(call inherit-product, vendor/infinity/config/common_full_phone.mk)
+
+PRODUCT_NAME := infinity_oneplus5
 PRODUCT_DEVICE := oneplus5
 PRODUCT_MANUFACTURER := OnePlus
 PRODUCT_BRAND := OnePlus

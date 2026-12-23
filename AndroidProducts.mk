@@ -5,4 +5,9 @@
 #
 
 PRODUCT_MAKEFILES := \
-    $(LOCAL_DIR)/lineage_oneplus5.mk
+    $(LOCAL_DIR)/infinity_oneplus5.mk
+
+COMMON_LUNCH_CHOICES := \
+    infinity_oneplus5-user \
+    infinity_oneplus5-userdebug \
+    infinity_oneplus5-eng

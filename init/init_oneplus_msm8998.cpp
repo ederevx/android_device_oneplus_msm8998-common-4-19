@@ -111,7 +111,7 @@ bool ApplyVariantProperties(oneplus::Variant variant)
 {
     static constexpr VariantProperties kCheeseburger = {
             "cheeseburger",
-            "lineage_cheeseburger",
+            "infinity_cheeseburger",
             "OnePlus5",
             "ONEPLUS A5000",
             "OnePlus5-user 10 QKQ1.191014.012 2010292059 release-keys",
@@ -123,7 +123,7 @@ bool ApplyVariantProperties(oneplus::Variant variant)
     };
     static constexpr VariantProperties kDumpling = {
             "dumpling",
-            "lineage_dumpling",
+            "infinity_dumpling",
             "OnePlus5T",
             "ONEPLUS A5010",
             "OnePlus5T-user 10 QKQ1.191014.012 2010292059 release-keys",
@@ -196,7 +196,7 @@ bool ApplyVariantProperties(oneplus::Variant variant)
     }
     set_property("ro.build.description", props->description);
     set_property("ro.build.flavor", flavor);
-    set_property("ro.lineage.device", props->device);
+    set_property("ro.product.marketname", props->display_name);
     set_property("vendor.boot.project_name", props->project);
     set_property("bluetooth.device.default_name", props->display_name);
     set_property("vendor.usb.product_string", props->display_name);

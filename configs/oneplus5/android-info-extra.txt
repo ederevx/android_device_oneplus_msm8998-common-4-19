@@ -1,4 +1,4 @@
-unified-product=lineage_oneplus5
+unified-product=infinity_oneplus5
 cheeseburger.version-modem=2020-10-29 21:13:56
 cheeseburger.version-firmware=10.0.1
 dumpling.version-modem=2020-10-29 21:14:55
