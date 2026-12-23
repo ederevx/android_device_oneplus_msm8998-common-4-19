@@ -239,6 +239,10 @@ PRODUCT_PACKAGES += \
     vendor_flash_recovery_noop \
     zzz_vendor_flash_recovery_override.rc
 
+# Android 17 no longer copies recovery/root from TARGET_RECOVERY_DEVICE_DIRS
+PRODUCT_COPY_FILES += \
+    device/oneplus/msm8998-common/recovery/root/init.recovery.qcom.rc:$(TARGET_COPY_OUT_RECOVERY)/root/init.recovery.qcom.rc
+
 $(call soong_config_set,libinit,vendor_init_lib,//$(LOCAL_PATH):libinit_oneplus_msm8998)
 
 # IFAA (Fingerprint support for Alipay)
