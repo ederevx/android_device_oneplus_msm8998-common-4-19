@@ -74,3 +74,7 @@ persist.dbg.wfc_avail_ovr=1
 
 # Wi-Fi
 wifi.interface=wlan0
+
+# Infinity
+ro.infinity.soc=Snapdragon 835
+ro.infinity.camera=16MP + 20MP

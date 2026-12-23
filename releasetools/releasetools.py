@@ -117,7 +117,7 @@ def IsUnifiedTarget(target_zip):
   if system_text is None:
     return False
   system_props = ParseProperties(system_text)
-  if system_props.get("ro.lineage.device") != "oneplus5":
+  if system_props.get("ro.infinity.device") != "oneplus5":
     return False
 
   vendor_text = ReadZipText(
@@ -162,7 +162,7 @@ def ParseUnifiedRequirements(text):
 
   if set(values) != UNIFIED_KEYS:
     raise common.ExternalError("Incomplete unified firmware records.")
-  if values["unified-product"] != "lineage_oneplus5":
+  if values["unified-product"] != "infinity_oneplus5":
     raise common.ExternalError("Unexpected unified product.")
 
   for variant in ("cheeseburger", "dumpling"):
