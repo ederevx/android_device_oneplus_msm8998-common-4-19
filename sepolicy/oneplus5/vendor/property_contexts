@@ -5,3 +5,6 @@ fpc_kpi                                u:object_r:vendor_fp_prop:s0
 ro.vendor.oneplus.unified              u:object_r:vendor_oneplus_variant_prop:s0 exact bool
 ro.vendor.oneplus.variant              u:object_r:vendor_oneplus_variant_prop:s0 exact string
 ro.vendor.oneplus.variant_status       u:object_r:vendor_oneplus_variant_prop:s0 exact string
+
+# Key swap (cheeseburger), saved by the touch HAL
+persist.vendor.oneplus.key_swap        u:object_r:vendor_oneplus_keyswap_prop:s0 exact bool
