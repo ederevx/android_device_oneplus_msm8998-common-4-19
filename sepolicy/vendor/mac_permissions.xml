@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<policy>
+    <!-- Restrict the HDR processor identity to its package and signing key. -->
+    <signer signature="@RELEASEKEY">
+        <package name="org.lineageos.opcamera.processor">
+            <seinfo value="opcamera_processor" />
+        </package>
+    </signer>
+</policy>

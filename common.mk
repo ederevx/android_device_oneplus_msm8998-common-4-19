@@ -147,7 +147,12 @@ PRODUCT_PACKAGES += \
 # Camera
 PRODUCT_PACKAGES += \
     android.hardware.camera.provider@2.4-impl:32 \
-    android.hardware.camera.provider@2.4-service
+    android.hardware.camera.provider@2.4-service \
+    OpCameraProcessor \
+    androidx.camera.extensions.impl.oneplus \
+    oneplus_camera_extensions.xml
+
+PRODUCT_VENDOR_PROPERTIES += ro.camerax.extensions.enabled=true
 
 # Display
 PRODUCT_PACKAGES += \

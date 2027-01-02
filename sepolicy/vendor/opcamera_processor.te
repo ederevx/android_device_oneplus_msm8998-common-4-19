@@ -1,0 +1,32 @@
+# OpCameraProcessor HDR worker domain. The app is signed with the device
+# release key and matched by package name so it can run in its own
+# non-coredomain domain and read the vendor-owned camera debug properties
+# checked before any vendor HDR call.
+type opcamera_processor, domain;
+app_domain(opcamera_processor)
+
+# Platform service lookups used by the app framework and PackageManager.
+allow opcamera_processor app_api_service:service_manager find;
+allow opcamera_processor gpu_service:service_manager find;
+
+# Reject persist.camera.hdr.* / persist.camera.ashdr.* debug dumps before a job.
+get_prop(opcamera_processor, camera_prop)
+neverallow opcamera_processor camera_prop:property_service set;
+
+# Read the board-derived OnePlus variant and status before enabling HDR.
+get_prop(opcamera_processor, vendor_oneplus_variant_prop)
+# ro.boot.project_name is a bootloader property; keep the explicit read
+# allow alongside the platform domain rule for variant verification.
+get_prop(opcamera_processor, bootloader_prop)
+
+# Visidon EGL/GLES2 (kgsl) rendering context.
+gpu_sphal_use(opcamera_processor)
+
+# Read stock calibration packs under /vendor/etc/camera/ashdr.
+allow opcamera_processor vendor_configs_file:dir r_dir_perms;
+allow opcamera_processor vendor_configs_file:file r_file_perms;
+
+# The stock /data/ardebug path must remain unreachable from HDR processing.
+neverallow opcamera_processor arddebug_data_file:{ dir file lnk_file } {
+    create write setattr append unlink link rename
+};
