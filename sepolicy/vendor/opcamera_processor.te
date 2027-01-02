@@ -1,6 +1,7 @@
-# OpCameraProcessor HDR worker domain. The app is platform-signed and runs in
-# its own non-coredomain domain so it can read the vendor-owned camera debug
-# properties checked before any vendor HDR call.
+# OpCameraProcessor HDR worker domain. The app is signed with the device
+# release key and matched by package name so it can run in its own
+# non-coredomain domain and read the vendor-owned camera debug properties
+# checked before any vendor HDR call.
 type opcamera_processor, domain;
 app_domain(opcamera_processor)
 
