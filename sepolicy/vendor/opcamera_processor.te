@@ -13,6 +13,9 @@ allow opcamera_processor gpu_service:service_manager find;
 get_prop(opcamera_processor, camera_prop)
 neverallow opcamera_processor camera_prop:property_service set;
 
+# Read the board-derived OnePlus variant and status before enabling HDR.
+get_prop(opcamera_processor, vendor_oneplus_variant_prop)
+
 # Visidon EGL/GLES2 (kgsl) rendering context.
 gpu_sphal_use(opcamera_processor)
 
