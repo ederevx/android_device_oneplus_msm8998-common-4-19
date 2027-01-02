@@ -80,3 +80,7 @@ ONEPLUS5_VARIANT_LIBRARIES := \
 PRODUCT_PACKAGES += \
     $(ONEPLUS5_VARIANT_LIBRARIES) \
     $(addsuffix _stage,$(ONEPLUS5_VARIANT_LIBRARIES))
+
+PRODUCT_PACKAGES += \
+    libopcamera_hal_dumpling \
+    libopcamera_hal_cheeseburger

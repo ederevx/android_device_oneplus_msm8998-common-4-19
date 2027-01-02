@@ -76,7 +76,7 @@ install_symlink {
         default: false,
     }),
     installed_location: "oneplus/cheeseburger/lib/hw/camera.msm8998.so",
-    symlink_target: "/vendor/lib/hw/oneplus/cheeseburger/camera.msm8998.so",
+    symlink_target: "/vendor/lib/hw/opcamera/libopcamera_hal_cheeseburger.so",
     required: [
         "oneplus5_cheeseburger_camera.msm8998",
     ],
@@ -1579,7 +1579,7 @@ install_symlink {
         default: false,
     }),
     installed_location: "oneplus/dumpling/lib/hw/camera.msm8998.so",
-    symlink_target: "/vendor/lib/hw/oneplus/dumpling/camera.msm8998.so",
+    symlink_target: "/vendor/lib/hw/opcamera/libopcamera_hal_dumpling.so",
     required: [
         "oneplus5_dumpling_camera.msm8998",
     ],
