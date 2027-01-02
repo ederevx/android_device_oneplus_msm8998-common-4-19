@@ -1,3 +1,11 @@
+on early-init && property:ro.boot.project_name=17801
+    setprop ro.vendor.oneplus.variant dumpling
+    setprop ro.vendor.oneplus.variant_status ok
+
+on early-init && property:ro.boot.project_name=16859
+    setprop ro.vendor.oneplus.variant cheeseburger
+    setprop ro.vendor.oneplus.variant_status ok
+
 on early-init && property:ro.vendor.oneplus.variant=cheeseburger
     mount overlay overlay /vendor/firmware ro nodev nosuid lowerdir=/vendor/oneplus/cheeseburger/firmware:/vendor/firmware
     mount overlay overlay /vendor/etc ro nodev nosuid lowerdir=/vendor/oneplus/cheeseburger/etc:/vendor/etc
