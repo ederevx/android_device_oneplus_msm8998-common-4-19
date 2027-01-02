@@ -15,6 +15,9 @@ neverallow opcamera_processor camera_prop:property_service set;
 
 # Read the board-derived OnePlus variant and status before enabling HDR.
 get_prop(opcamera_processor, vendor_oneplus_variant_prop)
+# ro.boot.project_name is a bootloader property; keep the explicit read
+# allow alongside the platform domain rule for variant verification.
+get_prop(opcamera_processor, bootloader_prop)
 
 # Visidon EGL/GLES2 (kgsl) rendering context.
 gpu_sphal_use(opcamera_processor)
