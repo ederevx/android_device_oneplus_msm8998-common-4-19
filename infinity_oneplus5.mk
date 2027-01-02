@@ -29,6 +29,11 @@ endif
 # Inherit some common Infinity stuff.
 $(call inherit-product, vendor/infinity/config/common_full_phone.mk)
 
+ifneq ($(PRODUCT_NO_CAMERA),true)
+PRODUCT_PACKAGES += \
+    OnePlusAperture
+endif
+
 PRODUCT_NAME := infinity_oneplus5
 PRODUCT_DEVICE := oneplus5
 PRODUCT_MANUFACTURER := OnePlus
