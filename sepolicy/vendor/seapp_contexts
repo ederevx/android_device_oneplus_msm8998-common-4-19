@@ -1,5 +1,3 @@
 user=radio seinfo=platform name=.qtidataservices domain=qtidataservices_app type=radio_data_file levelFrom=all
-user=_app seinfo=platform name=org.lineageos.opcamera.processor domain=opcamera_processor type=app_data_file levelFrom=user
-user=_app seinfo=platform name=org.lineageos.opcamera.processor:* domain=opcamera_processor type=app_data_file levelFrom=user
-user=_app name=org.lineageos.opcamera.processor domain=opcamera_processor type=app_data_file levelFrom=user
-user=_app name=org.lineageos.opcamera.processor:* domain=opcamera_processor type=app_data_file levelFrom=user
+user=_app seinfo=opcamera_processor name=org.lineageos.opcamera.processor domain=opcamera_processor type=app_data_file levelFrom=user
+user=_app seinfo=opcamera_processor name=org.lineageos.opcamera.processor:* domain=opcamera_processor type=app_data_file levelFrom=user
