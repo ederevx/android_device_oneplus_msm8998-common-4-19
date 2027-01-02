@@ -28,6 +28,9 @@
 /data/vendor/face(/.*)?                                       u:object_r:vendor_face_data_file:s0
 /(vendor|system/vendor)/etc/faceunlock/resources\.zip      u:object_r:vendor_face_resources_file:s0
 
+# Vendor HDR debug dump path guard; no domain is granted access.
+/data/ardebug(/.*)?                                           u:object_r:arddebug_data_file:s0
+
 # Devices
 /dev/dash                                                       u:object_r:dash_device:s0
 

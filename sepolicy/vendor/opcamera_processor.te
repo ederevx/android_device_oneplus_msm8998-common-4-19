@@ -1,0 +1,25 @@
+# OpCameraProcessor HDR worker domain. The app is platform-signed and runs in
+# its own non-coredomain domain so it can read the vendor-owned camera debug
+# properties checked before any vendor HDR call.
+type opcamera_processor, domain;
+app_domain(opcamera_processor)
+
+# Platform service lookups used by the app framework and PackageManager.
+allow opcamera_processor app_api_service:service_manager find;
+allow opcamera_processor gpu_service:service_manager find;
+
+# Reject persist.camera.hdr.* / persist.camera.ashdr.* debug dumps before a job.
+get_prop(opcamera_processor, camera_prop)
+neverallow opcamera_processor camera_prop:property_service set;
+
+# Visidon EGL/GLES2 (kgsl) rendering context.
+gpu_sphal_use(opcamera_processor)
+
+# Read stock calibration packs under /vendor/etc/camera/ashdr.
+allow opcamera_processor vendor_configs_file:dir r_dir_perms;
+allow opcamera_processor vendor_configs_file:file r_file_perms;
+
+# The stock /data/ardebug path must remain unreachable from HDR processing.
+neverallow opcamera_processor arddebug_data_file:{ dir file lnk_file } {
+    create write setattr append unlink link rename
+};
